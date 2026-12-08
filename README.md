@@ -37,3 +37,14 @@ Codex 只是可选客户端：其默认技能位置为 `%USERPROFILE%/.codex/ski
 ## 上传到 Claude
 
 Claude 的技能上限为 200 个文件。运行 `python3 scripts/package_claude_skill.py` 生成 `ai-custom-design.skill`（素材打包为 `assets-bundle.tar.gz`，首次使用时由 `scripts/bootstrap_assets.py` 解压），再到 Claude 的「自定义 > 技能」上传。Codex 安装直接复制整个文件夹到 `~/.agents/skills/`。
+
+## 安装到所有 AI 工具
+
+这个技能不绑定任何模型。下载后在技能文件夹里运行一次：
+
+- macOS / Linux：`bash install.sh`
+- Windows：`powershell -ExecutionPolicy Bypass -File install.ps1`
+
+脚本把技能装到共享位置 `~/.agents/skills/ai-custom-design`（Codex 等读取），再给本机已安装的 Claude Code、旧版 Codex、GitHub Copilot、Gemini CLI、Cursor 建立链接。加 `--all`（Windows 用 `-All`）会为全部工具建立链接，包括还没安装的。更新时重新运行即可，所有工具同步更新。
+
+Claude 网页版和桌面应用不读取本机文件夹，需要另外上传 `ai-custom-design.skill`（见上一节）。
