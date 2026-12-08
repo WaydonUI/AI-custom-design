@@ -1,0 +1,40 @@
+{
+  "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+  "updated": "2026-12-03",
+  "maxAspectRatio": "9:21",
+  "width": 750,
+  "variants": {
+    "A": {
+      "png": "A.png",
+      "geometry": "A.json",
+      "nodeId": "65827:133784",
+      "width": 750,
+      "height": 1749,
+      "sha256": "e4fc289b223d222f9b6bd3266d07115a4cda9e06bcda302369637c72d95cb718"
+    },
+    "B": {
+      "png": "B.png",
+      "geometry": "B.json",
+      "nodeId": "65827:134194",
+      "width": 750,
+      "height": 1747,
+      "sha256": "4428bdf3013b4c67a5d0db8178f4dc426141607f857456f16f92d2479e26661b"
+    },
+    "C": {
+      "png": "C.png",
+      "geometry": "C.json",
+      "nodeId": "65827:134442",
+      "width": 750,
+      "height": 1701,
+      "sha256": "027de0ef3907bc63ca3c5cc6e3990e18d648819a3113cefa82c738200c03fc38"
+    },
+    "D": {
+      "png": "D.png",
+      "geometry": "D.json",
+      "nodeId": "65827:134742",
+      "width": 750,
+      "height": 1599,
+      "sha256": "9b8b17617d56a312e6bdc4242868d99326b8b786d8e3d60646bba31151e54d02"
+    }
+  }
+}

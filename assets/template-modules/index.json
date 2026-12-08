@@ -1,0 +1,1029 @@
+{
+  "source": "Figma native fixed module exports and approved sample assets",
+  "boardId": "67902:19530",
+  "modules": {
+    "65826:450927": {
+      "sourceId": "65826:450927",
+      "name": "布局=T1 侧栏+Logo+币种或余额, 状态=未登录",
+      "nodeId": "67902:19531",
+      "x": 40,
+      "y": 40,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450927.png"
+    },
+    "65826:450930": {
+      "sourceId": "65826:450930",
+      "name": "布局=T1 侧栏+Logo+币种或余额, 状态=已登录",
+      "nodeId": "67902:19540",
+      "x": 40,
+      "y": 230,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450930.png"
+    },
+    "65826:450933": {
+      "sourceId": "65826:450933",
+      "name": "布局=T2 Logo居中, 状态=未登录",
+      "nodeId": "67902:19556",
+      "x": 40,
+      "y": 420,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450933.png"
+    },
+    "65826:450936": {
+      "sourceId": "65826:450936",
+      "name": "布局=T2 Logo居中, 状态=已登录",
+      "nodeId": "67902:19565",
+      "x": 40,
+      "y": 610,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450936.png"
+    },
+    "65826:450939": {
+      "sourceId": "65826:450939",
+      "name": "布局=T3 Logo+登录注册或余额, 状态=未登录",
+      "nodeId": "67902:19577",
+      "x": 40,
+      "y": 800,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450939.png"
+    },
+    "65826:450942": {
+      "sourceId": "65826:450942",
+      "name": "布局=T3 Logo+登录注册或余额, 状态=已登录",
+      "nodeId": "67902:19600",
+      "x": 40,
+      "y": 990,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450942.png"
+    },
+    "65826:450945": {
+      "sourceId": "65826:450945",
+      "name": "布局=T4 侧栏+Logo+纯图标, 状态=未登录",
+      "nodeId": "67902:19626",
+      "x": 40,
+      "y": 1180,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450945.png"
+    },
+    "65826:450948": {
+      "sourceId": "65826:450948",
+      "name": "布局=T4 侧栏+Logo+纯图标, 状态=已登录",
+      "nodeId": "67902:19646",
+      "x": 40,
+      "y": 1370,
+      "width": 750,
+      "height": 90,
+      "logicalWidth": 750,
+      "logicalHeight": 90,
+      "path": "65826-450948.png"
+    },
+    "66229:408874": {
+      "sourceId": "66229:408874",
+      "name": "布局=B5 大 Banner · 1500×680 通栏",
+      "nodeId": "67902:19673",
+      "x": 40,
+      "y": 1560,
+      "width": 750,
+      "height": 340,
+      "logicalWidth": 750,
+      "logicalHeight": 340,
+      "path": "66229-408874.png"
+    },
+    "66229:408884": {
+      "sourceId": "66229:408884",
+      "name": "布局=B6 中 Banner · 1020×300 通栏直角",
+      "nodeId": "67902:19683",
+      "x": 40,
+      "y": 2000,
+      "width": 750,
+      "height": 221,
+      "logicalWidth": 750,
+      "logicalHeight": 221,
+      "path": "66229-408884.png"
+    },
+    "66229:408894": {
+      "sourceId": "66229:408894",
+      "name": "布局=B7 通用 Banner · 1020×300",
+      "nodeId": "67902:19693",
+      "x": 40,
+      "y": 2321,
+      "width": 710,
+      "height": 209,
+      "logicalWidth": 710,
+      "logicalHeight": 209,
+      "path": "66229-408894.png"
+    },
+    "66229:408904": {
+      "sourceId": "66229:408904",
+      "name": "布局=B8 小 Banner · 320×202 一行3张",
+      "nodeId": "67902:19703",
+      "x": 40,
+      "y": 2630,
+      "width": 710,
+      "height": 146,
+      "logicalWidth": 710,
+      "logicalHeight": 146,
+      "path": "66229-408904.png"
+    },
+    "65826:451010": {
+      "sourceId": "65826:451010",
+      "name": "布局=N1 胶囊+信封",
+      "nodeId": "67902:19712",
+      "x": 40,
+      "y": 2876,
+      "width": 710,
+      "height": 50,
+      "logicalWidth": 710,
+      "logicalHeight": 50,
+      "path": "65826-451010.png"
+    },
+    "65826:451013": {
+      "sourceId": "65826:451013",
+      "name": "布局=N2 +更多按钮",
+      "nodeId": "67902:19733",
+      "x": 40,
+      "y": 3026,
+      "width": 710,
+      "height": 50,
+      "logicalWidth": 710,
+      "logicalHeight": 50,
+      "path": "65826-451013.png"
+    },
+    "65826:451016": {
+      "sourceId": "65826:451016",
+      "name": "布局=N3 +消息角标",
+      "nodeId": "67902:19756",
+      "x": 40,
+      "y": 3176,
+      "width": 710,
+      "height": 50,
+      "logicalWidth": 710,
+      "logicalHeight": 50,
+      "path": "65826-451016.png"
+    },
+    "65826:451019": {
+      "sourceId": "65826:451019",
+      "name": "布局=N4 +域名标签",
+      "nodeId": "67902:19779",
+      "x": 40,
+      "y": 3326,
+      "width": 710,
+      "height": 50,
+      "logicalWidth": 710,
+      "logicalHeight": 50,
+      "path": "65826-451019.png"
+    },
+    "65826:451027": {
+      "sourceId": "65826:451027",
+      "name": "布局=S1 全宽输入框",
+      "nodeId": "67902:19803",
+      "x": 40,
+      "y": 3476,
+      "width": 710,
+      "height": 64,
+      "logicalWidth": 710,
+      "logicalHeight": 64,
+      "path": "65826-451027.png"
+    },
+    "65826:451283": {
+      "sourceId": "65826:451283",
+      "name": "布局=M1 账户卡+3圆入口, 状态=未登录",
+      "nodeId": "67902:19810",
+      "x": 40,
+      "y": 3640,
+      "width": 710,
+      "height": 192,
+      "logicalWidth": 710,
+      "logicalHeight": 192,
+      "path": "65826-451283.png"
+    },
+    "65826:451286": {
+      "sourceId": "65826:451286",
+      "name": "布局=M1 账户卡+3圆入口, 状态=已登录",
+      "nodeId": "67902:19850",
+      "x": 40,
+      "y": 3932,
+      "width": 710,
+      "height": 192,
+      "logicalWidth": 710,
+      "logicalHeight": 192,
+      "path": "65826-451286.png"
+    },
+    "65826:451289": {
+      "sourceId": "65826:451289",
+      "name": "布局=M2 入口宫格, 状态=未登录",
+      "nodeId": "67902:19890",
+      "x": 40,
+      "y": 4224,
+      "width": 710,
+      "height": 152,
+      "logicalWidth": 710,
+      "logicalHeight": 152,
+      "path": "65826-451289.png"
+    },
+    "65826:451292": {
+      "sourceId": "65826:451292",
+      "name": "布局=M2 入口宫格, 状态=已登录",
+      "nodeId": "67902:19932",
+      "x": 40,
+      "y": 4476,
+      "width": 710,
+      "height": 152,
+      "logicalWidth": 710,
+      "logicalHeight": 152,
+      "path": "65826-451292.png"
+    },
+    "65826:451295": {
+      "sourceId": "65826:451295",
+      "name": "布局=M3 账户文字+入口行, 状态=未登录",
+      "nodeId": "67902:19978",
+      "x": 40,
+      "y": 4728,
+      "width": 710,
+      "height": 124,
+      "logicalWidth": 710,
+      "logicalHeight": 124,
+      "path": "65826-451295.png"
+    },
+    "65826:451298": {
+      "sourceId": "65826:451298",
+      "name": "布局=M3 账户文字+入口行, 状态=已登录",
+      "nodeId": "67902:20022",
+      "x": 40,
+      "y": 4952,
+      "width": 710,
+      "height": 124,
+      "logicalWidth": 710,
+      "logicalHeight": 124,
+      "path": "65826-451298.png"
+    },
+    "65826:451442": {
+      "sourceId": "65826:451442",
+      "name": "布局=G1 图片大页签",
+      "nodeId": "67902:20063",
+      "x": 40,
+      "y": 5176,
+      "width": 710,
+      "height": 120,
+      "logicalWidth": 710,
+      "logicalHeight": 120,
+      "path": "65826-451442.png"
+    },
+    "65826:451445": {
+      "sourceId": "65826:451445",
+      "name": "布局=G2 胶囊页签",
+      "nodeId": "67902:20095",
+      "x": 40,
+      "y": 5396,
+      "width": 710,
+      "height": 80,
+      "logicalWidth": 710,
+      "logicalHeight": 80,
+      "path": "65826-451445.png"
+    },
+    "65826:451448": {
+      "sourceId": "65826:451448",
+      "name": "布局=G3 分类入口卡 5+3",
+      "nodeId": "67902:20127",
+      "x": 40,
+      "y": 5576,
+      "width": 710,
+      "height": 272,
+      "logicalWidth": 710,
+      "logicalHeight": 272,
+      "path": "65826-451448.png"
+    },
+    "65826:451451": {
+      "sourceId": "65826:451451",
+      "name": "布局=G4 左侧竖向分类栏",
+      "nodeId": "67902:20196",
+      "x": 40,
+      "y": 5948,
+      "width": 94,
+      "height": 964,
+      "logicalWidth": 94,
+      "logicalHeight": 964,
+      "path": "65826-451451.png"
+    },
+    "65826:451464": {
+      "sourceId": "65826:451464",
+      "name": "布局=P1 内嵌横幅",
+      "nodeId": "67902:20254",
+      "x": 40,
+      "y": 7012,
+      "width": 710,
+      "height": 180,
+      "logicalWidth": 710,
+      "logicalHeight": 180,
+      "path": "65826-451464.png"
+    },
+    "65826:451331": {
+      "sourceId": "65826:451331",
+      "name": "布局=J1 横条",
+      "nodeId": "67902:20264",
+      "x": 40,
+      "y": 7292,
+      "width": 710,
+      "height": 90,
+      "logicalWidth": 710,
+      "logicalHeight": 90,
+      "path": "65826-451331.png"
+    },
+    "65826:451334": {
+      "sourceId": "65826:451334",
+      "name": "布局=J2 插画大幅",
+      "nodeId": "67902:20291",
+      "x": 40,
+      "y": 7482,
+      "width": 750,
+      "height": 420,
+      "logicalWidth": 750,
+      "logicalHeight": 420,
+      "path": "65826-451334.png"
+    },
+    "65826:452478": {
+      "sourceId": "65826:452478",
+      "name": "布局=C1 宫格 4×3",
+      "nodeId": "67902:20315",
+      "x": 40,
+      "y": 8002,
+      "width": 710,
+      "height": 684,
+      "logicalWidth": 710,
+      "logicalHeight": 684,
+      "path": "65826-452478.png"
+    },
+    "65826:452481": {
+      "sourceId": "65826:452481",
+      "name": "布局=C1 宫格 3×3 九宫格",
+      "nodeId": "67902:20408",
+      "x": 40,
+      "y": 8786,
+      "width": 710,
+      "height": 833,
+      "logicalWidth": 710,
+      "logicalHeight": 833,
+      "path": "65826-452481.png"
+    },
+    "65826:452484": {
+      "sourceId": "65826:452484",
+      "name": "布局=C2 单行横滑",
+      "nodeId": "67902:20483",
+      "x": 40,
+      "y": 9690,
+      "width": 710,
+      "height": 294,
+      "logicalWidth": 710,
+      "logicalHeight": 294,
+      "path": "65826-452484.png"
+    },
+    "65826:452487": {
+      "sourceId": "65826:452487",
+      "name": "布局=C3 1大2小",
+      "nodeId": "67902:20531",
+      "x": 40,
+      "y": 10084,
+      "width": 710,
+      "height": 410,
+      "logicalWidth": 710,
+      "logicalHeight": 410,
+      "path": "65826-452487.png"
+    },
+    "65826:452490": {
+      "sourceId": "65826:452490",
+      "name": "布局=C4 通栏+1大2小",
+      "nodeId": "67902:20559",
+      "x": 40,
+      "y": 10594,
+      "width": 710,
+      "height": 590,
+      "logicalWidth": 710,
+      "logicalHeight": 590,
+      "path": "65826-452490.png"
+    },
+    "65826:452493": {
+      "sourceId": "65826:452493",
+      "name": "布局=C5 2列横卡",
+      "nodeId": "67902:20590",
+      "x": 40,
+      "y": 11284,
+      "width": 710,
+      "height": 528,
+      "logicalWidth": 710,
+      "logicalHeight": 528,
+      "path": "65826-452493.png"
+    },
+    "65826:452496": {
+      "sourceId": "65826:452496",
+      "name": "布局=C6 单列横幅",
+      "nodeId": "67902:20677",
+      "x": 40,
+      "y": 11912,
+      "width": 710,
+      "height": 942,
+      "logicalWidth": 710,
+      "logicalHeight": 941.5191650390625,
+      "path": "65826-452496.png"
+    },
+    "65826:452558": {
+      "sourceId": "65826:452558",
+      "name": "布局=R1 双榜 Top3",
+      "nodeId": "67902:20715",
+      "x": 40,
+      "y": 12954,
+      "width": 710,
+      "height": 288,
+      "logicalWidth": 710,
+      "logicalHeight": 288,
+      "path": "65826-452558.png"
+    },
+    "65827:16642": {
+      "sourceId": "65827:16642",
+      "name": "布局=D1 大图+双按钮",
+      "nodeId": "67902:20809",
+      "x": 40,
+      "y": 13342,
+      "width": 710,
+      "height": 514,
+      "logicalWidth": 710,
+      "logicalHeight": 514,
+      "path": "65827-16642.png"
+    },
+    "65827:16645": {
+      "sourceId": "65827:16645",
+      "name": "布局=D2 文案+商店按钮",
+      "nodeId": "67902:20820",
+      "x": 40,
+      "y": 13956,
+      "width": 710,
+      "height": 308,
+      "logicalWidth": 710,
+      "logicalHeight": 308,
+      "path": "65827-16645.png"
+    },
+    "65827:16787": {
+      "sourceId": "65827:16787",
+      "name": "布局=BN1 中间凸起",
+      "nodeId": "67902:20872",
+      "x": 40,
+      "y": 14364,
+      "width": 750,
+      "height": 160,
+      "logicalWidth": 750,
+      "logicalHeight": 124,
+      "path": "65827-16787.png"
+    },
+    "65827:16790": {
+      "sourceId": "65827:16790",
+      "name": "布局=BN2 平铺",
+      "nodeId": "67902:20905",
+      "x": 40,
+      "y": 14588,
+      "width": 750,
+      "height": 124,
+      "logicalWidth": 750,
+      "logicalHeight": 124,
+      "path": "65827-16790.png"
+    },
+    "67854:14365": {
+      "sourceId": "67854:14365",
+      "name": "AI/确认布局/F3 关于我们收起·帮助与联系展开",
+      "nodeId": "67902:20937",
+      "x": 40,
+      "y": 14812,
+      "width": 750,
+      "height": 908,
+      "logicalWidth": 750,
+      "logicalHeight": 908,
+      "path": "67854-14365.png"
+    },
+    "G1": {
+      "path": "G1.png",
+      "kind": "approved-card-sample"
+    },
+    "G2": {
+      "path": "G2.png",
+      "kind": "approved-card-sample"
+    },
+    "G3": {
+      "path": "G3.png",
+      "kind": "approved-card-sample"
+    },
+    "G4": {
+      "path": "G4.png",
+      "kind": "approved-card-sample"
+    },
+    "G5": {
+      "path": "G5.png",
+      "kind": "approved-card-sample"
+    },
+    "G6": {
+      "path": "G6.png",
+      "kind": "approved-card-sample"
+    },
+    "T1": {
+      "path": "T1.png",
+      "kind": "approved-card-sample"
+    },
+    "T2": {
+      "path": "T2.png",
+      "kind": "approved-card-sample"
+    },
+    "T3": {
+      "path": "T3.png",
+      "kind": "approved-card-sample"
+    },
+    "T4": {
+      "path": "T4.png",
+      "kind": "approved-card-sample"
+    },
+    "T5": {
+      "path": "T5.png",
+      "kind": "approved-card-sample"
+    },
+    "T6": {
+      "path": "T6.png",
+      "kind": "approved-card-sample"
+    },
+    "F1": {
+      "path": "F1.png",
+      "source": "footer-layouts/F1.png",
+      "width": 750,
+      "height": 1992
+    },
+    "F2": {
+      "path": "F2.png",
+      "source": "footer-layouts/F2.png",
+      "width": 750,
+      "height": 452
+    },
+    "F3": {
+      "path": "F3.png",
+      "source": "core-layouts/native/67854-14365.png",
+      "width": 750,
+      "height": 908
+    },
+    "more": {
+      "path": "more.png",
+      "source": "core-layouts/native/more-menu.png",
+      "width": 750,
+      "height": 886
+    },
+    "S1-loggedOut": {
+      "path": "S1-loggedOut.png",
+      "source": "sidebar-styles/S1-loggedOut.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S1-loggedIn": {
+      "path": "S1-loggedIn.png",
+      "source": "sidebar-styles/S1-loggedIn.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S2-loggedOut": {
+      "path": "S2-loggedOut.png",
+      "source": "sidebar-styles/S2-loggedOut.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S2-loggedIn": {
+      "path": "S2-loggedIn.png",
+      "source": "sidebar-styles/S2-loggedIn.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S3-loggedOut": {
+      "path": "S3-loggedOut.png",
+      "source": "sidebar-styles/S3-loggedOut.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S3-loggedIn": {
+      "path": "S3-loggedIn.png",
+      "source": "sidebar-styles/S3-loggedIn.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S4-loggedOut": {
+      "path": "S4-loggedOut.png",
+      "source": "sidebar-styles/S4-loggedOut.png",
+      "width": 750,
+      "height": 1334
+    },
+    "S4-loggedIn": {
+      "path": "S4-loggedIn.png",
+      "source": "sidebar-styles/S4-loggedIn.png",
+      "width": 750,
+      "height": 1334
+    },
+    "BN1-loggedOut": {
+      "sourceId": "65827:16787",
+      "width": 750,
+      "height": 160,
+      "path": "BN1-loggedOut.png",
+      "status": "native-auth-template"
+    },
+    "BN1-loggedIn": {
+      "sourceId": "67958:20536",
+      "width": 750,
+      "height": 160,
+      "path": "BN1-loggedIn.png",
+      "status": "native-auth-template"
+    },
+    "BN2-loggedOut": {
+      "sourceId": "65827:16790",
+      "width": 750,
+      "height": 124,
+      "path": "BN2-loggedOut.png",
+      "status": "native-auth-template"
+    },
+    "BN2-loggedIn": {
+      "sourceId": "67958:20570",
+      "width": 750,
+      "height": 124,
+      "path": "BN2-loggedIn.png",
+      "status": "native-auth-template"
+    },
+    "platform-T1": {
+      "key": "T1",
+      "sourceId": "67906:20685",
+      "name": "样式=T1 欧美样式",
+      "x": 770,
+      "y": 100,
+      "width": 710,
+      "height": 319,
+      "logicalWidth": 710,
+      "logicalHeight": 318.6666666666667,
+      "dividerGap": 20,
+      "columns": 4,
+      "path": "platform-T1.png",
+      "kind": "native-platform-module",
+      "exportHeight": 319,
+      "cardGap": 20
+    },
+    "platform-T2": {
+      "key": "T2",
+      "sourceId": "67906:20727",
+      "name": "样式=T2 左图样式",
+      "x": 770,
+      "y": 491.666687,
+      "width": 710,
+      "height": 369,
+      "logicalWidth": 710,
+      "logicalHeight": 400.173065,
+      "dividerGap": 20,
+      "columns": 1,
+      "path": "platform-T2.png",
+      "kind": "native-platform-module"
+    },
+    "platform-T3": {
+      "key": "T3",
+      "sourceId": "67906:20769",
+      "name": "样式=T3 右图样式",
+      "x": 770,
+      "y": 939.839722,
+      "width": 710,
+      "height": 369,
+      "logicalWidth": 710,
+      "logicalHeight": 400.173065,
+      "dividerGap": 20,
+      "columns": 1,
+      "path": "platform-T3.png",
+      "kind": "native-platform-module"
+    },
+    "platform-T4": {
+      "key": "T4",
+      "sourceId": "67906:20811",
+      "name": "样式=T4 圆形样式",
+      "x": 770,
+      "y": 1388.012817,
+      "width": 710,
+      "height": 289,
+      "logicalWidth": 710,
+      "logicalHeight": 288.5,
+      "dividerGap": 20,
+      "columns": 4,
+      "path": "platform-T4.png",
+      "kind": "native-platform-module"
+    },
+    "platform-T5": {
+      "key": "T5",
+      "sourceId": "67906:20853",
+      "name": "样式=T5 方形样式",
+      "x": 770,
+      "y": 1724.512817,
+      "width": 710,
+      "height": 286,
+      "logicalWidth": 710,
+      "logicalHeight": 285.5,
+      "dividerGap": 20,
+      "columns": 4,
+      "path": "platform-T5.png",
+      "kind": "native-platform-module",
+      "exportHeight": 286,
+      "cardGap": 20
+    },
+    "platform-T6": {
+      "key": "T6",
+      "sourceId": "67906:20895",
+      "name": "样式=T6 长方形样式",
+      "x": 770,
+      "y": 2061.012817,
+      "width": 710,
+      "height": 296,
+      "logicalWidth": 710,
+      "logicalHeight": 295.448486,
+      "dividerGap": 20,
+      "columns": 2,
+      "exportHeight": 296,
+      "path": "platform-T6.png",
+      "kind": "native-platform-module"
+    },
+    "67914:20901": {
+      "sourceId": "67914:20901",
+      "path": "67914-20901.png",
+      "source": "core-layouts/native/67914-20901.png",
+      "width": 710,
+      "height": 64,
+      "name": "布局=S2 全宽输入框（右侧放大镜）"
+    },
+    "67944:20653": {
+      "name": "欧美版",
+      "sourceId": "67944:20653",
+      "path": "67944-20653.png",
+      "width": 710,
+      "height": 969
+    },
+    "67944:20716": {
+      "name": "经典版",
+      "sourceId": "67944:20716",
+      "path": "67944-20716.png",
+      "width": 710,
+      "height": 562
+    },
+    "67944:20794": {
+      "name": "竖版",
+      "sourceId": "67944:20794",
+      "path": "67944-20794.png",
+      "width": 710,
+      "height": 783
+    },
+    "67944:20872": {
+      "name": "圆版",
+      "sourceId": "67944:20872",
+      "path": "67944-20872.png",
+      "width": 710,
+      "height": 633
+    },
+    "67944:20950": {
+      "name": "横版",
+      "sourceId": "67944:20950",
+      "path": "67944-20950.png",
+      "width": 710,
+      "height": 601
+    },
+    "67952:20473": {
+      "sourceId": "67952:20473",
+      "name": "经典版 3列",
+      "path": "67952-20473.png",
+      "width": 710,
+      "height": 762
+    },
+    "67954:20467": {
+      "sourceId": "67954:20467",
+      "name": "欧美版小卡 3列",
+      "path": "67954-20467.png",
+      "width": 710,
+      "height": 1002
+    },
+    "67954:20531": {
+      "sourceId": "67954:20531",
+      "name": "方版 3列",
+      "path": "67954-20531.png",
+      "width": 710,
+      "height": 795
+    },
+    "67954:20610": {
+      "sourceId": "67954:20610",
+      "name": "圆版 3列",
+      "path": "67954-20610.png",
+      "width": 710,
+      "height": 788
+    },
+    "67954:20689": {
+      "sourceId": "67954:20689",
+      "name": "横版 2列",
+      "path": "67954-20689.png",
+      "width": 710,
+      "height": 824
+    },
+    "67954:20753": {
+      "sourceId": "67954:20753",
+      "name": "竖版 3列",
+      "path": "67954-20753.png",
+      "width": 710,
+      "height": 979
+    },
+    "67958:20536": {
+      "sourceId": "67958:20536",
+      "width": 750,
+      "height": 160,
+      "path": "67958-20536.png"
+    },
+    "67958:20570": {
+      "sourceId": "67958:20570",
+      "width": 750,
+      "height": 124,
+      "path": "67958-20570.png"
+    },
+    "67966:21134": {
+      "name": "G1 欧美版 3列",
+      "sourceId": "67966:21134",
+      "wideSourceId": "67944:20653",
+      "path": "67966-21134.png",
+      "width": 596,
+      "height": 817
+    },
+    "67966:21485": {
+      "name": "G1 欧美版 小号 3列",
+      "sourceId": "67966:21485",
+      "wideSourceId": "67954:20467",
+      "path": "67966-21485.png",
+      "width": 596,
+      "height": 851
+    },
+    "67966:21434": {
+      "name": "G2 经典版 3列",
+      "sourceId": "67966:21434",
+      "wideSourceId": "67952:20473",
+      "path": "67966-21434.png",
+      "width": 596,
+      "height": 648
+    },
+    "67966:21185": {
+      "name": "G2 经典版 4列",
+      "sourceId": "67966:21185",
+      "wideSourceId": "67944:20716",
+      "path": "67966-21185.png",
+      "width": 596,
+      "height": 477
+    },
+    "67966:21674": {
+      "name": "G3 竖版 3列",
+      "sourceId": "67966:21674",
+      "wideSourceId": "67954:20753",
+      "path": "67966-21674.png",
+      "width": 596,
+      "height": 827
+    },
+    "67966:21251": {
+      "name": "G3 竖版 4列",
+      "sourceId": "67966:21251",
+      "wideSourceId": "67944:20794",
+      "path": "67966-21251.png",
+      "width": 596,
+      "height": 669
+    },
+    "67966:21536": {
+      "name": "G4 方版 3列",
+      "sourceId": "67966:21536",
+      "wideSourceId": "67954:20531",
+      "path": "67966-21536.png",
+      "width": 596,
+      "height": 681
+    },
+    "67966:21040": {
+      "name": "G4 方版 4列",
+      "sourceId": "67966:21040",
+      "wideSourceId": "65826:452478",
+      "path": "67966-21040.png",
+      "width": 596,
+      "height": 614
+    },
+    "67966:21587": {
+      "name": "G5 圆版 3列",
+      "sourceId": "67966:21587",
+      "wideSourceId": "67954:20610",
+      "path": "67966-21587.png",
+      "width": 596,
+      "height": 674
+    },
+    "67966:21317": {
+      "name": "G5 圆版 4列",
+      "sourceId": "67966:21317",
+      "wideSourceId": "67944:20872",
+      "path": "67966-21317.png",
+      "width": 596,
+      "height": 548
+    },
+    "67966:21638": {
+      "name": "G6 横版 2列",
+      "sourceId": "67966:21638",
+      "wideSourceId": "67954:20689",
+      "path": "67966-21638.png",
+      "width": 596,
+      "height": 718
+    },
+    "67966:21383": {
+      "name": "G6 横版 3列",
+      "sourceId": "67966:21383",
+      "wideSourceId": "67944:20950",
+      "path": "67966-21383.png",
+      "width": 596,
+      "height": 530
+    },
+    "67966:21869": {
+      "name": "T1 欧美样式",
+      "sourceId": "67966:21869",
+      "wideSourceId": "67906:20685",
+      "path": "67966-21869.png",
+      "width": 596,
+      "height": 371,
+      "columns": 3,
+      "cardGap": 20
+    },
+    "67966:21910": {
+      "name": "T2 左图样式",
+      "sourceId": "67966:21910",
+      "wideSourceId": "67906:20727",
+      "path": "67966-21910.png",
+      "width": 596,
+      "height": 324
+    },
+    "67966:21937": {
+      "name": "T3 右图样式",
+      "sourceId": "67966:21937",
+      "wideSourceId": "67906:20769",
+      "path": "67966-21937.png",
+      "width": 596,
+      "height": 324
+    },
+    "67966:21964": {
+      "name": "T4 圆形样式",
+      "sourceId": "67966:21964",
+      "wideSourceId": "67906:20811",
+      "path": "67966-21964.png",
+      "width": 596,
+      "height": 309,
+      "columns": 3,
+      "cardGap": 20
+    },
+    "67966:22005": {
+      "name": "T5 方形样式",
+      "sourceId": "67966:22005",
+      "wideSourceId": "67906:20853",
+      "path": "67966-22005.png",
+      "width": 596,
+      "height": 309,
+      "columns": 3,
+      "cardGap": 20
+    },
+    "67966:22046": {
+      "name": "T6 长方形样式",
+      "sourceId": "67966:22046",
+      "wideSourceId": "67906:20895",
+      "path": "67966-22046.png",
+      "width": 596,
+      "height": 267,
+      "columns": 2,
+      "cardGap": 20
+    },
+    "65827:16631": {
+      "sourceId": "65827:16631",
+      "path": "65827-16631.png",
+      "width": 528,
+      "height": 52,
+      "name": "八个社群入口"
+    },
+    "67898:20011": {
+      "sourceId": "67898:20011",
+      "path": "67898-20011.png",
+      "width": 564,
+      "height": 791,
+      "name": "更多菜单"
+    }
+  },
+  "platformSectionId": "67904:20681"
+}

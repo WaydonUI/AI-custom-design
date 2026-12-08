@@ -1,0 +1,93 @@
+{
+  "width": 750,
+  "contentWidth": 710,
+  "sideMargin": 20,
+  "source": {
+    "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+    "pageNodeId": "65826:371840",
+    "sectionNodeId": "65827:16751",
+    "contentWidth": 710,
+    "pageWidth": 750,
+    "sideMargin": 20
+  },
+  "content": "content.json",
+  "contentStatus": "mixed-reference-and-suggested",
+  "choices": [
+    {
+      "id": "F1",
+      "canvas": [
+        750,
+        1992
+      ],
+      "sourceCanvas": [
+        750,
+        1992
+      ],
+      "nodeId": "6240:8808",
+      "fileKey": "10vz65hunghJhuMqeuHyUw",
+      "source": "source/skin-footer-style1.png",
+      "prototype": "F1.png"
+    },
+    {
+      "id": "F2",
+      "canvas": [
+        750,
+        452
+      ],
+      "sourceCanvas": [
+        710,
+        452
+      ],
+      "nodeId": "65827:16743",
+      "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+      "source": "source/F1.png",
+      "prototype": "F2.png"
+    },
+    {
+      "id": "F3",
+      "canvas": [
+        750,
+        668
+      ],
+      "sourceCanvas": [
+        710,
+        668
+      ],
+      "nodeId": "65827:16749",
+      "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+      "source": "source/F3.png",
+      "prototype": "F3.png"
+    }
+  ],
+  "partnerLogoCatalog": "partner-logos.json",
+  "F2Partners": [
+    "PG",
+    "JDB",
+    "CQ9",
+    "AG",
+    "BBIN",
+    "LEG",
+    "EVO",
+    "KY"
+  ],
+  "F3States": {
+    "collapsed": "F3.png",
+    "expanded": "F3-expanded.png",
+    "display": "F3-about-collapsed.png",
+    "displayState": {
+      "about": "collapsed",
+      "help": "expanded",
+      "contact": "expanded"
+    },
+    "comparison": "F3-states.png",
+    "expandedCanvas": [
+      750,
+      1052
+    ],
+    "displayCanvas": [
+      750,
+      908
+    ]
+  },
+  "note": "Template dimensions are layout references, not backend upload specifications."
+}

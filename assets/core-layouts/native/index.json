@@ -1,0 +1,573 @@
+{
+  "updatedDate": "2026-12-03",
+  "targetFileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+  "pageNodeId": "65826:371840",
+  "coreOrder": [
+    "initial-dialog:customizationLevel+banner+cards",
+    "confirm-composed-home-template"
+  ],
+  "authStage": [
+    "topbar",
+    "midnav",
+    "bottomnav",
+    "sidebar-if-needed"
+  ],
+  "otherLayouts": "Keep confirmed/current Demo layouts; offer templates only on owner layout feedback.",
+  "additionalModules": [
+    "search",
+    "promo",
+    "jackpot",
+    "rank",
+    "app-download",
+    "footer"
+  ],
+  "colorAndStyleAfterAdditionalModules": true,
+  "iconSource": {
+    "fileKey": "3sRhwDcGRm9skXMvXNKYWI",
+    "parentNodeId": "521:28854",
+    "functionGroupNodeId": "523:121970",
+    "gameTypeGroupNodeId": "517:15091",
+    "communicationGroupNodeId": "517:15128",
+    "colorPolicy": "Retain actual source appearance: gray stays gray and colored icons stay colored."
+  },
+  "moreMenu": {
+    "sourceFileKey": "10vz65hunghJhuMqeuHyUw",
+    "sourceNodeId": "46179:43451",
+    "frameId": "67873:16936",
+    "instanceId": "67873:16938",
+    "iconOverlayId": "67879:19651",
+    "preview": "more-menu.png",
+    "activeEntries": 37,
+    "removedEntries": [
+      "夜间模式"
+    ],
+    "sourceIconCount": 34,
+    "badges": false,
+    "sizeMarks": false,
+    "prototypeScrollingConfigured": false,
+    "templateStates": "Reference only; logged-out/logged-in entry lists still require owner confirmation.",
+    "mappings": [
+      {
+        "index": 0,
+        "key": "support",
+        "id": "67879:19652",
+        "x": 31.5,
+        "y": 16.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24453;4680:15585"
+      },
+      {
+        "index": 1,
+        "key": "withdraw",
+        "id": "67879:19655",
+        "x": 136.5,
+        "y": 16.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24454;4680:15585"
+      },
+      {
+        "index": 2,
+        "key": "deposit",
+        "id": "67879:19658",
+        "x": 241.5,
+        "y": 16.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24455;4680:15585"
+      },
+      {
+        "index": 4,
+        "key": "task",
+        "id": "67879:19662",
+        "x": 451.5,
+        "y": 16.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24457;4680:15585"
+      },
+      {
+        "index": 6,
+        "key": "rebate",
+        "id": "67879:19665",
+        "x": 136.5,
+        "y": 130.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24458;4680:15585"
+      },
+      {
+        "index": 7,
+        "key": "feedback",
+        "id": "67879:19669",
+        "x": 241.5,
+        "y": 130.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24459;4680:15585"
+      },
+      {
+        "index": 8,
+        "key": "security",
+        "id": "67879:19674",
+        "x": 346.5,
+        "y": 130.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24460;4680:15585"
+      },
+      {
+        "index": 9,
+        "key": "app",
+        "id": "67879:19678",
+        "x": 451.5,
+        "y": 130.01852416992188,
+        "w": 57,
+        "h": 49.96296310424805,
+        "oldId": "I67873:16938;46179:42088;5489:24461;4680:15585"
+      },
+      {
+        "index": 10,
+        "key": "my-record",
+        "id": "67892:20071",
+        "x": 31.5,
+        "y": 244.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;39464:35898;4680:15585"
+      },
+      {
+        "index": 11,
+        "key": "profile",
+        "id": "67879:19688",
+        "x": 136.5,
+        "y": 244.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24462;4680:15585"
+      },
+      {
+        "index": 13,
+        "key": "withdraw-management",
+        "id": "67879:19693",
+        "x": 346.5,
+        "y": 244.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24467;4680:15585"
+      },
+      {
+        "index": 14,
+        "key": "language",
+        "id": "67879:19697",
+        "x": 451.5,
+        "y": 244.0625,
+        "w": 57,
+        "h": 49.875,
+        "oldId": "I67873:16938;46179:42088;5489:24468;4680:15585"
+      },
+      {
+        "index": 15,
+        "key": "audit",
+        "id": "67882:20061",
+        "oldId": "I67873:16938;46179:42088;5489:24469;4680:15585",
+        "x": 31.5,
+        "y": 358.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 16,
+        "key": "no-wallet",
+        "id": "67892:20074",
+        "oldId": "I67873:16938;46179:42088;24324:52638;29764:28707",
+        "x": 143,
+        "y": 363.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 22,
+        "key": "fund",
+        "id": "67882:20075",
+        "oldId": "I67873:16938;46179:42088;5489:24475;4680:15585",
+        "x": 241.5,
+        "y": 472.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 23,
+        "key": "record",
+        "id": "67892:20076",
+        "oldId": "I67873:16938;46179:42088;27311:29566;4680:15585",
+        "x": 346.5,
+        "y": 472.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 27,
+        "key": "find-us",
+        "id": "67882:20080",
+        "oldId": "I67873:16938;46179:42088;5489:24480;4680:15585",
+        "x": 136.5,
+        "y": 586.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 28,
+        "key": "credit",
+        "id": "67882:20085",
+        "oldId": "I67873:16938;46179:42088;5489:24481;4680:15585",
+        "x": 241.5,
+        "y": 586.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 30,
+        "key": "support-deposit",
+        "id": "67892:20078",
+        "oldId": "I67873:16938;46179:42088;5489:24483;4680:15585",
+        "x": 451.5,
+        "y": 586.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 31,
+        "key": "self-exclusion",
+        "id": "67882:20104",
+        "oldId": "I67873:16938;46179:42088;5489:24484;4680:15585",
+        "x": 31.5,
+        "y": 700.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 32,
+        "key": "share",
+        "id": "67882:20113",
+        "oldId": "I67873:16938;46179:42088;5489:24485;4680:15585",
+        "x": 136.5,
+        "y": 700.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 33,
+        "key": "more-recent",
+        "id": "67892:20083",
+        "oldId": "I67873:16938;46179:42088;5489:24486;4680:15585",
+        "x": 241.5,
+        "y": 700.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 34,
+        "key": "more-favorite",
+        "id": "67892:20086",
+        "oldId": "I67873:16938;46179:42088;5489:24488;4680:15585",
+        "x": 346.5,
+        "y": 700.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 35,
+        "key": "more-trial",
+        "id": "67892:20089",
+        "oldId": "I67873:16938;46179:42088;5489:24489;4680:15585",
+        "x": 451.5,
+        "y": 700.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 12,
+        "key": "claim",
+        "oldId": "I67873:16938;46179:42088;5489:24466;4680:15585",
+        "id": "67893:20011",
+        "x": 241.5,
+        "y": 244.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 24,
+        "key": "claim-record",
+        "oldId": "I67873:16938;46179:42088;5489:24476;4680:15585",
+        "id": "67893:20022",
+        "x": 451.5,
+        "y": 472.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 36,
+        "key": "discover",
+        "oldId": "I67873:16938;46179:42088;5489:24490;4680:15585",
+        "id": "67893:20027",
+        "x": 31.5,
+        "y": 814.0625,
+        "w": 57,
+        "h": 49.875
+      },
+      {
+        "index": 17,
+        "key": "login-facebook",
+        "oldId": "I67873:16938;46179:42088;5489:24470;29764:28707",
+        "id": "67893:20038",
+        "x": 248,
+        "y": 363.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 18,
+        "key": "login-google",
+        "oldId": "I67873:16938;46179:42088;5489:24471;29764:28707",
+        "id": "67893:20040",
+        "x": 353,
+        "y": 363.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 19,
+        "key": "login-line",
+        "oldId": "I67873:16938;46179:42088;5489:24472;29764:28707",
+        "id": "67894:20011",
+        "x": 458,
+        "y": 363.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 20,
+        "key": "login-telegram",
+        "oldId": "I67873:16938;46179:42088;5489:24473;29764:28707",
+        "id": "67894:20013",
+        "x": 38,
+        "y": 477.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 21,
+        "key": "login-zalo",
+        "oldId": "I67873:16938;46179:42088;5489:24474;29764:28707",
+        "id": "67894:20015",
+        "x": 143,
+        "y": 477.75,
+        "w": 44,
+        "h": 38.5
+      },
+      {
+        "index": 25,
+        "key": "blindbox",
+        "oldId": "I67873:16938;46179:42088;5489:24477;29040:32129",
+        "id": "67896:20011",
+        "x": 17,
+        "y": 560,
+        "w": 86,
+        "h": 86
+      },
+      {
+        "index": 29,
+        "key": "lucky-draw",
+        "oldId": "I67873:16938;46179:42088;5489:24482;4701:8315",
+        "id": "67896:20013",
+        "x": 340,
+        "y": 575,
+        "w": 70,
+        "h": 70
+      }
+    ],
+    "exportFrameId": "67898:20011",
+    "componentPreview": "more-menu-component.png",
+    "colorPolicy": "Source gray icons stay gray; source colored icons stay colored."
+  },
+  "validation": {
+    "menu": {
+      "width": 540,
+      "height": 790,
+      "activeEntries": 37,
+      "columns": 5
+    },
+    "visibleBadges": 0,
+    "visibleSizeMarks": 0,
+    "nightVisible": false,
+    "sourceIcons": 34,
+    "midShareEarn": [
+      {
+        "id": "65826:451289",
+        "labels": [
+          "分享赚钱"
+        ]
+      },
+      {
+        "id": "65826:451292",
+        "labels": [
+          "分享赚钱"
+        ]
+      },
+      {
+        "id": "65826:451295",
+        "labels": [
+          "分享赚钱"
+        ]
+      },
+      {
+        "id": "65826:451298",
+        "labels": [
+          "分享赚钱"
+        ]
+      }
+    ]
+  },
+  "previews": [
+    {
+      "path": "topbar-options.png",
+      "nodeId": "65826:450949"
+    },
+    {
+      "path": "banner-options.png",
+      "nodeId": "65826:450984"
+    },
+    {
+      "path": "notice-options.png",
+      "nodeId": "65826:451020"
+    },
+    {
+      "path": "midnav-options.png",
+      "nodeId": "65826:451299"
+    },
+    {
+      "path": "gamemenu-options.png",
+      "nodeId": "65826:451452"
+    },
+    {
+      "path": "bottomnav-options.png",
+      "nodeId": "65827:16791"
+    },
+    {
+      "path": "more-menu.png",
+      "nodeId": "67873:16936"
+    },
+    {
+      "path": "67854-14365.png",
+      "nodeId": "67854:14365"
+    },
+    {
+      "path": "67855-14365.png",
+      "nodeId": "67855:14365"
+    },
+    {
+      "path": "more-menu-component.png",
+      "nodeId": "67898:20011"
+    }
+  ],
+  "initialDialog": {
+    "fields": [
+      "customizationLevel",
+      "banner",
+      "cards.game",
+      "cards.platform"
+    ],
+    "groupCount": 3,
+    "askMissingOnly": true,
+    "preview": "assets/initial-style-options.png",
+    "bannerSource": "assets/initial-options/banner-options.png",
+    "bannerChoices": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ],
+    "customizationLevelOptions": [
+      {
+        "value": "normal",
+        "label": "普通定制（首页）",
+        "url": "https://www.figma.com/design/tmMBxDTDdlbuY8BI2pFaip/%E5%AE%9A%E5%88%B6%E7%89%88%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E-%E5%AF%B9%E5%A4%96?node-id=1-10096&sublayer-id=I1-10096%3B521-28854%3B523-14591&t=mpempQGtY3VyM7N2-1"
+      },
+      {
+        "value": "advanced",
+        "label": "高级定制（首页、登录注册页、下载引导条、APP下载弹窗、游戏二级页、我的页面）",
+        "url": "https://www.figma.com/design/tmMBxDTDdlbuY8BI2pFaip/%E5%AE%9A%E5%88%B6%E7%89%88%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E-%E5%AF%B9%E5%A4%96?node-id=1-15778&sublayer-id=I1-15778%3B243-8348&t=mpempQGtY3VyM7N2-1"
+      },
+      {
+        "value": "comprehensive",
+        "label": "全方位定制（首页、登录注册页、下载引导条、APP下载弹窗、游戏二级页、我的页面、优惠中心、推广）",
+        "url": "https://www.figma.com/design/tmMBxDTDdlbuY8BI2pFaip/%E5%AE%9A%E5%88%B6%E7%89%88%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E-%E5%AF%B9%E5%A4%96?node-id=1-2131&sublayer-id=I1-2131%3B400-4152&t=mpempQGtY3VyM7N2-1"
+      }
+    ]
+  },
+  "authConfirmation": "Confirm both states and four regions together; offer layout templates only on owner feedback.",
+  "templateConfirmation": {
+    "after": "initialDialog",
+    "includes": [
+      "overall-layout",
+      "auth-states",
+      "sidebar-if-needed"
+    ],
+    "before": "additionalModules",
+    "renderer": "local-fixed-module-composition",
+    "script": "scripts/compose_template.py",
+    "cache": "assets/template-modules/index.json"
+  },
+  "platformModules": {
+    "sectionId": "67904:20681",
+    "cardsId": "67906:20933",
+    "modulesId": "67906:20934",
+    "styles": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ],
+    "source": "assets/template-modules/platform-source.json"
+  },
+  "backToTop": {
+    "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+    "sourceNodeId": "65827:16805",
+    "options": "back-to-top-options.png",
+    "nativeSize": [
+      600,
+      172
+    ],
+    "cutoutDefault": false,
+    "cutoutDirectory": "置顶按钮",
+    "styles": {
+      "round": {
+        "nodeId": "65827:16801",
+        "path": "65827-16801.png",
+        "size": [
+          92,
+          92
+        ],
+        "appearance": "上箭头及短横线，无文字标签"
+      },
+      "horizontal": {
+        "nodeId": "67961:125283",
+        "path": "67961-125283.png",
+        "size": [
+          115,
+          56
+        ],
+        "appearance": "火箭及顶部文字"
+      }
+    },
+    "sha256": {
+      "65827-16801.png": "7e416f244de384949fa2ba17475f6c0673aebf68169cfd47ac74ad4983052049",
+      "67961-125283.png": "d6cf903e71c944c18f2371f775614f587151329f0e4be11f9a54dfc1ac4faaa3",
+      "back-to-top-options.png": "16f743883fc5fa976dccd6ad7e5566a1edbec5fec2ce76085e7bbbb5021224d2"
+    }
+  }
+}

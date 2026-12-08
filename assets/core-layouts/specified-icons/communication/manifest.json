@@ -1,0 +1,46 @@
+{
+  "sourceFileKey": "3sRhwDcGRm9skXMvXNKYWI",
+  "parentNodeId": "521:28854",
+  "groupNodeId": "517:15128",
+  "icons": [
+    {
+      "semantic": "message-read",
+      "instanceId": "I521:28854;517:15131",
+      "componentId": "170:2205",
+      "key": "b346d9735ba909229899c7530b51080a587de804",
+      "width": 80,
+      "height": 70,
+      "path": "message-read.svg"
+    },
+    {
+      "semantic": "message-unread",
+      "instanceId": "I521:28854;517:15133",
+      "componentId": "170:2213",
+      "key": "fdf2b758cc4f61c2c31e719e09827420135ce048",
+      "width": 80,
+      "height": 70,
+      "path": "message-unread.svg"
+    },
+    {
+      "semantic": "announcement",
+      "instanceId": "I521:28854;517:15135",
+      "componentId": "170:2234",
+      "key": "b44935ab0e0b5c32fd90074545d47b09fae8a61f",
+      "width": 80,
+      "height": 70,
+      "path": "announcement.svg"
+    },
+    {
+      "semantic": "notification",
+      "instanceId": "I521:28854;517:15137",
+      "componentId": "170:2288",
+      "key": "e8cd87a17c40097399744785c2ca25d91ef3ec48",
+      "width": 80,
+      "height": 70,
+      "path": "notification.svg"
+    }
+  ],
+  "wfColor": "Exact gray source SVG colors, with original white details and transparent masks preserved.",
+  "useSourceInstanceExport": true,
+  "note": "Do not replace these source shapes with a differently styled published blue component."
+}

@@ -1,0 +1,42 @@
+{
+  "width": 750,
+  "source": "Demo customtpl.js F1/F2/F3 and classic module dimensions",
+  "choices": [
+    {
+      "id": "F1",
+      "canvas": [
+        750,
+        343
+      ],
+      "prototype": "F1.png"
+    },
+    {
+      "id": "F2",
+      "canvas": [
+        750,
+        572
+      ],
+      "prototype": "F2.png"
+    },
+    {
+      "id": "F3",
+      "canvas": [
+        750,
+        528
+      ],
+      "prototype": "F3.png"
+    }
+  ],
+  "partnerLogoCatalog": "partner-logos.json",
+  "F1Partners": [
+    "PG",
+    "JDB",
+    "CQ9",
+    "AG",
+    "BBIN",
+    "LEG",
+    "EVO",
+    "KY"
+  ],
+  "note": "Template dimensions are layout references, not backend upload specifications."
+}

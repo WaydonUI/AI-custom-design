@@ -1,0 +1,541 @@
+{
+  "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+  "icons": [
+    {
+      "node": "67981:140000",
+      "file": "game-icon-spec/vectors/icon_dtfl_rm_0.svg"
+    },
+    {
+      "node": "67981:140001",
+      "file": "game-icon-spec/vectors/icon_dtfl_qp_0.svg"
+    },
+    {
+      "node": "67981:140003",
+      "file": "game-icon-spec/vectors/icon_dtfl_by_0.svg"
+    },
+    {
+      "node": "67981:140005",
+      "file": "game-icon-spec/vectors/icon_dtfl_zr_0.svg"
+    },
+    {
+      "node": "67981:140007",
+      "file": "game-icon-spec/vectors/icon_dtfl_dz_0.svg"
+    },
+    {
+      "node": "67981:140009",
+      "file": "game-icon-spec/vectors/icon_dtfl_ty_0.svg"
+    },
+    {
+      "node": "67981:140011",
+      "file": "game-icon-spec/vectors/icon_dtfl_dianjing_0.svg"
+    },
+    {
+      "node": "67981:140013",
+      "file": "game-icon-spec/vectors/icon_dtfl_douji_0.svg"
+    },
+    {
+      "node": "67981:140015",
+      "file": "game-icon-spec/vectors/icon_dtfl_cp_0.svg"
+    },
+    {
+      "node": "67981:140018",
+      "file": "game-icon-spec/vectors/icon_dtfl_sw_0.svg"
+    },
+    {
+      "node": "67981:140019",
+      "file": "game-icon-spec/vectors/icon_dtfl_qkl_0.svg"
+    },
+    {
+      "node": "67981:140022",
+      "file": "game-icon-spec/vectors/icon_dtfl_zj_0.svg"
+    },
+    {
+      "node": "67981:140024",
+      "file": "game-icon-spec/vectors/icon_dtfl_sc_0.svg"
+    },
+    {
+      "node": "67985:140090",
+      "file": "game-icon-spec/color/icon_dtfl_rm_1.svg"
+    },
+    {
+      "node": "67985:140091",
+      "file": "game-icon-spec/color/icon_dtfl_dz_1.svg"
+    },
+    {
+      "node": "67985:140092",
+      "file": "game-icon-spec/color/icon_dtfl_ty_1.svg"
+    },
+    {
+      "node": "67985:140093",
+      "file": "game-icon-spec/color/icon_dtfl_zr_1.svg"
+    },
+    {
+      "node": "67985:140094",
+      "file": "game-icon-spec/color/icon_dtfl_qp_1.svg"
+    },
+    {
+      "node": "67985:140095",
+      "file": "game-icon-spec/color/icon_dtfl_by_1.svg"
+    },
+    {
+      "node": "67985:140096",
+      "file": "game-icon-spec/color/icon_dtfl_cp_1.svg"
+    },
+    {
+      "node": "67985:140097",
+      "file": "game-icon-spec/color/icon_dtfl_dianjing_1.svg"
+    },
+    {
+      "node": "67985:140098",
+      "file": "game-icon-spec/color/icon_dtfl_douji_1.svg"
+    },
+    {
+      "node": "67985:140099",
+      "file": "game-icon-spec/color/icon_dtfl_qkl_1.svg"
+    },
+    {
+      "node": "67985:140100",
+      "file": "game-icon-spec/color/icon_dtfl_sc_1.svg"
+    },
+    {
+      "node": "67985:140101",
+      "file": "game-icon-spec/color/icon_dtfl_zj_1.svg"
+    },
+    {
+      "node": "67985:140102",
+      "file": "game-icon-spec/color/icon_dtfl_sw_1.svg"
+    },
+    {
+      "node": "67981:138901",
+      "file": "mid-icon-spec/vectors/icon_dt_1xx.svg"
+    },
+    {
+      "node": "67981:138903",
+      "file": "mid-icon-spec/vectors/icon_dt_1xx_wd.svg"
+    },
+    {
+      "node": "67981:138905",
+      "file": "mid-icon-spec/vectors/icon_dt_1gg.svg"
+    },
+    {
+      "node": "67981:138907",
+      "file": "mid-icon-spec/vectors/icon_dt_1tz.svg"
+    },
+    {
+      "node": "67981:138912",
+      "file": "mid-icon-spec/vectors/icon_dt_1jh.svg"
+    },
+    {
+      "node": "67981:138915",
+      "file": "mid-icon-spec/vectors/icon_dt_1tzjl.svg"
+    },
+    {
+      "node": "67981:138918",
+      "file": "mid-icon-spec/vectors/icon_dt_1aqzx.svg"
+    },
+    {
+      "node": "67981:138921",
+      "file": "mid-icon-spec/vectors/icon_dt_1yeb.svg"
+    },
+    {
+      "node": "67981:138924",
+      "file": "mid-icon-spec/vectors/icon_dt_1vip.svg"
+    },
+    {
+      "node": "67981:138926",
+      "file": "mid-icon-spec/vectors/icon_dt_1kf.svg"
+    },
+    {
+      "node": "67981:138930",
+      "file": "mid-icon-spec/vectors/icon_dt_1rw.svg"
+    },
+    {
+      "node": "67981:138933",
+      "file": "mid-icon-spec/vectors/icon_dt_1fs.svg"
+    },
+    {
+      "node": "67981:138935",
+      "file": "mid-icon-spec/vectors/icon_dt_1cz.svg"
+    },
+    {
+      "node": "67981:138939",
+      "file": "mid-icon-spec/vectors/icon_dt_1tx.svg"
+    },
+    {
+      "node": "67981:138941",
+      "file": "mid-icon-spec/vectors/icon_dt_1app.svg"
+    },
+    {
+      "node": "67981:138945",
+      "file": "mid-icon-spec/vectors/icon_dt_1xyjk.svg"
+    },
+    {
+      "node": "67981:138948",
+      "file": "mid-icon-spec/vectors/icon_dt_1tg.svg"
+    },
+    {
+      "node": "67981:138951",
+      "file": "mid-icon-spec/vectors/icon_dt_1sc.svg"
+    },
+    {
+      "node": "67981:138954",
+      "file": "mid-icon-spec/vectors/icon_dt_1zj.svg"
+    },
+    {
+      "node": "67981:138957",
+      "file": "mid-icon-spec/vectors/icon_dt_1sw.svg"
+    },
+    {
+      "node": "67981:138960",
+      "file": "mid-icon-spec/vectors/icon_dt_1kfdc.svg"
+    },
+    {
+      "node": "67981:138963",
+      "file": "mid-icon-spec/vectors/icon_dt_1ljfx.svg"
+    },
+    {
+      "node": "67981:138966",
+      "file": "mid-icon-spec/vectors/icon_dt_1jl.svg"
+    },
+    {
+      "node": "67981:138969",
+      "file": "mid-icon-spec/vectors/icon_dt_1lqjl.svg"
+    },
+    {
+      "node": "67981:138972",
+      "file": "mid-icon-spec/vectors/icon_dt_1zhmx.svg"
+    },
+    {
+      "node": "67981:138975",
+      "file": "mid-icon-spec/vectors/icon_dt_1txgl.svg"
+    },
+    {
+      "node": "67981:138978",
+      "file": "mid-icon-spec/vectors/icon_dt_1yjfk.svg"
+    },
+    {
+      "node": "67981:138981",
+      "file": "mid-icon-spec/vectors/icon_dt_1zxqb.svg"
+    },
+    {
+      "node": "67981:138984",
+      "file": "mid-icon-spec/vectors/icon_dt_1yh.svg"
+    },
+    {
+      "node": "67981:138987",
+      "file": "mid-icon-spec/vectors/icon_dt_1sz.svg"
+    },
+    {
+      "node": "67981:138990",
+      "file": "mid-icon-spec/vectors/icon_dt_1grbb.svg"
+    },
+    {
+      "node": "67981:138993",
+      "file": "mid-icon-spec/vectors/icon_dt_1yuyan.svg"
+    },
+    {
+      "node": "67981:138996",
+      "file": "mid-icon-spec/vectors/icon_dt_1gd.svg"
+    },
+    {
+      "node": "67981:139002",
+      "file": "mid-icon-spec/vectors/icon_dt_1gjj.svg"
+    },
+    {
+      "node": "67981:139005",
+      "file": "mid-icon-spec/vectors/icon_dt_1zwjz.svg"
+    },
+    {
+      "node": "67981:139008",
+      "file": "mid-icon-spec/vectors/icon_dt_1zdwm.svg"
+    },
+    {
+      "node": "67981:139011",
+      "file": "mid-icon-spec/vectors/icon_dt_1sszx.svg"
+    },
+    {
+      "node": "67981:139014",
+      "file": "mid-icon-spec/vectors/icon_dt_1wdjl.svg"
+    },
+    {
+      "node": "67981:135320",
+      "file": "bottom-icon-spec/solid/icon_btm_fx.svg"
+    },
+    {
+      "node": "67981:135553",
+      "file": "bottom-icon-spec/solid/icon_btm_sc1.svg"
+    },
+    {
+      "node": "67981:135218",
+      "file": "bottom-icon-spec/solid/icon_btm_sc.svg"
+    },
+    {
+      "node": "67981:135554",
+      "file": "bottom-icon-spec/solid/icon_btm_zj1.svg"
+    },
+    {
+      "node": "67981:135237",
+      "file": "bottom-icon-spec/solid/icon_btm_zj.svg"
+    },
+    {
+      "node": "67981:135555",
+      "file": "bottom-icon-spec/solid/icon_btm_sw1.svg"
+    },
+    {
+      "node": "67981:135242",
+      "file": "bottom-icon-spec/solid/icon_btm_sw.svg"
+    },
+    {
+      "node": "67981:135133",
+      "file": "bottom-icon-spec/solid/icon_btm_ljfx.svg"
+    },
+    {
+      "node": "67981:135488",
+      "file": "bottom-icon-spec/solid/icon_btm_sy1.svg"
+    },
+    {
+      "node": "67981:135414",
+      "file": "bottom-icon-spec/solid/icon_btm_sy.svg"
+    },
+    {
+      "node": "67981:135489",
+      "file": "bottom-icon-spec/solid/icon_btm_yh1.svg"
+    },
+    {
+      "node": "67981:135417",
+      "file": "bottom-icon-spec/solid/icon_btm_yh.svg"
+    },
+    {
+      "node": "67981:135490",
+      "file": "bottom-icon-spec/solid/icon_btm_vip1.svg"
+    },
+    {
+      "node": "67981:135422",
+      "file": "bottom-icon-spec/solid/icon_btm_vip.svg"
+    },
+    {
+      "node": "67981:135491",
+      "file": "bottom-icon-spec/solid/icon_btm_yeb1.svg"
+    },
+    {
+      "node": "67981:135420",
+      "file": "bottom-icon-spec/solid/icon_btm_yeb.svg"
+    },
+    {
+      "node": "67981:135494",
+      "file": "bottom-icon-spec/solid/icon_btm_wd1.svg"
+    },
+    {
+      "node": "67981:135427",
+      "file": "bottom-icon-spec/solid/icon_btm_wd.svg"
+    },
+    {
+      "node": "67981:135495",
+      "file": "bottom-icon-spec/solid/icon_btm_kf1.svg"
+    },
+    {
+      "node": "67981:135430",
+      "file": "bottom-icon-spec/solid/icon_btm_kf.svg"
+    },
+    {
+      "node": "67981:135496",
+      "file": "bottom-icon-spec/solid/icon_btm_xyjk1.svg"
+    },
+    {
+      "node": "67981:135432",
+      "file": "bottom-icon-spec/solid/icon_btm_xyjk.svg"
+    },
+    {
+      "node": "67981:135497",
+      "file": "bottom-icon-spec/solid/icon_btm_sszx1.svg"
+    },
+    {
+      "node": "67981:135451",
+      "file": "bottom-icon-spec/solid/icon_btm_sszx.svg"
+    },
+    {
+      "node": "67981:135173",
+      "file": "bottom-icon-spec/solid/icon_btm_tg.svg"
+    },
+    {
+      "node": "67981:135278",
+      "file": "bottom-icon-spec/solid/icon_btm_wdjl.svg"
+    },
+    {
+      "node": "67981:135892",
+      "file": "bottom-icon-spec/solid/icon_btm_dl.svg"
+    },
+    {
+      "node": "67981:135910",
+      "file": "bottom-icon-spec/solid/icon_btm_zc.svg"
+    },
+    {
+      "node": "67981:135942",
+      "file": "bottom-icon-spec/solid/icon_btm_cz.svg"
+    },
+    {
+      "node": "67981:135950",
+      "file": "bottom-icon-spec/solid/icon_btm_tx.svg"
+    },
+    {
+      "node": "67981:135956",
+      "file": "bottom-icon-spec/solid/icon_btm_app.svg"
+    },
+    {
+      "node": "67981:135465",
+      "file": "bottom-icon-spec/solid/icon_btm_fs.svg"
+    },
+    {
+      "node": "67981:136254",
+      "file": "bottom-icon-spec/solid/icon_btm_fs1.svg"
+    },
+    {
+      "node": "67981:135424",
+      "file": "bottom-icon-spec/solid/icon_btm_rw.svg"
+    },
+    {
+      "node": "67981:136257",
+      "file": "bottom-icon-spec/solid/icon_btm_rw1.svg"
+    },
+    {
+      "node": "67981:136372",
+      "file": "bottom-icon-spec/default/icon_btm_sc1.svg"
+    },
+    {
+      "node": "67981:136379",
+      "file": "bottom-icon-spec/default/icon_btm_zj1.svg"
+    },
+    {
+      "node": "67981:136385",
+      "file": "bottom-icon-spec/default/icon_btm_sw1.svg"
+    },
+    {
+      "node": "67981:136398",
+      "file": "bottom-icon-spec/default/icon_btm_sy1.svg"
+    },
+    {
+      "node": "67981:136402",
+      "file": "bottom-icon-spec/default/icon_btm_yh1.svg"
+    },
+    {
+      "node": "67981:136406",
+      "file": "bottom-icon-spec/default/icon_btm_vip1.svg"
+    },
+    {
+      "node": "67981:136409",
+      "file": "bottom-icon-spec/default/icon_btm_yeb1.svg"
+    },
+    {
+      "node": "67981:136412",
+      "file": "bottom-icon-spec/default/icon_btm_wd1.svg"
+    },
+    {
+      "node": "67981:136416",
+      "file": "bottom-icon-spec/default/icon_btm_kf1.svg"
+    },
+    {
+      "node": "67981:136419",
+      "file": "bottom-icon-spec/default/icon_btm_xyjk1.svg"
+    },
+    {
+      "node": "67981:136422",
+      "file": "bottom-icon-spec/default/icon_btm_sszx1.svg"
+    },
+    {
+      "node": "67981:136519",
+      "file": "bottom-icon-spec/default/icon_btm_fs1.svg"
+    },
+    {
+      "node": "67981:136525",
+      "file": "bottom-icon-spec/default/icon_btm_rw1.svg"
+    },
+    {
+      "node": "67981:136570",
+      "file": "bottom-icon-spec/default/icon_btm_sy.svg"
+    },
+    {
+      "node": "67981:136571",
+      "file": "bottom-icon-spec/default/icon_btm_yh.svg"
+    },
+    {
+      "node": "67981:136572",
+      "file": "bottom-icon-spec/default/icon_btm_wd.svg"
+    },
+    {
+      "node": "67981:136573",
+      "file": "bottom-icon-spec/default/icon_btm_yeb.svg"
+    },
+    {
+      "node": "67981:136574",
+      "file": "bottom-icon-spec/default/icon_btm_vip.svg"
+    },
+    {
+      "node": "67981:136575",
+      "file": "bottom-icon-spec/default/icon_btm_kf.svg"
+    },
+    {
+      "node": "67981:136576",
+      "file": "bottom-icon-spec/default/icon_btm_rw.svg"
+    },
+    {
+      "node": "67981:136577",
+      "file": "bottom-icon-spec/default/icon_btm_fs.svg"
+    },
+    {
+      "node": "67981:136578",
+      "file": "bottom-icon-spec/default/icon_btm_xyjk.svg"
+    },
+    {
+      "node": "67981:136579",
+      "file": "bottom-icon-spec/default/icon_btm_sszx.svg"
+    },
+    {
+      "node": "67981:136580",
+      "file": "bottom-icon-spec/default/icon_btm_sc.svg"
+    },
+    {
+      "node": "67981:136581",
+      "file": "bottom-icon-spec/default/icon_btm_zj.svg"
+    },
+    {
+      "node": "67981:136582",
+      "file": "bottom-icon-spec/default/icon_btm_sw.svg"
+    },
+    {
+      "node": "67981:136583",
+      "file": "bottom-icon-spec/default/icon_btm_cz.svg"
+    },
+    {
+      "node": "67981:136584",
+      "file": "bottom-icon-spec/default/icon_btm_tx.svg"
+    },
+    {
+      "node": "67981:136585",
+      "file": "bottom-icon-spec/default/icon_btm_dl.svg"
+    },
+    {
+      "node": "67981:136586",
+      "file": "bottom-icon-spec/default/icon_btm_zc.svg"
+    },
+    {
+      "node": "67981:136587",
+      "file": "bottom-icon-spec/default/icon_btm_app.svg"
+    },
+    {
+      "node": "67981:136588",
+      "file": "bottom-icon-spec/default/icon_btm_tg.svg"
+    },
+    {
+      "node": "67981:136589",
+      "file": "bottom-icon-spec/default/icon_btm_ljfx.svg"
+    },
+    {
+      "node": "67981:136590",
+      "file": "bottom-icon-spec/default/icon_btm_fx.svg"
+    },
+    {
+      "node": "67981:136591",
+      "file": "bottom-icon-spec/default/icon_btm_wdjl.svg"
+    }
+  ]
+}

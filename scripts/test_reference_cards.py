@@ -1,0 +1,167 @@
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from PIL import Image
+import workflow
+from page_layout_audit import audit_image
+from reference_cards import catalog, resolve
+from test_page_layout import job, observed_fixture
+
+
+def reference(kind, size, **details):
+    return dict(id=kind, face=kind + '-face', kind=kind, referenceFaceSize=size, **details)
+
+
+class ReferenceCardTests(unittest.TestCase):
+    def test_twelve_specs_match_the_supplied_table(self):
+        expected = {'games':[(300,400),(180,180),(300,400),(300,300),(300,300),(400,250)],
+                    'platforms':[(300,400),(520,203),(520,203),(400,400),(300,300),(495,246)]}
+        for kind, pool in catalog().items():
+            self.assertEqual([v[1:] for v in pool.values()], expected[kind])
+            for key, (_, w, h) in pool.items():
+                cards, _ = resolve([reference(kind, [w,h], style=key)])
+                self.assertEqual(cards[0]['matchedStyles'], [key])
+                self.assertEqual(cards[0]['assetSize'], [w,h])
+                self.assertEqual(cards[0]['faceSize'], [w,h])
+
+    def test_match_by_category_ratio_type_and_evidence(self):
+        cases = [
+            ('games', [390,245], {}, ['G6']),
+            ('platforms', [390,200], {}, ['T6']),
+            ('games', [170,169], {'shape':'rectangle'}, ['G2']),
+            ('games', [292,287], {'shape':'rectangle'}, ['G4']),
+            ('games', [165,163], {'shape':'circle'}, ['G5']),
+            ('platforms', [190,190], {'shape':'circle'}, ['T4']),
+            ('platforms', [510,200], {'imageSide':'right'}, ['T3']),
+            ('platforms', [510,200], {'imageSide':'left'}, ['T2']),
+            ('platforms', [510,200], {}, ['T2','T3']),
+            ('games', [290,392], {}, ['G1','G3']),
+            ('games', [290,392], {'titlePlacement':'outside-below'}, ['G3']),
+            ('games', [351,352], {'shape':'rectangle', 'referencePageWidth':1500}, ['G2']),
+        ]
+        for kind, size, evidence, keys in cases:
+            with self.subTest(kind=kind, size=size, evidence=evidence):
+                cards, _ = resolve([reference(kind, size, **evidence)])
+                self.assertEqual(cards[0]['matchedStyles'], keys)
+        with self.assertRaisesRegex(ValueError,'没有款式'):
+            resolve([reference('games',[510,200],style='T2')])
+
+    def test_prompt_only_and_both_gateway_states_get_same_targets(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = job(root)
+            measured = reference('platforms',[1020,400],referencePageWidth=1500,
+                                 displayWidth=260,imageSide='right')
+            cfg['layoutSpec'] = {'cards':[measured]}
+            job_path = root/'job.json'
+            job_path.write_text(json.dumps(cfg),encoding='utf-8')
+            command = [sys.executable,'-X','utf8',str(Path(__file__).with_name('reference_cards.py')),str(job_path)]
+            line = subprocess.check_output(command,encoding='utf-8').strip()
+            for state in ('loggedOut','loggedIn'):
+                cfg['authState'] = state
+                if state == 'loggedIn':
+                    cfg['authTemplate'] = dict(topbar=['Logo'], midnav=['Deposit'], bottomnav=['Home'], account='Player')
+                workflow.page(cfg,root,root/'out',False)
+                prompt = (root/'out/page/planned-prompt.txt').read_text(encoding='utf-8')
+                self.assertIn(line,prompt)
+                self.assertIn('520×203px',line)
+                self.assertIn('260×102px',line)
+                self.assertNotIn('510×200',prompt)
+                self.assertNotIn('exact banner slots, card aspect ratios',prompt)
+                self.assertEqual(cfg['layoutSpec']['cards'][0]['faceSize'],[260,102])
+            previous = cfg['layoutSpec']['cards'][0]
+            self.assertEqual(previous['referenceFaceSize'],[1020,400])
+            self.assertEqual(resolve([previous])[0][0],previous)
+
+    def test_wireframe_and_style_reference_use_current_card_targets(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = job(root)
+            cfg.update(artwork='prototype.png',
+                       layout={'platform':'h5','fixed':{'topbar':'T2','bottomnav':'BN2','float':None},'blocks':[]},
+                       geometry={'sourceWidth':750,'sourceHeight':1303,'modules':[{
+                           'module':'bottomnav','option':'BN2',
+                           'rect':{'x':0,'y':1179,'width':750,'height':124},'cells':[]}]},
+                       layoutSpec={'cards':[reference('games',[390,245],shape='rectangle')]})
+            workflow.page(cfg,root,root/'out',False)
+            prompt = (root/'out/page/planned-prompt.txt').read_text(encoding='utf-8')
+            self.assertIn('400×250px',prompt)
+            self.assertIn('Use the specified card target proportions.',prompt)
+            self.assertNotIn('grid, card proportions and control placement',prompt)
+
+    def test_native_fallback_and_owner_source_precedence(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = job(root)
+            manifest = {'geometry':{'sourceHeight':1303, 'sourceWidth':750, 'modules':[
+                {'module':'games','source':'67944:20716','rect':dict(x=20,y=100,width=710,height=662)},
+                {'module':'platforms','id':'right','rect':dict(x=20,y=800,width=710,height=200)}]}}
+            source = Path(__file__).resolve().parents[1]/'assets/template-modules'
+            index = json.loads((source/'index.json').read_text(encoding='utf-8'))
+            with Image.open(source/index['modules']['67944:20716']['path']) as img:
+                manifest['geometry']['modules'][0]['rect']['height'] = img.height
+            (root/'prototype.json').write_text(json.dumps(manifest),encoding='utf-8')
+            cfg['layoutSpec'] = {'cards':[reference('platforms',[510,200],imageSide='right',moduleId='right')]}
+            def render(dest, action, payload):
+                Image.new('RGB',(payload['width'],payload['height']),'white').save(dest/'original',format='PNG')
+                return {'format':'png'}
+            with patch.object(workflow,'paid',side_effect=render):
+                workflow.page(cfg,root,root/'out',True)
+            prompt = (root/'out/page/prompt.txt').read_text(encoding='utf-8')
+            for term in ('520×203px','180×180px','4列×3行'):
+                self.assertIn(term,prompt)
+            targets = cfg['pageLayoutTargets']['home:loggedOut']['layoutSpec']['cards']
+            self.assertEqual(len(targets),2)
+            self.assertEqual(targets[1]['faceSize'],[126,126])
+            workflow.page(cfg,root,root/'out',False)
+            self.assertEqual(len(cfg['layoutSpec']['cards']),2)
+
+    def test_owner_dimensions_and_legacy_inputs(self):
+        card = reference('platforms', [510,200], ownerAssetSize=[600,240],displayWidth=250)
+        result, lines = resolve([card])
+        self.assertEqual(result[0]['faceSize'],[250,100])
+        self.assertIn('业主指定卡面素材 600×240px',lines[0])
+        legacy = {'id':'first','face':'firstFace','faceSize':[68,43]}
+        self.assertEqual(resolve([legacy]),([legacy],[]))
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = job(root)
+            cfg.update(referenceLayout='non-h5',promptVariant='A',promptVariants={
+                k:'prompt.md' for k in 'ABCD'})
+            cfg['layoutSpec'] = {'cards':[card]}
+            workflow.page(cfg,root,root/'out',False)
+            prompt = (root/'out/page/planned-prompt.txt').read_text(encoding='utf-8')
+            self.assertNotIn('卡面素材',prompt)
+            self.assertNotIn('assetSize',cfg['layoutSpec']['cards'][0])
+
+    def test_external_image_review_uses_page_target(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg,obs = observed_fixture(root)
+            card = cfg['layoutSpec']['cards'][0]
+            del card['aspectRatio'], card['faceSize']
+            card.update(kind='games', referenceFaceSize=[390,245], displayWidth=68)
+            cfg.update(referenceLayout='h5',workflowMode='reference-direct')
+            report = audit_image(cfg,root,obs)
+            self.assertTrue(report['ok'],report['errors'])
+            self.assertTrue(any(m['label']=='first height' and m['target']==43 for m in report['measurements']))
+            card['displayWidth'] = 90
+            self.assertFalse(audit_image(cfg,root,obs)['ok'])
+
+    def test_generation_question_lists_three_methods_in_chat(self):
+        skill = (Path(__file__).resolve().parents[1]/'SKILL.md').read_text(encoding='utf-8')
+        section = skill.split('## 提示词完成后询问生成方式', 1)[1].split('\n## ', 1)[0]
+        message = re.search(r'```markdown\n(.*?)\n```', section, re.S).group(1)
+        self.assertEqual(message.splitlines(), [
+            '**你希望怎样生成？**', '',
+            '1. **由AI生成**，选好方案后由 AI 生图。',
+            '2. **自己在其他平台生成**，填写方案和平台名。',
+            '3. **暂时只保存提示词**。',
+        ])
+        self.assertNotIn('request_user_input', section)

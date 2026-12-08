@@ -1,0 +1,50 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "fileKey": "10vz65hunghJhuMqeuHyUw",
+      "nodeId": "4153:36569",
+      "width": 300,
+      "height": 3869
+    },
+    {
+      "id": "S2",
+      "fileKey": "CCam8J0gtRUrlUwK8O9uho",
+      "nodeId": "3648:31220",
+      "width": 430,
+      "height": 2654
+    },
+    {
+      "id": "S3",
+      "fileKey": "BZ1scUyi6Lwc1RDzxL66mE",
+      "nodeId": "113:4630",
+      "width": 535,
+      "height": 1541
+    },
+    {
+      "id": "S4",
+      "fileKey": "vzm2VnPzC5iR21Hp89F45j",
+      "nodeId": "5180:38245",
+      "width": 750,
+      "height": 3238
+    }
+  ],
+  "variants": [
+    {
+      "id": "S1",
+      "state": "loggedIn",
+      "fileKey": "10vz65hunghJhuMqeuHyUw",
+      "nodeId": "10491:22356",
+      "width": 300,
+      "height": 3211
+    },
+    {
+      "id": "S2",
+      "state": "loggedOut",
+      "fileKey": "CCam8J0gtRUrlUwK8O9uho",
+      "nodeId": "2317:67086",
+      "width": 430,
+      "height": 2676
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "fileKey": "3sRhwDcGRm9skXMvXNKYWI",
+  "groupId": "I521:28854;517:15091",
+  "exports": [
+    {
+      "semantic": "hot",
+      "instanceId": "I521:28854;517:15093",
+      "componentId": "150:1487",
+      "key": "414d344ecd44e94a5c970cde57054caf98982c13",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "hot.svg"
+    },
+    {
+      "semantic": "chess",
+      "instanceId": "I521:28854;517:15094",
+      "componentId": "150:1486",
+      "key": "c7c52dc1d04285c4803c6aba29111f4cc94a179b",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "chess.svg"
+    },
+    {
+      "semantic": "fishing",
+      "instanceId": "I521:28854;517:15096",
+      "componentId": "150:1478",
+      "key": "aedc9c98254f2c37db728dba9d700a781d01d9aa",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "fishing.svg"
+    },
+    {
+      "semantic": "live",
+      "instanceId": "I521:28854;517:15098",
+      "componentId": "150:1483",
+      "key": "a44a376a88f6c1603c2227360c0c40e69197244b",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "live.svg"
+    },
+    {
+      "semantic": "electronic",
+      "instanceId": "I521:28854;517:15100",
+      "componentId": "150:1482",
+      "key": "7297a169bb09527e64d1146f8de4246091797127",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "electronic.svg"
+    },
+    {
+      "semantic": "sports",
+      "instanceId": "I521:28854;517:15102",
+      "componentId": "150:1481",
+      "key": "2ca3b4d2adddb176083766c31c4b3f280c9194b6",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "sports.svg"
+    },
+    {
+      "semantic": "esports",
+      "instanceId": "I521:28854;517:15104",
+      "componentId": "150:1480",
+      "key": "b9535cc830968a0bb326851d2547f5845cc3b830",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "esports.svg"
+    },
+    {
+      "semantic": "cockfight",
+      "instanceId": "I521:28854;517:15106",
+      "componentId": "150:1485",
+      "key": "37b59d7cb9094d0f024c414630ac531c80f05b0d",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "cockfight.svg"
+    },
+    {
+      "semantic": "lottery",
+      "instanceId": "I521:28854;517:15108",
+      "componentId": "150:1484",
+      "key": "e81529245cef9d90797f5628e7321ee2a7732431",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "lottery.svg"
+    },
+    {
+      "semantic": "trial",
+      "instanceId": "I521:28854;517:15111",
+      "componentId": "150:1479",
+      "key": "4c6c194ef7a9f4aae9f92f72bfe95918340f161c",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "trial.svg"
+    },
+    {
+      "semantic": "blockchain",
+      "instanceId": "I521:28854;517:15112",
+      "componentId": "150:1477",
+      "key": "37d20ec6bee474fc1f03b02187053349a6eb4db7",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "blockchain.svg"
+    },
+    {
+      "semantic": "recent",
+      "instanceId": "I521:28854;517:15115",
+      "componentId": "150:1476",
+      "key": "626bb0fe1fd0fb52cb337ca044ad8a5e1a5417b9",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "recent.svg"
+    },
+    {
+      "semantic": "favorite",
+      "instanceId": "I521:28854;517:15117",
+      "componentId": "150:1475",
+      "key": "c2e063707a345394bc3894f0ca80925584bc7bd2",
+      "width": 100.55248260498047,
+      "height": 76,
+      "path": "favorite.svg"
+    }
+  ]
+}

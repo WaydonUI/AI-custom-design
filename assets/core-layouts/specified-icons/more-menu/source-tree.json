@@ -1,0 +1,4833 @@
+{
+  "fileKey": "10vz65hunghJhuMqeuHyUw",
+  "sourceNodeId": "46179:43451",
+  "pageId": "0:26879",
+  "format": "layout-text-and-icon-references",
+  "source": {
+    "id": "46179:43451",
+    "type": "COMPONENT",
+    "name": "状态=平台标准时区",
+    "x": 1161,
+    "y": 17,
+    "width": 540,
+    "height": 790,
+    "layoutMode": "VERTICAL",
+    "layoutWrap": "NO_WRAP",
+    "itemSpacing": 0,
+    "counterAxisSpacing": 0,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "primaryAxisSizingMode": "AUTO",
+    "counterAxisSizingMode": "FIXED",
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "clipsContent": false,
+    "overflowDirection": "NONE",
+    "fills": [],
+    "boundVariables": {},
+    "mainComponent": {
+      "id": "46179:43451",
+      "name": "状态=平台标准时区",
+      "key": "b5f99ffd23fe19fbafd2b0163451c67bd8ed6b28",
+      "remote": false
+    }
+  },
+  "dropdown": {
+    "id": "46179:42088",
+    "type": "INSTANCE",
+    "name": "亚太版",
+    "x": 0,
+    "y": 0,
+    "width": 540,
+    "height": 696,
+    "layoutMode": "VERTICAL",
+    "layoutWrap": "NO_WRAP",
+    "itemSpacing": 10,
+    "counterAxisSpacing": 0,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "primaryAxisSizingMode": "AUTO",
+    "counterAxisSizingMode": "FIXED",
+    "primaryAxisAlignItems": "CENTER",
+    "counterAxisAlignItems": "MIN",
+    "clipsContent": false,
+    "overflowDirection": "NONE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": false,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {}
+      }
+    ],
+    "boundVariables": {},
+    "mainComponent": {
+      "id": "5489:24450",
+      "name": "状态=更多最高限制 (自适应，距底部30)",
+      "key": "acd0f661dc1753e508c5b5731ede89ca332b6689",
+      "remote": false
+    }
+  },
+  "content": {
+    "id": "I46179:42088;5489:24452",
+    "type": "FRAME",
+    "name": "内容",
+    "x": 0,
+    "y": 13,
+    "width": 540,
+    "height": 683,
+    "layoutMode": "HORIZONTAL",
+    "layoutWrap": "WRAP",
+    "itemSpacing": 5,
+    "counterAxisSpacing": 2,
+    "paddingLeft": 10,
+    "paddingRight": 10,
+    "paddingTop": 16,
+    "paddingBottom": 10,
+    "primaryAxisSizingMode": "FIXED",
+    "counterAxisSizingMode": "AUTO",
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "clipsContent": true,
+    "overflowDirection": "NONE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:4179:294"
+          }
+        }
+      }
+    ],
+    "boundVariables": {
+      "fills": [
+        {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4179:294"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4179:292"
+        }
+      ]
+    }
+  },
+  "bottom": {
+    "id": "46179:43443",
+    "type": "INSTANCE",
+    "name": "平台标准时间/中部通用样式",
+    "x": 0,
+    "y": 696,
+    "width": 540,
+    "height": 94,
+    "layoutMode": "HORIZONTAL",
+    "layoutWrap": "NO_WRAP",
+    "itemSpacing": 14,
+    "counterAxisSpacing": 0,
+    "paddingLeft": 20,
+    "paddingRight": 20,
+    "paddingTop": 20,
+    "paddingBottom": 20,
+    "primaryAxisSizingMode": "FIXED",
+    "counterAxisSizingMode": "AUTO",
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "CENTER",
+    "clipsContent": false,
+    "overflowDirection": "NONE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.9725490212440491,
+          "g": 0.9725490212440491,
+          "b": 0.9725490212440491
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:4179:293"
+          }
+        }
+      }
+    ],
+    "boundVariables": {
+      "fills": [
+        {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4179:293"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:4179:292"
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "I46179:42088;5489:24453",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 16,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24453;4680:15586",
+          "name": "活动",
+          "characters": "客服",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1311"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24453;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1kf",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "13904:40289",
+            "name": "icon_dt_1kf",
+            "key": "dd3026098f6c31c0aae1899944018ba3d4b06f30",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24454",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 16,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24454;4680:15586",
+          "name": "活动",
+          "characters": "提现",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1310"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24454;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1tx",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46428",
+            "name": "icon_dt_1tx",
+            "key": "5c40361432312d54f84239b6d4e475016ad482b4",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24455",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 16,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24455;4680:15586",
+          "name": "活动",
+          "characters": "存款",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1309"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24455;4680:15594;4709:9978",
+          "name": "94中部111",
+          "characters": "+9%",
+          "x": 8,
+          "y": 0,
+          "width": 40,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24455;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1cz",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46438",
+            "name": "icon_dt_1cz",
+            "key": "dab300b3b2bbb88c720131ffc7c7d8c5da6f20c4",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24456",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 16,
+      "width": 100,
+      "height": 82,
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4691:24680",
+        "name": "样式=盲盒（中部）",
+        "key": "5e183d07a7e31c9a274712e8e5f46f8daddc5706",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24456;4691:24686",
+          "name": "78px",
+          "characters": "78px",
+          "x": 56,
+          "y": 56,
+          "width": 23,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.8526082038879395,
+                "b": 0.8820084929466248
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "I46179:42088;5489:24456;4691:24687",
+          "name": "86x86",
+          "characters": "86x86",
+          "x": 4,
+          "y": 67,
+          "width": 29,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.01568627543747425,
+                "g": 0.7450980544090271,
+                "b": 0.007843137718737125
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4175:41105"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4175:41105"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24456;29374:59119;4701:8930",
+          "name": "94中部111",
+          "characters": "12",
+          "x": 8,
+          "y": 0,
+          "width": 22,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "I46179:42088;5489:24456;4691:24681",
+          "name": "活动",
+          "characters": "活动",
+          "x": 0,
+          "y": 78,
+          "width": 100,
+          "height": 29,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1308"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24457",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 16,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24457;4680:15586",
+          "name": "活动",
+          "characters": "任务",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1314"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24457;4680:15594;4819:7741",
+          "name": "58中部",
+          "characters": "10",
+          "x": 8,
+          "y": 0,
+          "width": 22,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24457;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1rw",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46430",
+            "name": "icon_dt_1rw",
+            "key": "9498b5874f59a6dfd164c683ab47011899947b9a",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;32879:28600",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 130,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;32879:28600;32723:28535",
+          "name": "倒计时",
+          "characters": "02:16:32",
+          "x": 25,
+          "y": 38,
+          "width": 50,
+          "height": 12,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 12,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {
+            "strokes": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4175:41106"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:8fa683dfce53a4d78b9ae6fd09a2da9cb71d1448/24922:69"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;32879:28600;4680:15586",
+          "name": "活动",
+          "characters": "在线宝箱",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:32341:2886"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;32879:28600;4680:15585",
+          "type": "INSTANCE",
+          "name": "在线宝箱/宝箱样式",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "32943:80276",
+            "name": "样式=icon_dt_1zxbx_style1",
+            "key": "bff6d7be38b799b4f7d2c9e1778a23859d971a36",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24458",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 130,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24458;4680:15586",
+          "name": "活动",
+          "characters": "返水",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1316"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24458;4680:15594;4701:8930",
+          "name": "94中部111",
+          "characters": "12",
+          "x": 8,
+          "y": 0,
+          "width": 22,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24458;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1fs",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46435",
+            "name": "icon_dt_1fs",
+            "key": "af433cc7f9012517e461797b3834d71e49759166",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24459",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 130,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24459;4680:15586",
+          "name": "活动",
+          "characters": "有奖反馈",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1317"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24459;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1yjfk",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46450",
+            "name": "icon_dt_1yjfk",
+            "key": "ccecc0a98009a03faaa9a0f5aa60ab2682701fba",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24460",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 130,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24460;4680:15586",
+          "name": "活动",
+          "characters": "安全中心",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1318"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24460;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1aqzx",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46457",
+            "name": "icon_dt_1aqzx",
+            "key": "9a50c96043597b95224fdb177b78f5707dccbadb",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24461",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 130,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24461;4680:15586",
+          "name": "活动",
+          "characters": "APP下载",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1313"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24461;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1app",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46456",
+            "name": "icon_dt_1app",
+            "key": "bd7ccf437ea19402961013aa13f2a675d780c020",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;39464:35898",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 244,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;39464:35898;4680:15586",
+          "name": "活动",
+          "characters": "我的记录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:19245:24754"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;39464:35898;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1wdjl",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": false,
+          "overflowDirection": "NONE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "39426:33439",
+            "name": "icon_dt_1wdjl",
+            "key": "e85d3a78a8b96fb6efff151e9eaa628ccaa6927f",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24462",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 244,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24462;4680:15586",
+          "name": "活动",
+          "characters": "个人资料",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1312"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24462;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1sz",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46439",
+            "name": "icon_dt_1sz",
+            "key": "efe5194e36d1e09320429dd7cf83545f42664e84",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24466",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 244,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24466;4680:15586",
+          "name": "活动",
+          "characters": "待领取",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1319"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24466;4680:15594;4701:8930",
+          "name": "94中部111",
+          "characters": "2",
+          "x": 8,
+          "y": 0,
+          "width": 15,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24466;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1jl",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46441",
+            "name": "icon_dt_1jl",
+            "key": "17b548e9c201a4be2472528006e766ea391b6217",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24467",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 244,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24467;4680:15586",
+          "name": "活动",
+          "characters": "提现管理",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1324"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24467;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1txgl",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46455",
+            "name": "icon_dt_1txgl",
+            "key": "4f8c81fe8eaa8d1a6b26e41bfc1384fc127061d3",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24468",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 244,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24468;4680:15586",
+          "name": "活动",
+          "characters": "语言",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1325"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24468;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1yuyan",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46442",
+            "name": "icon_dt_1yuyan",
+            "key": "925ddf4b3d68b0f449b380b92d191f95223f743c",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24469",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 358,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24469;4680:15586",
+          "name": "活动",
+          "characters": "投注任务",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1326"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24469;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1jh",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46444",
+            "name": "icon_dt_1jh",
+            "key": "874f08976b37d0fc52b8d6c25e62a62c7ccf1a85",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;24324:52638",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 358,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;24324:52638;29764:26799",
+          "name": "活动",
+          "characters": "NO钱包登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:21989:52680"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24470",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 358,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24470;29764:26799",
+          "name": "活动",
+          "characters": "Facebook 登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1329"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24471",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 358,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24471;29764:26799",
+          "name": "活动",
+          "characters": "Google 登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1330"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24472",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 358,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24472;29764:26799",
+          "name": "活动",
+          "characters": "Line 登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1372"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24473",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 472,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24473;29764:26799",
+          "name": "活动",
+          "characters": "Telegram 登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:9001:12559"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24474",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 472,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "29764:26796",
+        "name": "样式=三方登录（更多菜单）",
+        "key": "ce563d91240fe2b1b347ca288c25cfced950f42e",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24474;29764:26799",
+          "name": "活动",
+          "characters": "Zalo 登录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1568"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24475",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 472,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24475;4680:15586",
+          "name": "活动",
+          "characters": "公积金",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1321"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24475;4680:15594;4819:7745",
+          "name": "58中部",
+          "characters": "58中部",
+          "x": 8,
+          "y": 0,
+          "width": 42,
+          "height": 26,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 18,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24475;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1gjj",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46454",
+            "name": "icon_dt_1gjj",
+            "key": "6c87280ba9c2bdcb2fc6680ff83ce936e47517e7",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;27311:29566",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 472,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;27311:29566;4680:15586",
+          "name": "活动",
+          "characters": "我的战绩",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:27022:2416"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;27311:29566;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1zjkpi",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "27509:5686",
+            "name": "icon_dt_1zjkpi",
+            "key": "b6171f81e416b704ba427b32a4342a1ce26319ff",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24476",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 472,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24476;4680:15586",
+          "name": "活动",
+          "characters": "领取记录",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1320"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24476;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1lqjl",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46440",
+            "name": "icon_dt_1lqjl",
+            "key": "ef78b6bb2999abb85e1008dcdad15f55b9149b4e",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24477",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 586,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4701:8292",
+        "name": "样式=盲盒（更多菜单）",
+        "key": "e1c3b73379e63582664a6b72b65bfe1061825634",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24477;4701:8299",
+          "name": "78px",
+          "characters": "78px",
+          "x": 56,
+          "y": 56,
+          "width": 23,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.8526082038879395,
+                "b": 0.8820084929466248
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "I46179:42088;5489:24477;4701:8300",
+          "name": "86x86",
+          "characters": "86x86",
+          "x": 4,
+          "y": 67,
+          "width": 29,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.01568627543747425,
+                "g": 0.7450980544090271,
+                "b": 0.007843137718737125
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:295"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:295"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24477;4701:8301",
+          "name": "活动",
+          "characters": "盲盒抽奖",
+          "x": 0,
+          "y": 78,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1315"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24479",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 586,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24479;4680:15586",
+          "name": "活动",
+          "characters": "夜间模式",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1368"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24479;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1yjms",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "2862:9515",
+            "name": "icon_dt_1yjms",
+            "key": "6543ee0cdf79bdf382cf72fe1d7939b74cfe1220",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24480",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 586,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24480;4680:15586",
+          "name": "活动",
+          "characters": "找到我们",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1327"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24480;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1zdwm",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46429",
+            "name": "icon_dt_1zdwm",
+            "key": "c1f40af03d586addabfbeb0166547f2e35763c45",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24481",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 586,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24481;4680:15586",
+          "name": "活动",
+          "characters": "信用借款",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1480"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24481;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1xyjk",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "4589:20923",
+            "name": "icon_dt_1xyjk",
+            "key": "6f0834ff9db2e31a751844dbca23b3da5e4b031d",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24482",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 586,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "NONE",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4701:8312",
+        "name": "样式=转盘（更多菜单）",
+        "key": "4791c501c2f3e815c2f28093a0921187857912c2",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24482;4701:8319",
+          "name": "63px",
+          "characters": "63px",
+          "x": 41,
+          "y": 6,
+          "width": 23,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.8526082038879395,
+                "b": 0.8820084929466248
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {}
+        },
+        {
+          "id": "I46179:42088;5489:24482;4701:8320",
+          "name": "70x70",
+          "characters": "70x70",
+          "x": 3.2558138370513916,
+          "y": 54.53488540649414,
+          "width": 29,
+          "height": 14,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby Bold",
+            "style": "Bold"
+          },
+          "fontSize": 10,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.01568627543747425,
+                "g": 0.7450980544090271,
+                "b": 0.007843137718737125
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4175:41105"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4175:41105"
+              }
+            ]
+          }
+        },
+        {
+          "id": "I46179:42088;5489:24482;4701:8321",
+          "name": "活动",
+          "characters": "幸运抽奖",
+          "x": 0,
+          "y": 63,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6633:28038"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": []
+    },
+    {
+      "id": "I46179:42088;5489:24483",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 700,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24483;4680:15586",
+          "name": "活动",
+          "characters": "客服代充",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1390"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24483;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1kfdc",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1331:50358",
+            "name": "icon_dt_1kfdc",
+            "key": "14b1b9ec7a8da2238c4277019acb41e6b843e558",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24484",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 700,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24484;4680:15586",
+          "name": "活动",
+          "characters": "自我禁止",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1328"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24484;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1zwjz",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1258:46451",
+            "name": "icon_dt_1zwjz",
+            "key": "e49c4530358e42a69aee7b2779f5aa399a64c6ee",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24485",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 700,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24485;4680:15586",
+          "name": "活动",
+          "characters": "立即分享",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1347"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24485;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1ljfx",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "3123:8540",
+            "name": "icon_dt_1ljfx",
+            "key": "99f2eaa7f4328c0a84c7f33d609497eb49915c0a",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24486",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 325,
+      "y": 700,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24486;4680:15586",
+          "name": "活动",
+          "characters": "最近",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1345"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24486;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1zj",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1331:50356",
+            "name": "icon_dt_1zj",
+            "key": "f98ea93eb0cd1f2a891bb9803b7700ffbfa57dba",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24488",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 430,
+      "y": 700,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24488;4680:15586",
+          "name": "活动",
+          "characters": "收藏",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1342"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24488;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1sc",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1331:50354",
+            "name": "icon_dt_1sc",
+            "key": "48d30bcdee60769830c9b41c9746279894cfef5e",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24489",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 10,
+      "y": 814,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24489;4680:15586",
+          "name": "活动",
+          "characters": "试玩",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1344"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24489;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1sw",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "1331:50357",
+            "name": "icon_dt_1sw",
+            "key": "0437a1969f05ca9da8f9906ba17606349a108d3d",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24490",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 115,
+      "y": 814,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24490;4680:15586",
+          "name": "活动",
+          "characters": "发现",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1415"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24490;4680:15585",
+          "type": "INSTANCE",
+          "name": "icon_dt_1fx",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "3123:9691",
+            "name": "icon_dt_1fx",
+            "key": "d9515b8bbe272c278986b4cca8e08a1340b1c6d9",
+            "remote": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "I46179:42088;5489:24491",
+      "type": "INSTANCE",
+      "name": "亚太版/中部组件 多语言",
+      "x": 220,
+      "y": 814,
+      "width": 100,
+      "height": 112,
+      "layoutMode": "HORIZONTAL",
+      "layoutWrap": "NO_WRAP",
+      "itemSpacing": 0,
+      "counterAxisSpacing": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "clipsContent": false,
+      "overflowDirection": "NONE",
+      "fills": [],
+      "boundVariables": {},
+      "mainComponent": {
+        "id": "4680:15583",
+        "name": "样式=更多菜单",
+        "key": "b5eb984d645ff7e81afee6a760c3d97c89be763a",
+        "remote": false
+      },
+      "texts": [
+        {
+          "id": "I46179:42088;5489:24491;4680:15586",
+          "name": "活动",
+          "characters": "官方频道",
+          "x": 0,
+          "y": 52,
+          "width": 100,
+          "height": 60,
+          "fontName": {
+            "family": "Microsoft YaHei Lobby",
+            "style": "Regular"
+          },
+          "fontSize": 22,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.4000000059604645,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:4179:289"
+                }
+              }
+            }
+          ],
+          "boundVariables": {
+            "characters": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:4164:1331"
+            },
+            "fills": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:4179:289"
+              }
+            ],
+            "fontSize": [
+              {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:b3d6bbbb4e04239e812c01139e6f403db39ad409/24922:39"
+              }
+            ]
+          }
+        }
+      ],
+      "iconNodes": [
+        {
+          "id": "I46179:42088;5489:24491;4680:15585",
+          "type": "INSTANCE",
+          "name": "中部导航官方频道",
+          "x": 21.5,
+          "y": 0,
+          "width": 57,
+          "height": 50,
+          "layoutMode": "NONE",
+          "layoutWrap": "NO_WRAP",
+          "itemSpacing": 0,
+          "counterAxisSpacing": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "clipsContent": true,
+          "overflowDirection": "NONE",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": false,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "boundVariables": {},
+          "mainComponent": {
+            "id": "4709:10860",
+            "name": "中部导航官方频道",
+            "key": "a1a830eb28189ff94d3a806466c3869ebc0315e9",
+            "remote": false
+          }
+        }
+      ]
+    }
+  ],
+  "images": "Image hashes only; no original images embedded",
+  "note": "Vector geometry omitted to meet tool response limit; exact appearance cached as source PNG."
+}

@@ -1,0 +1,97 @@
+{
+  "G1": {
+    "name": "欧美版",
+    "sourceId": "67944:20653",
+    "columns": 3,
+    "rows": 3,
+    "referenceNode": "2055:50308",
+    "variants": [
+      {
+        "name": "欧美版小卡 3列",
+        "sourceId": "67954:20467",
+        "columns": 3,
+        "rows": 3,
+        "referenceNode": "2055:50326"
+      }
+    ]
+  },
+  "G2": {
+    "name": "经典版",
+    "sourceId": "67944:20716",
+    "columns": 4,
+    "rows": 3,
+    "referenceNode": "2192:34662",
+    "variants": [
+      {
+        "name": "经典版 3列",
+        "sourceId": "67952:20473",
+        "columns": 3,
+        "rows": 3,
+        "referenceNode": "2192:26888"
+      }
+    ]
+  },
+  "G3": {
+    "name": "竖版",
+    "sourceId": "67944:20794",
+    "columns": 4,
+    "rows": 3,
+    "referenceNode": "6975:54223",
+    "variants": [
+      {
+        "name": "竖版 3列",
+        "sourceId": "67954:20753",
+        "columns": 3,
+        "rows": 3,
+        "referenceNode": "6975:54204"
+      }
+    ]
+  },
+  "G4": {
+    "name": "方版",
+    "sourceId": "65826:452478",
+    "columns": 4,
+    "rows": 3,
+    "variants": [
+      {
+        "name": "方版 3列",
+        "sourceId": "67954:20531",
+        "columns": 3,
+        "rows": 3,
+        "referenceNode": "4159:43521"
+      }
+    ]
+  },
+  "G5": {
+    "name": "圆版",
+    "sourceId": "67944:20872",
+    "columns": 4,
+    "rows": 3,
+    "referenceNode": "4159:43939",
+    "variants": [
+      {
+        "name": "圆版 3列",
+        "sourceId": "67954:20610",
+        "columns": 3,
+        "rows": 3,
+        "referenceNode": "4159:43939"
+      }
+    ]
+  },
+  "G6": {
+    "name": "横版",
+    "sourceId": "67944:20950",
+    "columns": 3,
+    "rows": 3,
+    "referenceNode": "7536:42452",
+    "variants": [
+      {
+        "name": "横版 2列",
+        "sourceId": "67954:20689",
+        "columns": 2,
+        "rows": 3,
+        "referenceNode": "7528:33208"
+      }
+    ]
+  }
+}

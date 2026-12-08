@@ -1,0 +1,44 @@
+{
+  "viewport": [
+    750,
+    1334
+  ],
+  "fullPage": true,
+  "choices": [
+    {
+      "id": "J1",
+      "enabled": true,
+      "canvas": [
+        750,
+        2080
+      ],
+      "slot": [
+        710,
+        90
+      ]
+    },
+    {
+      "id": "J2",
+      "enabled": true,
+      "canvas": [
+        750,
+        2434
+      ],
+      "slot": [
+        750,
+        444
+      ]
+    },
+    {
+      "id": "none",
+      "enabled": false,
+      "canvas": [
+        750,
+        1970
+      ],
+      "slot": null
+    }
+  ],
+  "baseSource": "B2-3: declared 3x3 portrait grid, catalogue overflow 636px; caption placeholders",
+  "slotSource": "existing Demo; not upload image specification"
+}

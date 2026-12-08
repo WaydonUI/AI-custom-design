@@ -1,0 +1,1348 @@
+{
+  "fileKey": "3sRhwDcGRm9skXMvXNKYWI",
+  "groupId": "I521:28854;523:121970",
+  "width": 2310,
+  "height": 567.5234375,
+  "count": 51,
+  "rows": [
+    {
+      "rowId": "I521:28854;517:15178",
+      "labels": [
+        "稽核"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15180",
+          "name": "icon_dt_1jh",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2197",
+            "name": "icon_dt_1jh",
+            "key": "d005066873eb26900e46656f644ce30937c8c165",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999",
+            "#cbcbcb"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15172",
+      "labels": [
+        "投注记录"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15174",
+          "name": "icon_dt_1tzjl",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2196",
+            "name": "icon_dt_1tzjl",
+            "key": "3acf5922555b673005360121c3a51edf0ad38aaa",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;523:121054",
+      "labels": [
+        "安全中心"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15217",
+          "name": "icon_dt_1aqzx",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2203",
+            "name": "icon_dt_1aqzx",
+            "key": "b59432f21af2dc63f13c1010949ff677a7bc61e1",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15142",
+      "labels": [
+        "利息宝"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15144",
+          "name": "icon_dt_1yeb",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2192",
+            "name": "icon_dt_1yeb",
+            "key": "38e11e7aa2d98b47c67696711941dcbae25f77d1",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15145",
+      "labels": [
+        "VIP"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15147",
+          "name": "icon_dt_1vip",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2215",
+            "name": "icon_dt_1vip",
+            "key": "c7233cebfc4c5a0f5bcff6af4fc0a4f32fcc05a6",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15154",
+      "labels": [
+        "客服"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15155",
+          "name": "icon_dt_1kf",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2206",
+            "name": "icon_dt_1kf",
+            "key": "4e6a28abf101a0b8de5080c0cc47294c39f6f346",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15209",
+      "labels": [
+        "任务"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15211",
+          "name": "icon_dt_1rw",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2216",
+            "name": "icon_dt_1rw",
+            "key": "05c5391cf5907298c27c5d565adf5c7cdab77135",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15191",
+      "labels": [
+        "返水"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15193",
+          "name": "icon_dt_1fs",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2214",
+            "name": "icon_dt_1fs",
+            "key": "e6fb57f851e1c527b7ae647fe800bd95c2175ec4",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15160",
+      "labels": [
+        "存款"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15161",
+          "name": "icon_dt_1cz",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2202",
+            "name": "icon_dt_1cz",
+            "key": "10646041e242d3057b61ea1c570790d2cfaddbd9",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15163",
+      "labels": [
+        "提现"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15165",
+          "name": "icon_dt_1tx",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2195",
+            "name": "icon_dt_1tx",
+            "key": "50a7c0b610d4f1e0dc64f6a5016c3ab1450c29a1",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15157",
+      "labels": [
+        "APP下载"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15158",
+          "name": "icon_dt_1app",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2210",
+            "name": "icon_dt_1app",
+            "key": "efc17d52e90a0adff3a0de26f07c0602e026e426",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15221",
+      "labels": [
+        "信用借款"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15223",
+          "name": "icon_dtfl_xyjk_0",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "174:401",
+            "name": "icon_dtfl_xyjk_0",
+            "key": "bc8ac9425e49c0e3bd20a0e5d59d8fcb5a807137",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#000000",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15243",
+      "labels": [
+        "分享赚钱"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:49815",
+          "name": "32-1-2/common/_sprite/icon_dt_1tg",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "556:27878",
+            "name": "图标=icon_dt_1tg-镂空",
+            "key": "e30acc6ce062e68e8af0aadac73a669c29291d23",
+            "remote": true
+          },
+          "colors": [
+            "#999999",
+            "#15ffb7",
+            "#000000",
+            "#ffffff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:24156",
+      "labels": [
+        "收藏"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:52621",
+          "name": "32-1-2/common/_sprite/icon_dt_1sc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "556:27910",
+            "name": "图标=icon_dt_1sc-镂空",
+            "key": "bb8be06a4b83d47ac90acb76646bd09653f43775",
+            "remote": true
+          },
+          "colors": [
+            "#999999",
+            "#15ffb7",
+            "#ffffff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:24790",
+      "labels": [
+        "最近"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:52812",
+          "name": "32-1-2/common/_sprite/icon_dt_1zj",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "556:27933",
+            "name": "图标=icon_dt_1zj-镂空",
+            "key": "fd92493cb6cf631d7d81da9a3ea56199ad0b8024",
+            "remote": true
+          },
+          "colors": [
+            "#999999",
+            "#ffffff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:25432",
+      "labels": [
+        "试玩"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:52907",
+          "name": "32-1-2/common/_sprite/icon_dt_1sw",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "556:27953",
+            "name": "图标=icon_dt_1sw-镂空",
+            "key": "236d64981043d21c68369e704c7ae5323e9ae91f",
+            "remote": true
+          },
+          "colors": [
+            "#999999",
+            "#15ffb7",
+            "#ffffff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:26082",
+      "labels": [
+        "客服代充"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:53035",
+          "name": "32-1-2/common/_sprite/icon_dt_1kfdc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "556:27982",
+            "name": "图标=icon_dt_1kfdc-镂空",
+            "key": "02d658f57847a1636dde292344fcdc45a6ed1590",
+            "remote": true
+          },
+          "colors": [
+            "#999999",
+            "#15ffb7",
+            "#000000",
+            "#ffffff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15148",
+      "labels": [
+        "立即分享"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15150",
+          "name": "icon_dt_1ljfx",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "727:27528",
+            "name": "icon_dt_1ljfx",
+            "key": "d419f3cae0b6e8e19cb2d8ab3ac88b4069085451",
+            "remote": true
+          },
+          "colors": [
+            "#9b9b9b",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15166",
+      "labels": [
+        "待领取"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15168",
+          "name": "Group 122706",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2191",
+            "name": "Group 56183",
+            "key": "48c091dd1e2677681d8419f82208fc99b15edc7d",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#000000",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15169",
+      "labels": [
+        "领取记录"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15171",
+          "name": "Group 122707",
+          "type": "INSTANCE",
+          "width": 55.31911087036133,
+          "height": 57.79018020629883,
+          "component": {
+            "id": "170:2189",
+            "name": "Group 56181",
+            "key": "cdbb52671fae6d58926913692bf83c91f6667ae9",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15188",
+      "labels": [
+        "账户明细"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15190",
+          "name": "icon_dt_1zhmx",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2209",
+            "name": "icon_dt_1zhmx",
+            "key": "7663745d36cedb9febb4005a555f3057ef331055",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15197",
+      "labels": [
+        "提现管理"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15199",
+          "name": "icon_dt_1txgl",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2211",
+            "name": "icon_dt_1txgl",
+            "key": "ec1d31efc27cb862ce25f5657bf0c8d0d5d9165e",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15185",
+      "labels": [
+        "有奖反馈"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15187",
+          "name": "icon_dt_1yjfq",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2198",
+            "name": "icon_dt_1yjfq",
+            "key": "281b9b3138f9b17e52fac278e4190684f6c2732e",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15200",
+      "labels": [
+        "找回余额"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15202",
+          "name": "icon_dt_1zxqb",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2193",
+            "name": "icon_dt_1zxqb",
+            "key": "ef22a575f2c4368d8ed6f05d9a81e91f21359cfe",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15203",
+      "labels": [
+        "优惠"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15205",
+          "name": "icon_dt_1yh",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2212",
+            "name": "icon_dt_1yh",
+            "key": "97d4d9c48430ee8c37c6f7afb556e90e2f36eaac",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15206",
+      "labels": [
+        "个人资料"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15208",
+          "name": "icon_dt_1sz",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2201",
+            "name": "icon_dt_1sz",
+            "key": "30f0cb64aef8c462179a3d38be06a322eae2eb34",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15181",
+      "labels": [
+        "个人报表"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15183",
+          "name": "icon_dt_1grbb",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2199",
+            "name": "icon_dt_1grbb",
+            "key": "ff8f8836248504371dfa1fc085c32939fa40b2f3",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15175",
+      "labels": [
+        "语言"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15177",
+          "name": "icon_dt_1yuyuan",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2194",
+            "name": "icon_dt_1yuyuan",
+            "key": "f17764a2376e99c76e029562c663cfad8fa8f003",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15218",
+      "labels": [
+        "更多"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15220",
+          "name": "icon_dt_1gd",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2207",
+            "name": "icon_dt_1gd",
+            "key": "0892574bd325ef186d3a8081d777f8f858bc3189",
+            "remote": false
+          },
+          "colors": [
+            "#ffffff",
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15151",
+      "labels": [
+        "搜索"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15152",
+          "name": "Group 122705",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2208",
+            "name": "Group 55990",
+            "key": "aed0d44703233febb91154067d86d78be49e0244",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15194",
+      "labels": [
+        "公积金"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15196",
+          "name": "icon_dt_1gjj-011",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2190",
+            "name": "icon_dt_1gjj-011",
+            "key": "f69d138137377a89b53944e518a2827f42d053a9",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15212",
+      "labels": [
+        "自我禁止"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15214",
+          "name": "icon_dt_1yjfq",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2188",
+            "name": "icon_dt_1yjfq",
+            "key": "f3094e5d9ad23156dc8b98c91aa63b556f306d2c",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15224",
+      "labels": [
+        "找到我们"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15226",
+          "name": "icon_dt_1zdwm",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "170:2200",
+            "name": "icon_dt_1zdwm",
+            "key": "8738b209300e926eae897cc3366556b3c8af5010",
+            "remote": false
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;895:29993",
+      "labels": [
+        "赛事资讯"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;895:29995",
+          "name": "32-1-2/common/_sprite/icon_dt_1kfdc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "895:31682",
+            "name": "icon_dt_1sszx",
+            "key": "ac63e20465be2f613ab25f5c5ecff28c9b54f465",
+            "remote": true
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1166:37952",
+      "labels": [
+        "我的记录"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1166:37954",
+          "name": "32-1-2/common/_sprite/icon_dt_1kfdc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1167:37509",
+            "name": "icon_dt_1wdjl",
+            "key": "76aa11be96694b7c04e48dcd0ac598adbad7dbfe",
+            "remote": true
+          },
+          "colors": [
+            "#999999"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;598:33345",
+      "labels": [
+        "发现"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;600:2",
+          "name": "经典版/icon_dt_1pyq",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "598:33347",
+            "name": "经典版/icon_dt_1pyq",
+            "key": "c5477262668c7e6a74d54f6d1602410ce35be3cc",
+            "remote": false
+          },
+          "colors": [
+            "#d9d9d9",
+            "#6467f0",
+            "#f95452",
+            "#ff7612",
+            "#ffc817",
+            "#65d020",
+            "#00b1fe"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;523:122889",
+      "labels": [
+        "盲盒抽奖"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;523:135006",
+          "name": "icon/mhcj",
+          "type": "RECTANGLE",
+          "width": 70,
+          "height": 70,
+          "component": null,
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;523:135006",
+              "imageHash": "502c41a6a3a766f74c2da19aaea5f87802bdadb3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;895:28240",
+      "labels": [
+        "金融SVIP"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;895:28242",
+          "name": "32-1-2/common/_sprite/icon_dt_1kfdc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "895:29943",
+            "name": "金融SVIP/icon_dt_1jrsvip_02",
+            "key": "cddcc1d17e54fc176d6a32e5a816a56a174ec5df",
+            "remote": true
+          },
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;895:28242;6365:444",
+              "imageHash": "32a1477e984572f2c9e123bb221018afd4e28655"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:26740",
+      "labels": [
+        "幸运抽奖"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:26742",
+          "name": ".spine_icon_kyd_2",
+          "type": "INSTANCE",
+          "width": 70,
+          "height": 70,
+          "component": {
+            "id": "523:135115",
+            "name": ".spine_icon_kyd_2",
+            "key": "9480977916a1d25691a16164574dd9fe98a428d5",
+            "remote": false
+          },
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;556:26742;523:135116",
+              "imageHash": "616f31d8fe8e3e2d654bf08c801c715ce2c23653"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;895:36758",
+      "labels": [
+        "幸运转盘"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;895:44433",
+          "name": "幸运转盘/apng_icon_xyzp_02",
+          "type": "FRAME",
+          "width": 70,
+          "height": 70,
+          "component": null,
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;895:44436",
+              "imageHash": "a292596cde86f282d6ae8a8035425640952c54ab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15271",
+      "labels": [
+        "吃瓜网（中文）"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1043:109842",
+          "name": "icon_dt_1cgw",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1043:109843",
+            "name": "icon_dt_1cgw",
+            "key": "80c8906e436ec8ee881b11aab00596a3e5a02d97",
+            "remote": true
+          },
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1043:109842;10124:16643",
+              "imageHash": "9598075b7bd9d8de14ff8f3d05588cea836cb0e8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1043:111321",
+      "labels": [
+        "折扣券"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1043:111322",
+          "name": "icon_dt_1zkq",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1043:112802",
+            "name": "icon_dt_1zkq",
+            "key": "d525bbc9b9c4912a6f125ff685080ade5c573c4e",
+            "remote": true
+          },
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1043:111322;14763:22754",
+              "imageHash": "38e77da3b0e3a6ccdafbab3e772730a5ab1dee5d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1043:112813",
+      "labels": [
+        "商城"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1043:112814",
+          "name": "icon_dt_1yhsc",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1043:114316",
+            "name": "icon_dt_1yhsc",
+            "key": "8abebc55e0a4b249f3154b3f85f598d336c39261",
+            "remote": true
+          },
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1043:112814;16128:41800;15912:23124",
+              "imageHash": "307308a6d718afe0f9a11bfa0708a84054c5c152"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1084:25673",
+      "labels": [
+        "我的战绩"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1084:25674",
+          "name": "icon_dt_1zjkpi",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1084:25705",
+            "name": "icon_dt_1zjkpi",
+            "key": "fb54b3cb89fd75fa58dd2d30a13602f29f702a12",
+            "remote": true
+          },
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1084:25674;27238:93137",
+              "imageHash": "f805507da08ada09bf1e65f14bca5be674df91f9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1167:37515",
+      "labels": [
+        "软件推荐"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1167:37516",
+          "name": "icon_dt_1rjtj",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1167:37558",
+            "name": "icon_dt_1rjtj",
+            "key": "9dde4a769a9d31c0dba39dde8d0f8320f698ddb2",
+            "remote": true
+          },
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1167:37516;33480:2704",
+              "imageHash": "110f4301a7c77a863b1a4adcefab3eaf58dbc39a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15228",
+      "labels": [
+        "NO钱包"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1073:25714",
+          "name": "icon_dt_1noqb",
+          "type": "INSTANCE",
+          "width": 80,
+          "height": 70,
+          "component": {
+            "id": "1073:25715",
+            "name": "icon_dt_1noqb",
+            "key": "e021f2029777eaa3f42a8a3c6ff2c4647c195709",
+            "remote": true
+          },
+          "colors": [
+            "#ffffff",
+            "#d9d9d9",
+            "#1678ff"
+          ],
+          "imageRefs": []
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;1073:25504",
+      "labels": [
+        "LINE"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;1073:25505",
+          "name": "icon_dt_1line",
+          "type": "GROUP",
+          "width": 80,
+          "height": 70,
+          "component": null,
+          "colors": [
+            "#ffffff",
+            "#000000"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;1073:25517",
+              "imageHash": "d56bb88b14d397408351b8db8f434d78f214d1ee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15246",
+      "labels": [
+        "脸书"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15247",
+          "name": "icon_dt_1fb",
+          "type": "GROUP",
+          "width": 80,
+          "height": 70,
+          "component": null,
+          "colors": [
+            "#ffffff",
+            "#000000"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;517:15259",
+              "imageHash": "f778766c626a8eae044840f5e1a05017ba104ab3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;517:15261",
+      "labels": [
+        "谷歌"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;517:15262",
+          "name": "icon_dt_1google",
+          "type": "GROUP",
+          "width": 80,
+          "height": 70,
+          "component": null,
+          "colors": [
+            "#ffffff"
+          ],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;517:15269",
+              "imageHash": "3de68893448b88b64fc4294cb0167320ed94d04c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:22102",
+      "labels": [
+        "TG"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:24043",
+          "name": "icon_dt_1telegram 1",
+          "type": "RECTANGLE",
+          "width": 80,
+          "height": 70,
+          "component": null,
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;556:24043",
+              "imageHash": "ef9cce346425eacf73d17e0765df07e4fd0d310e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rowId": "I521:28854;556:23057",
+      "labels": [
+        "Zalo"
+      ],
+      "icons": [
+        {
+          "id": "I521:28854;556:24106",
+          "name": "icon_dt_1zalo",
+          "type": "RECTANGLE",
+          "width": 80,
+          "height": 70,
+          "component": null,
+          "colors": [],
+          "imageRefs": [
+            {
+              "nodeId": "I521:28854;556:24106",
+              "imageHash": "a0fa21438b74cd36d833f2008c89cfc6ad23a59c"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "createdNodeIds": [],
+  "mutatedNodeIds": []
+}

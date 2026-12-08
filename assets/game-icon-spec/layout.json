@@ -1,0 +1,288 @@
+{
+  "popular": {
+    "stem": "icon_dtfl_rm_0",
+    "prompt": "外焰上尖下宽，内部小火苗负形",
+    "vectorRect": [
+      100,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      104,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      104,
+      526,
+      100,
+      76
+    ]
+  },
+  "table-games": {
+    "stem": "icon_dtfl_qp_0",
+    "prompt": "三张扑克牌呈扇形叠放，牌面保留花色",
+    "vectorRect": [
+      241,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      244,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      664,
+      526,
+      100,
+      76
+    ]
+  },
+  "fishing": {
+    "stem": "icon_dtfl_by_0",
+    "prompt": "侧向跃起的鱼，弧形鱼身和分叉尾",
+    "vectorRect": [
+      381,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      384,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      804,
+      526,
+      100,
+      76
+    ]
+  },
+  "live-casino": {
+    "stem": "icon_dtfl_zr_0",
+    "prompt": "正面长发荷官半身剪影",
+    "vectorRect": [
+      522,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      524,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      524,
+      526,
+      100,
+      76
+    ]
+  },
+  "slots": {
+    "stem": "icon_dtfl_dz_0",
+    "prompt": "中间较大的三个斜体数字 7",
+    "vectorRect": [
+      662,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      664,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      244,
+      526,
+      100,
+      76
+    ]
+  },
+  "sports": {
+    "stem": "icon_dtfl_ty_0",
+    "prompt": "足球外圆与五边形球面拼块",
+    "vectorRect": [
+      803,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      804,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      384,
+      526,
+      100,
+      76
+    ]
+  },
+  "esports": {
+    "stem": "icon_dtfl_dianjing_0",
+    "prompt": "前倾并列的 V 和 S 字形",
+    "vectorRect": [
+      943,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      944,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1084,
+      526,
+      100,
+      76
+    ]
+  },
+  "rooster": {
+    "stem": "icon_dtfl_douji_0",
+    "prompt": "侧面公鸡头、鸡冠与垂羽",
+    "vectorRect": [
+      1084,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1084,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1224,
+      526,
+      100,
+      76
+    ]
+  },
+  "lottery": {
+    "stem": "icon_dtfl_cp_0",
+    "prompt": "三枚相叠的彩票球，中央球最大",
+    "vectorRect": [
+      1224,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1224,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      944,
+      526,
+      100,
+      76
+    ]
+  },
+  "trial": {
+    "stem": "icon_dtfl_sw_0",
+    "prompt": "横向游戏手柄，两侧握把、方向键和按键",
+    "vectorRect": [
+      1365,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1364,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1784,
+      526,
+      100,
+      76
+    ]
+  },
+  "blockchain": {
+    "stem": "icon_dtfl_qkl_0",
+    "prompt": "相连的立方体呈环形排列",
+    "vectorRect": [
+      1506,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1504,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1364,
+      526,
+      100,
+      76
+    ]
+  },
+  "recent": {
+    "stem": "icon_dtfl_zj_0",
+    "prompt": "圆形钟面，指针朝上和向右",
+    "vectorRect": [
+      1646,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1644,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1644,
+      526,
+      100,
+      76
+    ]
+  },
+  "favorites": {
+    "stem": "icon_dtfl_sc_0",
+    "prompt": "居中的五角星",
+    "vectorRect": [
+      1787,
+      160,
+      101,
+      76
+    ],
+    "colorRect": [
+      1784,
+      526,
+      100,
+      76
+    ],
+    "colorReferenceRect": [
+      1504,
+      526,
+      100,
+      76
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "fileKey": "10vz65hunghJhuMqeuHyUw",
+  "components": [
+    {
+      "id": "T1",
+      "style": "欧美",
+      "nodeId": "2075:52030",
+      "width": 210,
+      "height": 280
+    },
+    {
+      "id": "T2",
+      "style": "左图",
+      "nodeId": "2192:41164",
+      "width": 521,
+      "height": 204,
+      "derivation": "原右图组件图层重新排列，人物位于左侧，Logo 和平台名称位于右侧，均保持正向。"
+    },
+    {
+      "id": "T3",
+      "style": "右图",
+      "nodeId": "2192:41164",
+      "width": 521,
+      "height": 204
+    },
+    {
+      "id": "T4",
+      "style": "圆形",
+      "nodeId": "21490:33326",
+      "width": 170,
+      "height": 218
+    },
+    {
+      "id": "T5",
+      "style": "方形",
+      "nodeId": "27439:53669",
+      "width": 170,
+      "height": 222
+    },
+    {
+      "id": "T6",
+      "style": "长方形",
+      "nodeId": "8238:40801",
+      "width": 335,
+      "height": 204
+    }
+  ]
+}

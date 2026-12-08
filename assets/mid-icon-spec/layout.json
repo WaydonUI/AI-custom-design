@@ -1,0 +1,572 @@
+{
+  "message-read": {
+    "rect": [
+      132,
+      117,
+      80,
+      70
+    ],
+    "labelRect": [
+      102,
+      192,
+      140,
+      44
+    ],
+    "file": "icon_dt_1xx.png"
+  },
+  "message-unread": {
+    "rect": [
+      300,
+      117,
+      80,
+      70
+    ],
+    "labelRect": [
+      270,
+      192,
+      140,
+      44
+    ],
+    "file": "icon_dt_1xx_wd.png"
+  },
+  "announcement": {
+    "rect": [
+      468,
+      117,
+      80,
+      70
+    ],
+    "labelRect": [
+      438,
+      192,
+      140,
+      44
+    ],
+    "file": "icon_dt_1gg.png"
+  },
+  "notification": {
+    "rect": [
+      636,
+      117,
+      80,
+      70
+    ],
+    "labelRect": [
+      606,
+      192,
+      140,
+      44
+    ],
+    "file": "icon_dt_1tz.png"
+  },
+  "audit": {
+    "rect": [
+      132,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      102,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1jh.png"
+  },
+  "bet-history": {
+    "rect": [
+      297,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      267,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1tzjl.png"
+  },
+  "security": {
+    "rect": [
+      462,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      432,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1aqzx.png"
+  },
+  "savings": {
+    "rect": [
+      627,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      597,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1yeb.png"
+  },
+  "vip": {
+    "rect": [
+      792,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      762,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1vip.png"
+  },
+  "support": {
+    "rect": [
+      957,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      927,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1kf.png"
+  },
+  "tasks": {
+    "rect": [
+      1122,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1092,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1rw.png"
+  },
+  "rebate": {
+    "rect": [
+      1287,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1257,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1fs.png"
+  },
+  "deposit": {
+    "rect": [
+      1452,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1422,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1cz.png"
+  },
+  "withdraw": {
+    "rect": [
+      1617,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1587,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1tx.png"
+  },
+  "app-download": {
+    "rect": [
+      1782,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1752,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1app.png"
+  },
+  "credit-loan": {
+    "rect": [
+      1947,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      1917,
+      449,
+      140,
+      44
+    ],
+    "file": "icon_dt_1xyjk.png"
+  },
+  "share": {
+    "rect": [
+      2112,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      2082,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1tg.png"
+  },
+  "favorites": {
+    "rect": [
+      2277,
+      373,
+      80,
+      70
+    ],
+    "labelRect": [
+      2247,
+      448,
+      140,
+      44
+    ],
+    "file": "icon_dt_1sc.png"
+  },
+  "recent": {
+    "rect": [
+      133,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      102,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1zj.png"
+  },
+  "trial": {
+    "rect": [
+      297,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      267,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1sw.png"
+  },
+  "assisted-deposit": {
+    "rect": [
+      462,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      432,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1kfdc.png"
+  },
+  "share-now": {
+    "rect": [
+      627,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      597,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1ljfx.png"
+  },
+  "pending-rewards": {
+    "rect": [
+      792,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      762,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1jl.png"
+  },
+  "claim-history": {
+    "rect": [
+      969,
+      523,
+      55,
+      58
+    ],
+    "labelRect": [
+      927,
+      595,
+      140,
+      44
+    ],
+    "file": "icon_dt_1lqjl.png"
+  },
+  "account-details": {
+    "rect": [
+      1122,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1092,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1zhmx.png"
+  },
+  "withdrawal-management": {
+    "rect": [
+      1287,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1257,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1txgl.png"
+  },
+  "reward-feedback": {
+    "rect": [
+      1455,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1422,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1yjfk.png"
+  },
+  "balance-recovery": {
+    "rect": [
+      1617,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1587,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1zxqb.png"
+  },
+  "promos": {
+    "rect": [
+      1782,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1752,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1yh.png"
+  },
+  "personal-info": {
+    "rect": [
+      1947,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      1917,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1sz.png"
+  },
+  "personal-report": {
+    "rect": [
+      2112,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      2082,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1grbb.png"
+  },
+  "language": {
+    "rect": [
+      2277,
+      523,
+      80,
+      70
+    ],
+    "labelRect": [
+      2247,
+      598,
+      140,
+      44
+    ],
+    "file": "icon_dt_1yuyan.png"
+  },
+  "more": {
+    "rect": [
+      132,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      102,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1gd.png"
+  },
+  "provident-fund": {
+    "rect": [
+      297,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      267,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1gjj.png"
+  },
+  "self-exclusion": {
+    "rect": [
+      466,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      432,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1zwjz.png"
+  },
+  "find-us": {
+    "rect": [
+      627,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      597,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1zdwm.png"
+  },
+  "sports-news": {
+    "rect": [
+      792,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      762,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1sszx.png"
+  },
+  "my-records": {
+    "rect": [
+      957,
+      672,
+      80,
+      70
+    ],
+    "labelRect": [
+      927,
+      747,
+      140,
+      44
+    ],
+    "file": "icon_dt_1wdjl.png"
+  }
+}

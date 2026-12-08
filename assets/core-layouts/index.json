@@ -1,0 +1,90 @@
+{
+  "sourceFileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+  "sourceNodeId": "65826:371840",
+  "coreOrder": [
+    "customizationLevel",
+    "banner",
+    "cards",
+    "sidebar-if-needed"
+  ],
+  "authStage": [
+    "topbar",
+    "midnav",
+    "bottomnav",
+    "sidebar-if-needed"
+  ],
+  "additionalModules": [
+    "search",
+    "promo",
+    "jackpot",
+    "rank",
+    "app-download",
+    "footer"
+  ],
+  "colorAndStyleAfterAdditionalModules": true,
+  "groups": {
+    "topbar": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "banner": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ],
+    "notice": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "midnav": [
+      "M1-未登录",
+      "M1-已登录",
+      "M2-未登录",
+      "M2-已登录",
+      "M3-未登录",
+      "M3-已登录"
+    ],
+    "gamemenu": [
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "bottomnav": [
+      "BN1",
+      "BN2"
+    ],
+    "extra": [
+      "S1",
+      "P1",
+      "J1",
+      "J2",
+      "R1",
+      "D1",
+      "D2"
+    ]
+  },
+  "note": "Use actual Figma native exports for the current workflow. source/ and annotated/ are historical layout caches; their suggested entry names are not owner selections. Current entry names and gray icons follow the specified design specification; unconfirmed slots remain placeholders.",
+  "preferredPreviewDirectory": "native",
+  "layoutChoicesOnOwnerFeedback": [
+    "topbar",
+    "notice",
+    "midnav",
+    "gamemenu",
+    "bottomnav"
+  ],
+  "additionalLayoutChoicesOnOwnerFeedback": [
+    "search",
+    "promo",
+    "jackpot",
+    "rank",
+    "app-download",
+    "footer"
+  ],
+  "additionalLayoutDefault": "confirmed-or-current-demo"
+}

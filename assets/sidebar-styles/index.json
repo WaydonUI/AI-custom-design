@@ -1,0 +1,178 @@
+{
+  "canvas": [
+    750,
+    1334
+  ],
+  "detail": "major-layout-only",
+  "theme": "dark",
+  "excludedModules": [
+    "jackpot"
+  ],
+  "sourceIndex": "source/index.json",
+  "styles": [
+    {
+      "id": "S1",
+      "width": 300,
+      "placement": "left-drawer",
+      "prototypes": {
+        "loggedOut": "S1-loggedOut.png",
+        "loggedIn": "S1-loggedIn.png"
+      },
+      "sourceAuthVariants": true,
+      "simplified": true,
+      "top": 90,
+      "height": 1244,
+      "closeButton": false
+    },
+    {
+      "id": "S2",
+      "width": 430,
+      "placement": "left-drawer",
+      "prototypes": {
+        "loggedOut": "S2-loggedOut.png",
+        "loggedIn": "S2-loggedIn.png"
+      },
+      "sourceAuthVariants": true,
+      "simplified": true,
+      "top": 90,
+      "height": 1244,
+      "closeButton": false
+    },
+    {
+      "id": "S3",
+      "width": 535,
+      "placement": "left-drawer",
+      "prototypes": {
+        "loggedOut": "S3-loggedOut.png",
+        "loggedIn": "S3-loggedIn.png"
+      },
+      "sourceAuthVariants": false,
+      "simplified": true,
+      "top": 90,
+      "height": 1244,
+      "closeButton": false,
+      "sections": [
+        {
+          "label": "游戏类型",
+          "entries": [
+            "热门",
+            "棋牌",
+            "捕鱼",
+            "电子",
+            "真人",
+            "体育",
+            "彩票",
+            "区块链"
+          ]
+        },
+        {
+          "label": "支持中心",
+          "entries": [
+            "有奖反馈",
+            "常见问题",
+            "联系客服"
+          ]
+        },
+        {
+          "label": "优惠中心",
+          "entries": [
+            "优惠",
+            "返水",
+            "待领取",
+            "VIP"
+          ]
+        },
+        {
+          "label": "官方频道",
+          "entries": [
+            "TG",
+            "Facebook",
+            "LINE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "width": 750,
+      "placement": "full-screen-menu",
+      "prototypes": {
+        "loggedOut": "S4-loggedOut.png",
+        "loggedIn": "S4-loggedIn.png"
+      },
+      "sourceAuthVariants": false,
+      "simplified": true,
+      "hierarchyFills": {
+        "ground": "#1A1A1E",
+        "primaryMenu": "#4B4B54",
+        "secondaryMenu": "#28282E"
+      },
+      "blockGap": 20,
+      "blocks": [
+        {
+          "label": "顶部栏",
+          "rect": [
+            0,
+            0,
+            750,
+            100
+          ]
+        },
+        {
+          "label": "娱乐城",
+          "rect": [
+            30,
+            120,
+            690,
+            354
+          ]
+        },
+        {
+          "label": "体育",
+          "rect": [
+            30,
+            494,
+            690,
+            254
+          ]
+        },
+        {
+          "label": "支持中心",
+          "rect": [
+            30,
+            768,
+            690,
+            254
+          ]
+        },
+        {
+          "label": "语言",
+          "rect": [
+            30,
+            1042,
+            690,
+            64
+          ]
+        },
+        {
+          "label": "币种",
+          "rect": [
+            30,
+            1126,
+            690,
+            64
+          ]
+        },
+        {
+          "label": "底部导航",
+          "rect": [
+            0,
+            1210,
+            750,
+            124
+          ]
+        }
+      ]
+    }
+  ]
+}

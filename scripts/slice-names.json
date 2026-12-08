@@ -1,0 +1,434 @@
+{
+  "game-popular-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_rm_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-table-games-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_qp_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-fishing-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_by_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-live-casino-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_zr_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-slots-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_dz_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-sports-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_ty_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-esports-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_dianjing_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-rooster-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_douji_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-lottery-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_cp_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-trial-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_sw_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-blockchain-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_qkl_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-recent-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_zj_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "game-favorites-default": [
+    "ID-1-common/common/_sprite/icon_dtfl_sc_0.png",
+    "皮肤组件库 · 切图名；彩色游戏类型图按项目资源路径"
+  ],
+  "mid-message-read-default": [
+    "ID-1-1/common/_sprite/icon_dt_1xx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-message-unread-default": [
+    "ID-1-1/common/_sprite/icon_dt_1xx_wd.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-announcement-default": [
+    "ID-1-1/common/_sprite/icon_dt_1gg.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-notification-default": [
+    "ID-1-1/common/_sprite/icon_dt_1tz.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-audit-default": [
+    "ID-1-1/common/_sprite/icon_dt_1jh.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-bet-history-default": [
+    "ID-1-1/common/_sprite/icon_dt_1tzjl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-security-default": [
+    "ID-1-1/common/_sprite/icon_dt_1aqzx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-savings-default": [
+    "ID-1-1/common/_sprite/icon_dt_1yeb.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-vip-default": [
+    "ID-1-1/common/_sprite/icon_dt_1vip.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-support-default": [
+    "ID-1-1/common/_sprite/icon_dt_1kf.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-tasks-default": [
+    "ID-1-1/common/_sprite/icon_dt_1rw.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-rebate-default": [
+    "ID-1-1/common/_sprite/icon_dt_1fs.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-deposit-default": [
+    "ID-1-1/common/_sprite/icon_dt_1cz.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-withdraw-default": [
+    "ID-1-1/common/_sprite/icon_dt_1tx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-app-download-default": [
+    "ID-1-1/common/_sprite/icon_dt_1app.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-credit-loan-default": [
+    "ID-1-1/common/_sprite/icon_dt_1xyjk.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-share-default": [
+    "ID-1-1/common/_sprite/icon_dt_1tg.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-favorites-default": [
+    "ID-1-1/common/_sprite/icon_dt_1sc.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-recent-default": [
+    "ID-1-1/common/_sprite/icon_dt_1zj.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-trial-default": [
+    "ID-1-1/common/_sprite/icon_dt_1sw.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-assisted-deposit-default": [
+    "ID-1-1/common/_sprite/icon_dt_1kfdc.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-share-now-default": [
+    "ID-1-1/common/_sprite/icon_dt_1ljfx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-pending-rewards-default": [
+    "ID-1-1/common/_sprite/icon_dt_1jl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-claim-history-default": [
+    "ID-1-1/common/_sprite/icon_dt_1lqjl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-account-details-default": [
+    "ID-1-1/common/_sprite/icon_dt_1zhmx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-withdrawal-management-default": [
+    "ID-1-1/common/_sprite/icon_dt_1txgl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-reward-feedback-default": [
+    "ID-1-1/common/_sprite/icon_dt_1yjfk.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-balance-recovery-default": [
+    "ID-1-1/common/_sprite/icon_dt_1zxqb.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-promos-default": [
+    "ID-1-1/common/_sprite/icon_dt_1yh.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-personal-info-default": [
+    "ID-1-1/common/_sprite/icon_dt_1sz.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-personal-report-default": [
+    "ID-1-1/common/_sprite/icon_dt_1grbb.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-language-default": [
+    "ID-1-1/common/_sprite/icon_dt_1yuyan.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-more-default": [
+    "ID-1-1/common/_sprite/icon_dt_1gd.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-search-default": [
+    "ID-1-1/common/_sprite/icon_dt_1ss.png",
+    "皮肤组件库 · 经典版/中部图标"
+  ],
+  "mid-provident-fund-default": [
+    "ID-1-1/common/_sprite/icon_dt_1gjj.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-self-exclusion-default": [
+    "ID-1-1/common/_sprite/icon_dt_1zwjz.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-find-us-default": [
+    "ID-1-1/common/_sprite/icon_dt_1zdwm.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-sports-news-default": [
+    "ID-1-1/common/_sprite/icon_dt_1sszx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "mid-my-records-default": [
+    "ID-1-1/common/_sprite/icon_dt_1wdjl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-home-idle": [
+    "ID-1-1/common/_sprite/icon_btm_sy.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-home-active": [
+    "ID-1-1/common/_sprite/icon_btm_sy1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-promos-idle": [
+    "ID-1-1/common/_sprite/icon_btm_yh.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-promos-active": [
+    "ID-1-1/common/_sprite/icon_btm_yh1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-profile-idle": [
+    "ID-1-1/common/_sprite/icon_btm_wd.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-profile-active": [
+    "ID-1-1/common/_sprite/icon_btm_wd1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-support-idle": [
+    "ID-1-1/common/_sprite/icon_btm_kf.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-support-active": [
+    "ID-1-1/common/_sprite/icon_btm_kf1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-vip-idle": [
+    "ID-1-1/common/_sprite/icon_btm_vip.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-vip-active": [
+    "ID-1-1/common/_sprite/icon_btm_vip1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-savings-idle": [
+    "ID-1-1/common/_sprite/icon_btm_yeb.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-savings-active": [
+    "ID-1-1/common/_sprite/icon_btm_yeb1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-tasks-idle": [
+    "ID-1-1/common/_sprite/icon_btm_rw.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-tasks-active": [
+    "ID-1-1/common/_sprite/icon_btm_rw1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-rebate-idle": [
+    "ID-1-1/common/_sprite/icon_btm_fs.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-rebate-active": [
+    "ID-1-1/common/_sprite/icon_btm_fs1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-withdraw-idle": [
+    "ID-1-1/common/_sprite/icon_btm_tx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-deposit-idle": [
+    "ID-1-1/common/_sprite/icon_btm_cz.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-signup-idle": [
+    "ID-1-1/common/_sprite/icon_btm_zc.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-login-idle": [
+    "ID-1-1/common/_sprite/icon_btm_dl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-app-download-idle": [
+    "ID-1-1/common/_sprite/icon_btm_app.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-share-now-idle": [
+    "ID-1-1/common/_sprite/icon_btm_ljfx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-credit-loan-idle": [
+    "ID-1-1/common/_sprite/icon_btm_xyjk.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-credit-loan-active": [
+    "ID-1-1/common/_sprite/icon_btm_xyjk1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-share-idle": [
+    "ID-1-1/common/_sprite/icon_btm_tg.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-favorites-idle": [
+    "ID-1-1/common/_sprite/icon_btm_sc.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-favorites-active": [
+    "ID-1-1/common/_sprite/icon_btm_sc1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-recent-idle": [
+    "ID-1-1/common/_sprite/icon_btm_zj.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-recent-active": [
+    "ID-1-1/common/_sprite/icon_btm_zj1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-trial-idle": [
+    "ID-1-1/common/_sprite/icon_btm_sw.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-trial-active": [
+    "ID-1-1/common/_sprite/icon_btm_sw1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-sports-news-idle": [
+    "ID-1-1/common/_sprite/icon_btm_sszx.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-sports-news-active": [
+    "ID-1-1/common/_sprite/icon_btm_sszx1.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "bottom-my-records-idle": [
+    "ID-1-1/common/_sprite/icon_btm_wdjl.png",
+    "皮肤组件库 · 切图规范2"
+  ],
+  "top-notification": [
+    "P6顶栏/icon_topnav_1tz.png",
+    "项目顶栏前缀 icon_topnav_；沿用原功能后缀"
+  ],
+  "top-message": [
+    "P6顶栏/icon_topnav_1xx.png",
+    "项目顶栏前缀 icon_topnav_；沿用原功能后缀"
+  ],
+  "top-settings": [
+    "P6顶栏/icon_topnav_sz.png",
+    "顶栏设置的预留名称"
+  ],
+  "top-support": [
+    "P6顶栏/icon_topnav_1kf.png",
+    "项目顶栏前缀 icon_topnav_；沿用原功能后缀"
+  ],
+  "top-language": [
+    "P6顶栏/icon_topnav_1yuyan.png",
+    "项目顶栏前缀 icon_topnav_；沿用原功能后缀"
+  ],
+  "top-personal-info": [
+    "P6顶栏/icon_topnav_1sz.png",
+    "项目顶栏前缀 icon_topnav_；沿用原功能后缀"
+  ],
+  "category-idle": [
+    "P6底板/btn_p6_category_0.png",
+    "项目扩展名；P6 原型槽位与已确认成品"
+  ],
+  "category-active": [
+    "P6底板/btn_p6_category_1.png",
+    "项目扩展名；P6 原型槽位与已确认成品"
+  ],
+  "game-card-frame": [
+    "P6底板/img_p6_game_card.png",
+    "项目扩展名；P6 原型槽位与已确认成品"
+  ],
+  "game-card-caption": [
+    "P6底板/img_p6_game_caption.png",
+    "项目扩展名；P6 原型槽位与已确认成品"
+  ],
+  "common-back-to-top": [
+    "置顶按钮/comm_btn_top.png",
+    "仅明确要求置顶按钮切图时导出，独立目录"
+  ],
+  "bottom-my-results-active": [
+    "ID-1-1/common/_sprite/icon_btm_wdzj1.png",
+    "项目暂名，待核对组件切图名"
+  ],
+  "bottom-software-recommendations-active": [
+    "ID-1-1/common/_sprite/icon_btm_rjtj1.png",
+    "项目暂名，待核对组件切图名"
+  ],
+  "bottom-discover-idle": [
+    "ID-1-1/common/_sprite/icon_btm_fx.png",
+    "底部导航规范 67981:136329 / 67981:135581"
+  ],
+  "bottom-withdraw-active": [
+    "ID-1-1/common/_sprite/icon_btm_tx1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-deposit-active": [
+    "ID-1-1/common/_sprite/icon_btm_cz1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-signup-active": [
+    "ID-1-1/common/_sprite/icon_btm_zc1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-login-active": [
+    "ID-1-1/common/_sprite/icon_btm_dl1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-app-download-active": [
+    "ID-1-1/common/_sprite/icon_btm_app1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-share-now-active": [
+    "ID-1-1/common/_sprite/icon_btm_ljfx1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-share-active": [
+    "ID-1-1/common/_sprite/icon_btm_tg1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ],
+  "bottom-my-records-active": [
+    "ID-1-1/common/_sprite/icon_btm_wdjl1.png",
+    "21项两态全量规范扩展；按既有选中态1后缀规则补齐，生产命名待核对"
+  ]
+}

@@ -1,0 +1,1108 @@
+{
+  "fileKey": "10vz65hunghJhuMqeuHyUw",
+  "nodeId": "4159:45979",
+  "export": "partner-logos-source.png",
+  "logos": [
+    {
+      "name": "PG",
+      "sourceName": "PG",
+      "nodeId": "4159:45980",
+      "path": "partner-logos/4159-45980.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "WG",
+      "sourceName": "WG",
+      "nodeId": "4159:45982",
+      "path": "partner-logos/4159-45982.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "KY",
+      "sourceName": "KY",
+      "nodeId": "4159:45984",
+      "path": "partner-logos/4159-45984.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "JDB",
+      "sourceName": "JDB--",
+      "nodeId": "4159:45986",
+      "path": "partner-logos/4159-45986.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "CQ9",
+      "sourceName": "CQ9",
+      "nodeId": "4159:45988",
+      "path": "partner-logos/4159-45988.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "FG",
+      "sourceName": "FG",
+      "nodeId": "4159:45990",
+      "path": "partner-logos/4159-45990.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "MG",
+      "sourceName": "MG",
+      "nodeId": "4159:45992",
+      "path": "partner-logos/4159-45992.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "LEG",
+      "sourceName": "LEG",
+      "nodeId": "4159:45994",
+      "path": "partner-logos/4159-45994.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "BBIN",
+      "sourceName": "BBIN",
+      "nodeId": "4159:46048",
+      "path": "partner-logos/4159-46048.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "利记(SBO)",
+      "sourceName": "利记(SBO)",
+      "nodeId": "4159:45996",
+      "path": "partner-logos/4159-45996.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "SABA",
+      "sourceName": "SABA",
+      "nodeId": "4159:45998",
+      "path": "partner-logos/4159-45998.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "ZZ",
+      "sourceName": "ZZ",
+      "nodeId": "4159:46000",
+      "path": "partner-logos/4159-46000.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "3SING",
+      "sourceName": "3SING",
+      "nodeId": "4159:46002",
+      "path": "partner-logos/4159-46002.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "IM",
+      "sourceName": "IM",
+      "nodeId": "4159:46082",
+      "path": "partner-logos/4159-46082.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "WE",
+      "sourceName": "WE",
+      "nodeId": "4159:46086",
+      "path": "partner-logos/4159-46086.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Poly",
+      "sourceName": "Poly",
+      "nodeId": "4159:46084",
+      "path": "partner-logos/4159-46084.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "FB",
+      "sourceName": "FB",
+      "nodeId": "12390:52410",
+      "path": "partner-logos/12390-52410.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "AG",
+      "sourceName": "AG",
+      "nodeId": "4159:46004",
+      "path": "partner-logos/4159-46004.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "百胜",
+      "sourceName": "百胜",
+      "nodeId": "4159:46006",
+      "path": "partner-logos/4159-46006.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "FC",
+      "sourceName": "FC",
+      "nodeId": "4159:46008",
+      "path": "partner-logos/4159-46008.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "MW",
+      "sourceName": "MW",
+      "nodeId": "4159:46010",
+      "path": "partner-logos/4159-46010.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "KA",
+      "sourceName": "KA",
+      "nodeId": "4159:46012",
+      "path": "partner-logos/4159-46012.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "DB",
+      "sourceName": "DB",
+      "nodeId": "4159:46014",
+      "path": "partner-logos/4159-46014.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "NetEnt",
+      "sourceName": "NetEnt",
+      "nodeId": "4159:46016",
+      "path": "partner-logos/4159-46016.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Redtiger",
+      "sourceName": "Redtiger",
+      "nodeId": "4159:46018",
+      "path": "partner-logos/4159-46018.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "BNG",
+      "sourceName": "BNG",
+      "nodeId": "4159:46020",
+      "path": "partner-logos/4159-46020.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "PlayStar",
+      "sourceName": "PlayStar",
+      "nodeId": "4159:46022",
+      "path": "partner-logos/4159-46022.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Spade Gaming",
+      "sourceName": "Spade Gaming",
+      "nodeId": "4159:46028",
+      "path": "partner-logos/4159-46028.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "YGG",
+      "sourceName": "YGG",
+      "nodeId": "4159:46030",
+      "path": "partner-logos/4159-46030.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "WL",
+      "sourceName": "WL",
+      "nodeId": "4159:46032",
+      "path": "partner-logos/4159-46032.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Rich88",
+      "sourceName": "Rich88",
+      "nodeId": "4159:46034",
+      "path": "partner-logos/4159-46034.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Playtech",
+      "sourceName": "Playtech",
+      "nodeId": "4159:46036",
+      "path": "partner-logos/4159-46036.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "RSG",
+      "sourceName": "RSG",
+      "nodeId": "4159:46038",
+      "path": "partner-logos/4159-46038.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "V8",
+      "sourceName": "V8",
+      "nodeId": "4159:46040",
+      "path": "partner-logos/4159-46040.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "HB",
+      "sourceName": "HB",
+      "nodeId": "4159:46042",
+      "path": "partner-logos/4159-46042.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "FunTa",
+      "sourceName": "FunTa",
+      "nodeId": "4159:46044",
+      "path": "partner-logos/4159-46044.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "YGR",
+      "sourceName": "YGR",
+      "nodeId": "4159:46046",
+      "path": "partner-logos/4159-46046.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Joker",
+      "sourceName": "Joker",
+      "nodeId": "4159:46050",
+      "path": "partner-logos/4159-46050.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Big Time Gaming",
+      "sourceName": "Big Time Gaming",
+      "nodeId": "4159:46052",
+      "path": "partner-logos/4159-46052.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Hacksaw Gaming",
+      "sourceName": "Hacksaw Gaming",
+      "nodeId": "4159:46054",
+      "path": "partner-logos/4159-46054.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "NOLIMIT",
+      "sourceName": "NOLIMIT",
+      "nodeId": "4159:46056",
+      "path": "partner-logos/4159-46056.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "SGWIN",
+      "sourceName": "SGWIN",
+      "nodeId": "4159:46072",
+      "path": "partner-logos/4159-46072.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "JILI",
+      "sourceName": "JILI",
+      "nodeId": "4159:46026",
+      "path": "partner-logos/4159-46026.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "PP",
+      "sourceName": "PP",
+      "nodeId": "4159:46024",
+      "path": "partner-logos/4159-46024.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "MT",
+      "sourceName": "MT",
+      "nodeId": "4159:46074",
+      "path": "partner-logos/4159-46074.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "KM",
+      "sourceName": "KM",
+      "nodeId": "5017:4406",
+      "path": "partner-logos/5017-4406.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Dragoon Soft",
+      "sourceName": "Dragoon Soft",
+      "nodeId": "4159:46058",
+      "path": "partner-logos/4159-46058.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "MPoker",
+      "sourceName": "MPoker",
+      "nodeId": "5017:4408",
+      "path": "partner-logos/5017-4408.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "DG",
+      "sourceName": "DG",
+      "nodeId": "5017:4412",
+      "path": "partner-logos/5017-4412.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "YellowBat",
+      "sourceName": "YellowBat",
+      "nodeId": "4159:46060",
+      "path": "partner-logos/4159-46060.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "87_N_SV388",
+      "sourceName": "87_N_SV388",
+      "nodeId": "5017:4364",
+      "path": "partner-logos/5017-4364.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "93_N_BTG",
+      "sourceName": "93_N_BTG",
+      "nodeId": "5017:4365",
+      "path": "partner-logos/5017-4365.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "86_N_365QP",
+      "sourceName": "86_N_365QP",
+      "nodeId": "5017:4362",
+      "path": "partner-logos/5017-4362.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "TK",
+      "sourceName": "TK",
+      "nodeId": "5017:4386",
+      "path": "partner-logos/5017-4386.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "VA",
+      "sourceName": "VA",
+      "nodeId": "4159:46062",
+      "path": "partner-logos/4159-46062.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "91_N_YL",
+      "sourceName": "91_N_YL",
+      "nodeId": "5017:4366",
+      "path": "partner-logos/5017-4366.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "GoodFortuneGaming",
+      "sourceName": "GoodFortuneGaming",
+      "nodeId": "4159:46064",
+      "path": "partner-logos/4159-46064.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "LG",
+      "sourceName": "LG",
+      "nodeId": "4159:46066",
+      "path": "partner-logos/4159-46066.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "EVO",
+      "sourceName": "EVO",
+      "nodeId": "4159:46068",
+      "path": "partner-logos/4159-46068.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "67_N_9W 1",
+      "sourceName": "67_N_9W 1",
+      "nodeId": "5017:4358",
+      "path": "partner-logos/5017-4358.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Ezugi",
+      "sourceName": "Ezugi",
+      "nodeId": "4159:46070",
+      "path": "partner-logos/4159-46070.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "WM",
+      "sourceName": "WM",
+      "nodeId": "4159:46076",
+      "path": "partner-logos/4159-46076.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "BG",
+      "sourceName": "BG",
+      "nodeId": "4159:46078",
+      "path": "partner-logos/4159-46078.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "IA",
+      "sourceName": "IA",
+      "nodeId": "4159:46080",
+      "path": "partner-logos/4159-46080.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "92_N_Spribe",
+      "sourceName": "92_N_Spribe",
+      "nodeId": "5017:4363",
+      "path": "partner-logos/5017-4363.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "53_N_Rich88 1",
+      "sourceName": "53_N_Rich88 1",
+      "nodeId": "5017:4351",
+      "path": "partner-logos/5017-4351.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "51_N_AEDZ 1",
+      "sourceName": "51_N_AEDZ 1",
+      "nodeId": "5017:4352",
+      "path": "partner-logos/5017-4352.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "34_N_PS 1",
+      "sourceName": "34_N_PS 1",
+      "nodeId": "5017:4360",
+      "path": "partner-logos/5017-4360.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "90_N_COG 1",
+      "sourceName": "90_N_COG 1",
+      "nodeId": "5017:4355",
+      "path": "partner-logos/5017-4355.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "17_N_eBET 1",
+      "sourceName": "17_N_eBET 1",
+      "nodeId": "5017:4356",
+      "path": "partner-logos/5017-4356.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "39_N_TCG 1",
+      "sourceName": "39_N_TCG 1",
+      "nodeId": "5017:4354",
+      "path": "partner-logos/5017-4354.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "66_N_OBQP (1) 1",
+      "sourceName": "66_N_OBQP (1) 1",
+      "nodeId": "5017:4361",
+      "path": "partner-logos/5017-4361.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "69_N_OBZR (1) 1",
+      "sourceName": "69_N_OBZR (1) 1",
+      "nodeId": "5017:4357",
+      "path": "partner-logos/5017-4357.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "28_N_OBDZ (1)",
+      "sourceName": "28_N_OBDZ (1)",
+      "nodeId": "5017:4396",
+      "path": "partner-logos/5017-4396.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "74_N_OBDJ (1)",
+      "sourceName": "74_N_OBDJ (1)",
+      "nodeId": "5017:4395",
+      "path": "partner-logos/5017-4395.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "43_N_OB (1)",
+      "sourceName": "43_N_OB (1)",
+      "nodeId": "5017:4394",
+      "path": "partner-logos/5017-4394.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "logo 1",
+      "sourceName": "logo 1",
+      "nodeId": "5017:4353",
+      "path": "partner-logos/5017-4353.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "61_N_AT 1",
+      "sourceName": "61_N_AT 1",
+      "nodeId": "5017:4359",
+      "path": "partner-logos/5017-4359.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "logo 2",
+      "sourceName": "logo 2",
+      "nodeId": "5017:4350",
+      "path": "partner-logos/5017-4350.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "105_N_MP 1",
+      "sourceName": "105_N_MP 1",
+      "nodeId": "5017:4393",
+      "path": "partner-logos/5017-4393.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "113_N_Pinnacle 1",
+      "sourceName": "113_N_Pinnacle 1",
+      "nodeId": "5017:4385",
+      "path": "partner-logos/5017-4385.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "134_N_VDD_LOGO 1",
+      "sourceName": "134_N_VDD_LOGO 1",
+      "nodeId": "5017:4392",
+      "path": "partner-logos/5017-4392.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "83_N_WS168 1",
+      "sourceName": "83_N_WS168 1",
+      "nodeId": "5017:4389",
+      "path": "partner-logos/5017-4389.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "T1",
+      "sourceName": "T1",
+      "nodeId": "5017:4384",
+      "path": "partner-logos/5017-4384.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "YGG",
+      "sourceName": "YGG",
+      "nodeId": "5017:4390",
+      "path": "partner-logos/5017-4390.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "TP",
+      "sourceName": "TP",
+      "nodeId": "5017:4391",
+      "path": "partner-logos/5017-4391.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "GNS",
+      "sourceName": "GNS",
+      "nodeId": "5017:4387",
+      "path": "partner-logos/5017-4387.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "XGAME",
+      "sourceName": "XGAME",
+      "nodeId": "5017:4388",
+      "path": "partner-logos/5017-4388.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "DS88",
+      "sourceName": "DS88",
+      "nodeId": "5017:4383",
+      "path": "partner-logos/5017-4383.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Lucky",
+      "sourceName": "Lucky",
+      "nodeId": "5017:4407",
+      "path": "partner-logos/5017-4407.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "IGCP",
+      "sourceName": "IGCP",
+      "nodeId": "5017:4405",
+      "path": "partner-logos/5017-4405.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Push Gaming",
+      "sourceName": "Push Gaming",
+      "nodeId": "5017:4409",
+      "path": "partner-logos/5017-4409.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "AB",
+      "sourceName": "AB",
+      "nodeId": "5017:4382",
+      "path": "partner-logos/5017-4382.png",
+      "canvas": [
+        98,
+        100
+      ]
+    },
+    {
+      "name": "QQKENO",
+      "sourceName": "QQKENO",
+      "nodeId": "5017:4410",
+      "path": "partner-logos/5017-4410.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "106_N_CG_LOGO 1",
+      "sourceName": "106_N_CG_LOGO 1",
+      "nodeId": "5281:375",
+      "path": "partner-logos/5281-375.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Bombay",
+      "sourceName": "Bombay",
+      "nodeId": "5281:374",
+      "path": "partner-logos/5281-374.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "128_N_Yesbingo_LOGO 1",
+      "sourceName": "128_N_Yesbingo_LOGO 1",
+      "nodeId": "5281:380",
+      "path": "partner-logos/5281-380.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "logo 3",
+      "sourceName": "logo 3",
+      "nodeId": "5281:376",
+      "path": "partner-logos/5281-376.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "beterlive",
+      "sourceName": "beterlive",
+      "nodeId": "5281:379",
+      "path": "partner-logos/5281-379.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "SmartSoft",
+      "sourceName": "SmartSoft",
+      "nodeId": "5281:382",
+      "path": "partner-logos/5281-382.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "129 1",
+      "sourceName": "129 1",
+      "nodeId": "5281:378",
+      "path": "partner-logos/5281-378.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "TADA",
+      "sourceName": "TADA",
+      "nodeId": "5281:377",
+      "path": "partner-logos/5281-377.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "Playson",
+      "sourceName": "Playson",
+      "nodeId": "5281:381",
+      "path": "partner-logos/5281-381.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "PANDA",
+      "sourceName": "PANDA",
+      "nodeId": "5296:365",
+      "path": "partner-logos/5296-365.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "OBDJ",
+      "sourceName": "OBDJ",
+      "nodeId": "5887:374",
+      "path": "partner-logos/5887-374.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "AEZR",
+      "sourceName": "AEZR",
+      "nodeId": "13160:41824",
+      "path": "partner-logos/13160-41824.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "NW",
+      "sourceName": "NW",
+      "nodeId": "17364:2175",
+      "path": "partner-logos/17364-2175.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "W",
+      "sourceName": "W",
+      "nodeId": "17364:2179",
+      "path": "partner-logos/17364-2179.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "PA",
+      "sourceName": "PA",
+      "nodeId": "17364:2178",
+      "path": "partner-logos/17364-2178.png",
+      "canvas": [
+        100,
+        100
+      ]
+    },
+    {
+      "name": "TG",
+      "sourceName": "TG",
+      "nodeId": "43085:39715",
+      "path": "partner-logos/43085-39715.png",
+      "canvas": [
+        100,
+        100
+      ]
+    }
+  ],
+  "note": "Original Figma marks and colors; preserve original opaque backgrounds where present."
+}

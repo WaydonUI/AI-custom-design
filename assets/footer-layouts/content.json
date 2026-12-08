@@ -1,0 +1,151 @@
+{
+  "source": {
+    "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+    "pageNodeId": "65826:371840",
+    "sectionNodeId": "65827:16751",
+    "contentWidth": 710,
+    "pageWidth": 750,
+    "sideMargin": 20
+  },
+  "contentStatus": "mixed-reference-and-suggested",
+  "note": "F1取皮肤组件库完整源页脚，F2/F3为灰阶原型与建议文案；原F1/F2已交换编号。源图WG、邮箱、版权、牌照仅作示例。",
+  "F1": {
+    "fileKey": "10vz65hunghJhuMqeuHyUw",
+    "nodeId": "6240:8808",
+    "priorWireframeNodeId": "65827:16746",
+    "height": 1992,
+    "source": "source/skin-footer-style1.png",
+    "contentStatus": "reference-example",
+    "columns": [
+      {
+        "heading": "娱乐城",
+        "links": [
+          "活动",
+          "任务",
+          "返水",
+          "待领取",
+          "VIP",
+          "推广赚钱",
+          "利息宝",
+          "公积金",
+          "我的战绩",
+          "盲盒抽奖",
+          "信用借款",
+          "幸运转盘",
+          "金融SVIP",
+          "折扣券",
+          "商城"
+        ]
+      },
+      {
+        "heading": "游戏",
+        "links": [
+          "棋牌",
+          "捕鱼",
+          "电子",
+          "真人",
+          "体育",
+          "彩票"
+        ]
+      },
+      {
+        "heading": "支持",
+        "links": [
+          "在线客服",
+          "有奖反馈",
+          "帮助中心",
+          "关于我们",
+          "推荐WS浏览器"
+        ]
+      }
+    ],
+    "sectionOrder": [
+      "三列入口",
+      "牌照合规",
+      "联系我们",
+      "官方频道",
+      "运营与牌照说明",
+      "合作与合规标识",
+      "邮箱与版权"
+    ],
+    "contactChannels": [
+      "Facebook",
+      "微信",
+      "Telegram",
+      "LINE"
+    ],
+    "officialChannels": [
+      "Instagram",
+      "Google",
+      "X"
+    ],
+    "sourceBrand": "WG",
+    "sourceContactDomain": "188.com",
+    "sourceCopyrightYear": 2024,
+    "warning": "源图中的WG主体、牌照许可、邮箱及版权为原设计示例，不代表当前业主信息；正式交付前须替换确认。",
+    "previousId": "F2"
+  },
+  "F2": {
+    "nodeId": "65827:16743",
+    "height": 452,
+    "heading": "关于我们",
+    "description": [
+      "我们致力于为玩家提供便捷、丰富的线上娱乐体验。",
+      "平台汇集多种游戏内容，支持轻松浏览与快速进入。",
+      "如需账户、存取款或游戏帮助，请联系在线客服。",
+      "请妥善保管账户资料，合理安排娱乐时间。",
+      "更多服务信息，请查看帮助中心。"
+    ],
+    "partnersHeading": "合作伙伴",
+    "partners": [
+      "PG",
+      "JDB",
+      "CQ9",
+      "AG",
+      "BBIN",
+      "LEG",
+      "EVO",
+      "KY"
+    ],
+    "previousId": "F1",
+    "source": "source/F1.png",
+    "descriptionParagraph": "我们致力于为玩家提供便捷、丰富的线上娱乐体验，汇集棋牌、电子、捕鱼、真人、体育及彩票等游戏内容，帮助您轻松浏览并找到感兴趣的游戏。平台提供清晰的功能入口与服务信息，如需了解账户使用、存取款流程或游戏规则，可查看帮助中心或联系在线客服。请妥善保管账户资料，合理安排娱乐时间，理性参与游戏。更多活动与服务详情，请以平台实际展示的信息为准。"
+  },
+  "F3": {
+    "nodeId": "65827:16749",
+    "height": 668,
+    "accordions": [
+      "关于我们",
+      "帮助中心",
+      "联系我们"
+    ],
+    "siteLogo": "LOGO",
+    "declaration": [
+      "欢迎来到我们的游戏平台。",
+      "我们为玩家提供多样化的游戏内容与便捷服务。",
+      "如需账户或游戏帮助，请联系在线客服。",
+      "请妥善保管账户资料，合理安排娱乐时间。",
+      "18+ 理性娱乐 · 请勿沉迷",
+      "Copyright © 平台名称 · 版权所有"
+    ],
+    "responsibilityMarks": [
+      "18+",
+      "责任说明"
+    ],
+    "declarationParagraph": "欢迎来到我们的游戏平台。我们为玩家提供丰富的游戏内容与便捷的服务入口，让您轻松浏览分类、了解活动并找到感兴趣的游戏。如需查询账户使用、存取款流程或游戏规则，请查看帮助中心或联系在线客服。请妥善保管账户资料，不向他人透露登录信息，并根据自身情况合理安排娱乐时间。平台倡导理性娱乐，未满18岁请勿参与。各项功能、活动及服务规则以平台实际公布的信息为准。Copyright © 平台名称 · 版权所有。",
+    "expandedHelp": [
+      "有奖反馈",
+      "常见问题",
+      "联系客服"
+    ],
+    "expandedContact": [
+      "官方频道"
+    ],
+    "expandedAbout": "我们致力于为玩家提供便捷、丰富的线上娱乐体验，汇集多种游戏内容，帮助您轻松浏览并找到感兴趣的游戏。您可通过帮助中心了解账户使用、存取款流程及游戏规则，也可联系在线客服获取服务信息。请妥善保管账户资料，合理安排娱乐时间，理性参与游戏。",
+    "displayState": {
+      "about": "collapsed",
+      "help": "expanded",
+      "contact": "expanded"
+    }
+  }
+}

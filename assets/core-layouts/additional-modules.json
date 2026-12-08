@@ -1,0 +1,54 @@
+{
+  "askAfter": "core-layout-and-auth-states",
+  "ask": "还有其他需要添加的模块吗？",
+  "layoutSelection": "on-owner-feedback",
+  "layoutDefault": "confirmed-or-current-demo",
+  "choices": [
+    {
+      "id": "S1",
+      "label": "搜索栏",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "P1",
+      "label": "推广横幅",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "J1 / J2",
+      "label": "彩金池",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "R1",
+      "label": "排行榜",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "D1 / D2",
+      "label": "APP 下载",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "F1 / F2 / F3",
+      "label": "页脚",
+      "optional": true,
+      "defaultSelected": false
+    },
+    {
+      "id": "back-to-top",
+      "label": "置顶按钮",
+      "optional": true,
+      "defaultSelected": false
+    }
+  ],
+  "sourceFileKey": "rXSM0ZWfi1HNssfYeEaeE4",
+  "pageNodeId": "65826:371840",
+  "backToTopSource": "65827:16805",
+  "backToTopExportDefault": false
+}

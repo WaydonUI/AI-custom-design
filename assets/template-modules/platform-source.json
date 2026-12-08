@@ -1,0 +1,151 @@
+{
+  "sectionId": "67904:20681",
+  "cardSetId": "67906:20933",
+  "moduleSetId": "67906:20934",
+  "modules": [
+    {
+      "key": "T1",
+      "sourceId": "67906:20685",
+      "name": "样式=T1 欧美样式",
+      "x": 770,
+      "y": 100,
+      "width": 710,
+      "height": 318.6666666666667,
+      "logicalWidth": 710,
+      "logicalHeight": 318.6666666666667,
+      "dividerGap": 20,
+      "columns": 4,
+      "exportHeight": 319,
+      "cardGap": 20
+    },
+    {
+      "key": "T2",
+      "sourceId": "67906:20727",
+      "name": "样式=T2 左图样式",
+      "x": 770,
+      "y": 491.666687,
+      "width": 710,
+      "height": 400.173065,
+      "logicalWidth": 710,
+      "logicalHeight": 400.173065,
+      "dividerGap": 20,
+      "columns": 1
+    },
+    {
+      "key": "T3",
+      "sourceId": "67906:20769",
+      "name": "样式=T3 右图样式",
+      "x": 770,
+      "y": 939.839722,
+      "width": 710,
+      "height": 400.173065,
+      "logicalWidth": 710,
+      "logicalHeight": 400.173065,
+      "dividerGap": 20,
+      "columns": 1
+    },
+    {
+      "key": "T4",
+      "sourceId": "67906:20811",
+      "name": "样式=T4 圆形样式",
+      "x": 770,
+      "y": 1388.012817,
+      "width": 710,
+      "height": 288.5,
+      "logicalWidth": 710,
+      "logicalHeight": 288.5,
+      "dividerGap": 20,
+      "columns": 4
+    },
+    {
+      "key": "T5",
+      "sourceId": "67906:20853",
+      "name": "样式=T5 方形样式",
+      "x": 770,
+      "y": 1724.512817,
+      "width": 710,
+      "height": 285.5,
+      "logicalWidth": 710,
+      "logicalHeight": 285.5,
+      "dividerGap": 20,
+      "columns": 4,
+      "exportHeight": 286,
+      "cardGap": 20
+    },
+    {
+      "key": "T6",
+      "sourceId": "67906:20895",
+      "name": "样式=T6 长方形样式",
+      "x": 770,
+      "y": 2061.012817,
+      "width": 710,
+      "height": 295.448486,
+      "logicalWidth": 710,
+      "logicalHeight": 295.448486,
+      "dividerGap": 20,
+      "columns": 2,
+      "exportHeight": 296
+    }
+  ],
+  "cards": [
+    {
+      "key": "T1",
+      "sourceId": "67906:20681",
+      "x": 80,
+      "y": 100,
+      "width": 300,
+      "height": 400
+    },
+    {
+      "key": "T2",
+      "sourceId": "67906:20723",
+      "x": 80,
+      "y": 532,
+      "width": 520,
+      "height": 203
+    },
+    {
+      "key": "T3",
+      "sourceId": "67906:20765",
+      "x": 80,
+      "y": 767,
+      "width": 520,
+      "height": 203
+    },
+    {
+      "key": "T4",
+      "sourceId": "67906:20807",
+      "x": 80,
+      "y": 1002,
+      "width": 400,
+      "height": 400
+    },
+    {
+      "key": "T5",
+      "sourceId": "67906:20849",
+      "x": 80,
+      "y": 1434,
+      "width": 300,
+      "height": 300
+    },
+    {
+      "key": "T6",
+      "sourceId": "67906:20891",
+      "x": 80,
+      "y": 1766,
+      "width": 495,
+      "height": 246
+    }
+  ],
+  "mutatedNodeIds": [
+    "67906:20933",
+    "67906:20684",
+    "67906:20726",
+    "67906:20768",
+    "67906:20810",
+    "67906:20852",
+    "67906:20894"
+  ],
+  "font": "Noto Sans SC",
+  "variants": 6
+}

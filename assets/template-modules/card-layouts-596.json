@@ -1,0 +1,154 @@
+{
+  "67966:21134": {
+    "name": "G1 欧美版 3列",
+    "sourceId": "67966:21134",
+    "wideSourceId": "67944:20653",
+    "path": "67966-21134.png",
+    "width": 596,
+    "height": 817
+  },
+  "67966:21485": {
+    "name": "G1 欧美版 小号 3列",
+    "sourceId": "67966:21485",
+    "wideSourceId": "67954:20467",
+    "path": "67966-21485.png",
+    "width": 596,
+    "height": 851
+  },
+  "67966:21434": {
+    "name": "G2 经典版 3列",
+    "sourceId": "67966:21434",
+    "wideSourceId": "67952:20473",
+    "path": "67966-21434.png",
+    "width": 596,
+    "height": 648
+  },
+  "67966:21185": {
+    "name": "G2 经典版 4列",
+    "sourceId": "67966:21185",
+    "wideSourceId": "67944:20716",
+    "path": "67966-21185.png",
+    "width": 596,
+    "height": 477
+  },
+  "67966:21674": {
+    "name": "G3 竖版 3列",
+    "sourceId": "67966:21674",
+    "wideSourceId": "67954:20753",
+    "path": "67966-21674.png",
+    "width": 596,
+    "height": 827
+  },
+  "67966:21251": {
+    "name": "G3 竖版 4列",
+    "sourceId": "67966:21251",
+    "wideSourceId": "67944:20794",
+    "path": "67966-21251.png",
+    "width": 596,
+    "height": 669
+  },
+  "67966:21536": {
+    "name": "G4 方版 3列",
+    "sourceId": "67966:21536",
+    "wideSourceId": "67954:20531",
+    "path": "67966-21536.png",
+    "width": 596,
+    "height": 681
+  },
+  "67966:21040": {
+    "name": "G4 方版 4列",
+    "sourceId": "67966:21040",
+    "wideSourceId": "65826:452478",
+    "path": "67966-21040.png",
+    "width": 596,
+    "height": 614
+  },
+  "67966:21587": {
+    "name": "G5 圆版 3列",
+    "sourceId": "67966:21587",
+    "wideSourceId": "67954:20610",
+    "path": "67966-21587.png",
+    "width": 596,
+    "height": 674
+  },
+  "67966:21317": {
+    "name": "G5 圆版 4列",
+    "sourceId": "67966:21317",
+    "wideSourceId": "67944:20872",
+    "path": "67966-21317.png",
+    "width": 596,
+    "height": 548
+  },
+  "67966:21638": {
+    "name": "G6 横版 2列",
+    "sourceId": "67966:21638",
+    "wideSourceId": "67954:20689",
+    "path": "67966-21638.png",
+    "width": 596,
+    "height": 718
+  },
+  "67966:21383": {
+    "name": "G6 横版 3列",
+    "sourceId": "67966:21383",
+    "wideSourceId": "67944:20950",
+    "path": "67966-21383.png",
+    "width": 596,
+    "height": 530
+  },
+  "67966:21869": {
+    "name": "T1 欧美样式",
+    "sourceId": "67966:21869",
+    "wideSourceId": "67906:20685",
+    "path": "67966-21869.png",
+    "width": 596,
+    "height": 371,
+    "columns": 3,
+    "cardGap": 20
+  },
+  "67966:21910": {
+    "name": "T2 左图样式",
+    "sourceId": "67966:21910",
+    "wideSourceId": "67906:20727",
+    "path": "67966-21910.png",
+    "width": 596,
+    "height": 324
+  },
+  "67966:21937": {
+    "name": "T3 右图样式",
+    "sourceId": "67966:21937",
+    "wideSourceId": "67906:20769",
+    "path": "67966-21937.png",
+    "width": 596,
+    "height": 324
+  },
+  "67966:21964": {
+    "name": "T4 圆形样式",
+    "sourceId": "67966:21964",
+    "wideSourceId": "67906:20811",
+    "path": "67966-21964.png",
+    "width": 596,
+    "height": 309,
+    "columns": 3,
+    "cardGap": 20
+  },
+  "67966:22005": {
+    "name": "T5 方形样式",
+    "sourceId": "67966:22005",
+    "wideSourceId": "67906:20853",
+    "path": "67966-22005.png",
+    "width": 596,
+    "height": 309,
+    "columns": 3,
+    "cardGap": 20
+  },
+  "67966:22046": {
+    "name": "T6 长方形样式",
+    "sourceId": "67966:22046",
+    "wideSourceId": "67906:20895",
+    "path": "67966-22046.png",
+    "width": 596,
+    "height": 267,
+    "columns": 2,
+    "cardGap": 20
+  }
+}

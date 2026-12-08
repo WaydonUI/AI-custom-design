@@ -1,0 +1,626 @@
+{
+  "ct/m-search": [
+    "搜索栏",
+    "搜尋欄",
+    "Search bar",
+    "Thanh tìm kiếm"
+  ],
+  "ct/m-promo": [
+    "推广横幅",
+    "推廣橫幅",
+    "Promo banner",
+    "Banner khuyến mãi"
+  ],
+  "ct/m-rank": [
+    "排行榜",
+    "排行榜",
+    "Leaderboard",
+    "Bảng xếp hạng"
+  ],
+  "ct/m-topbar": [
+    "顶部栏",
+    "頂部欄",
+    "Top bar",
+    "Thanh trên"
+  ],
+  "ct/m-bottomnav": [
+    "底部导航",
+    "底部導航",
+    "Bottom nav",
+    "Điều hướng dưới"
+  ],
+  "ct/m-float": [
+    "悬浮层",
+    "懸浮層",
+    "Floating",
+    "Lớp nổi"
+  ],
+  "ct/m-banner": [
+    "Banner",
+    "Banner",
+    "Banner",
+    "Banner"
+  ],
+  "ct/m-notice": [
+    "公告栏",
+    "公告欄",
+    "Notice bar",
+    "Thanh thông báo"
+  ],
+  "ct/m-account": [
+    "中部导航",
+    "中部導航",
+    "Middle nav",
+    "Điều hướng giữa"
+  ],
+  "ct/m-gamemenu": [
+    "游戏菜单",
+    "遊戲選單",
+    "Game menu",
+    "Menu trò chơi"
+  ],
+  "ct/m-zone": [
+    "游戏分区",
+    "遊戲分區",
+    "Game section",
+    "Khu trò chơi"
+  ],
+  "ct/m-jackpot": [
+    "彩金池",
+    "彩金池",
+    "Jackpot",
+    "Hũ thưởng"
+  ],
+  "ct/m-app": [
+    "APP 下载",
+    "APP 下載",
+    "App download",
+    "Tải ứng dụng"
+  ],
+  "ct/m-footer": [
+    "页脚",
+    "頁腳",
+    "Footer",
+    "Chân trang"
+  ],
+  "ct/card-swap": [
+    "「{s}」卡片不支持原布局，已换成「{o}」",
+    "「{s}」卡片不支援原版面，已換成「{o}」",
+    "“{s}” cards don’t fit that layout — switched to “{o}”",
+    "Thẻ “{s}” không hợp bố cục cũ, đã đổi sang “{o}”"
+  ],
+  "ct/m-modules": [
+    "模块",
+    "模組",
+    "Modules",
+    "Mô-đun"
+  ],
+  "ct/m-ai": [
+    "AI 生成",
+    "AI 生成",
+    "AI design",
+    "AI thiết kế"
+  ],
+  "ct/mp-T1": [
+    "顶部栏 Logo+菜单 · 750×90：{c}底顶栏，左侧品牌 Logo，右侧三横线菜单按钮，底部{s}描边分隔",
+    "頂部欄 Logo+選單 · 750×90：{c}底頂欄，左側品牌 Logo，右側三橫線選單按鈕，底部{s}描邊分隔",
+    "Top bar, logo + menu · 750×90: {c} bar, brand logo on the left, hamburger menu on the right, {s} bottom border",
+    "Thanh trên Logo + menu · 750×90: nền {c}, logo bên trái, nút menu ba gạch bên phải, viền dưới {s}"
+  ],
+  "ct/mp-T2": [
+    "顶部栏 Logo+登录注册 · 750×90：{c}底顶栏，左侧 Logo，右侧{p}描边「登录」+{p}底白字「注册」胶囊按钮",
+    "頂部欄 Logo+登入註冊 · 750×90：{c}底頂欄，左側 Logo，右側{p}描邊「登入」+{p}底白字「註冊」膠囊按鈕",
+    "Top bar, logo + sign in/up · 750×90: {c} bar, logo left, {p} outlined “Sign in” and solid {p} “Sign up” pill buttons on the right",
+    "Thanh trên Logo + đăng nhập/ký · 750×90: nền {c}, logo trái, nút viên “Đăng nhập” viền {p} và “Đăng ký” nền {p} bên phải"
+  ],
+  "ct/mp-T3": [
+    "顶部栏 Logo+入口+登录注册 · 750×90：{c}底顶栏，Logo 居左，中间两个{p}线性图标入口（客服 / 下载），右侧登录、注册胶囊按钮",
+    "頂部欄 Logo+入口+登入註冊 · 750×90：{c}底頂欄，Logo 靠左，中間兩個{p}線性圖示入口（客服 / 下載），右側登入、註冊膠囊按鈕",
+    "Top bar, logo + shortcuts + sign in/up · 750×90: {c} bar, logo left, two {p} line-icon shortcuts (support / download), sign-in and sign-up pills on the right",
+    "Thanh trên Logo + lối tắt + đăng nhập/ký · 750×90: nền {c}, logo trái, hai biểu tượng nét {p} (CSKH / tải về), nút đăng nhập, đăng ký bên phải"
+  ],
+  "ct/mp-T4": [
+    "顶部栏 Logo+图标组 · 750×90：{c}底顶栏，Logo 居左，右侧三个{p}圆形图标按钮（消息 / 客服 / 语言）",
+    "頂部欄 Logo+圖示組 · 750×90：{c}底頂欄，Logo 靠左，右側三個{p}圓形圖示按鈕（訊息 / 客服 / 語言）",
+    "Top bar, logo + icons · 750×90: {c} bar, logo left, three round {p} icon buttons on the right (messages / support / language)",
+    "Thanh trên Logo + biểu tượng · 750×90: nền {c}, logo trái, ba nút tròn {p} bên phải (tin nhắn / CSKH / ngôn ngữ)"
+  ],
+  "ct/mp-B5": [
+    "Banner 大尺寸 · 750×340 通栏：满宽主视觉海报，{p}渐变背景+人物或奖杯插画，左侧大标题+副标题；图内底部居中轮播指示器：当前页{p}短横条，其余{s}小圆点",
+    "Banner 大尺寸 · 750×340 通欄：滿寬主視覺海報，{p}漸層背景+人物或獎盃插畫，左側大標題+副標題；圖內底部置中輪播指示器：當前頁{p}短橫條，其餘{s}小圓點",
+    "Banner, large · 750×340 full width: edge-to-edge hero poster, {p} gradient with a person or trophy illustration, big title + subtitle on the left; inside the art, carousel indicator centered at the bottom: current page a short {p} bar, others small {s} dots",
+    "Banner lớn · 750×340 tràn viền: poster chính tràn màn hình, nền gradient {p} với người hoặc cúp, tiêu đề lớn + phụ đề bên trái; trong ảnh, chỉ báo chuyển ảnh giữa đáy: trang hiện tại vạch ngắn {p}, còn lại chấm tròn {s}"
+  ],
+  "ct/mp-B6": [
+    "Banner 中尺寸 · 750×221 通栏直角：满宽活动横幅，品牌{p}配色，左文右图，标题+一句卖点；图内底部居中轮播指示器：当前页{p}短横条，其余{s}小圆点",
+    "Banner 中尺寸 · 750×221 通欄直角：滿寬活動橫幅，品牌{p}配色，左文右圖，標題+一句賣點；圖內底部置中輪播指示器：當前頁{p}短橫條，其餘{s}小圓點",
+    "Banner, medium · 750×221 full width, square corners: promo strip in brand {p}, text left and image right, title + one selling point; inside the art, carousel indicator centered at the bottom: current page a short {p} bar, others small {s} dots",
+    "Banner vừa · 750×221 tràn, góc vuông: banner sự kiện {p} {c}, chữ trái ảnh phải, tiêu đề + một điểm nổi bật; trong ảnh, chỉ báo chuyển ảnh giữa đáy: trang hiện tại vạch ngắn {p}, còn lại chấm tròn {s}"
+  ],
+  "ct/mp-B7": [
+    "Banner 通用尺寸 · 710×209 圆角：主视觉活动海报，品牌{p}配色，中央大标题+副标题+立即参与按钮；底部居中轮播指示器：当前页{p}短横条，其余{s}小圆点",
+    "Banner 通用尺寸 · 710×209 圓角：主視覺活動海報，品牌{p}配色，中央大標題+副標題+立即參與按鈕；底部置中輪播指示器：當前頁{p}短橫條，其餘{s}小圓點",
+    "Banner, standard · 710×209 rounded: hero promo poster in brand {p}, centered big title + subtitle + “Join now” button; carousel indicator centered at the bottom: current page a short {p} bar, others small {s} dots",
+    "Banner chuẩn · 710×209 bo góc: poster sự kiện chính {p} {c}, tiêu đề lớn + phụ đề + nút “Tham gia ngay” ở giữa; chỉ báo chuyển ảnh giữa đáy: trang hiện tại vạch ngắn {p}, còn lại chấm tròn {s}"
+  ],
+  "ct/mp-B8": [
+    "Banner 小尺寸 · 230×146 一行 3 张：三张独立圆角海报同时完整可见，左右留白各20，两处间距各10。每张各有主图和短标题，无跨卡大图或轮播圆点",
+    "Banner 小尺寸 · 230×146 一行 3 張：三張獨立圓角海報同時完整可見，左右留白各20，兩處間距各10。每張各有主圖和短標題，無跨卡大圖或輪播圓點",
+    "Banner, small · 230×146 per tile: three complete rounded posters in one row, 20px side margins and two 10px gutters. Each has its own artwork and short title. No spanning image or pagination dots",
+    "Banner nhỏ · mỗi ô 230×146: ba poster bo góc hiển thị trọn vẹn trên một hàng, lề hai bên 20px và hai khoảng cách 10px. Mỗi ô có hình và tiêu đề riêng, không có ảnh phủ cả hàng hay chấm phân trang"
+  ],
+  "ct/mp-N1": [
+    "公告栏 胶囊+信封：{s}圆角胶囊条，左侧{p}喇叭图标，中间滚动公告文字（中奖名、金额用{p} / {a}强调），右侧信封图标",
+    "公告欄 膠囊+信封：{s}圓角膠囊條，左側{p}喇叭圖示，中間滾動公告文字（中獎名、金額用{p} / {a}強調），右側信封圖示",
+    "Notice bar, pill + mail: {s} pill, {p} speaker icon on the left, scrolling notice text (winner names and amounts in {p} / {a}), mail icon on the right",
+    "Thanh thông báo, viên + thư: dải viên {s}, loa {p} bên trái, chữ thông báo chạy (tên, số tiền trúng màu {p} / {a}), biểu tượng thư bên phải"
+  ],
+  "ct/mp-N2": [
+    "公告栏 +更多按钮：{s}胶囊公告条，喇叭图标+滚动文字，右侧信封图标和{p}描边「更多」小按钮",
+    "公告欄 +更多按鈕：{s}膠囊公告條，喇叭圖示+滾動文字，右側信封圖示和{p}描邊「更多」小按鈕",
+    "Notice bar + More: {s} pill, speaker icon + scrolling text, mail icon and a small {p} outlined “More” button on the right",
+    "Thanh thông báo + nút thêm: dải viên {s}, loa + chữ chạy, bên phải là thư và nút “Thêm” nhỏ viền {p}"
+  ],
+  "ct/mp-N3": [
+    "公告栏 +消息角标：{s}胶囊公告条，喇叭图标+滚动文字，右侧信封图标带红色未读角标",
+    "公告欄 +訊息角標：{s}膠囊公告條，喇叭圖示+滾動文字，右側信封圖示帶紅色未讀角標",
+    "Notice bar + badge: {s} pill, speaker icon + scrolling text, mail icon with a red unread badge on the right",
+    "Thanh thông báo + huy hiệu: dải viên {s}, loa + chữ chạy, thư bên phải có chấm đỏ chưa đọc"
+  ],
+  "ct/mp-N4": [
+    "公告栏 +域名标签：{s}胶囊公告条，喇叭图标+滚动文字，右侧信封图标+{p}底白字官网域名标签",
+    "公告欄 +網域標籤：{s}膠囊公告條，喇叭圖示+滾動文字，右側信封圖示+{p}底白字官網網域標籤",
+    "Notice bar + domain tag: {s} pill, speaker icon + scrolling text, mail icon and a solid {p} site-domain tag on the right",
+    "Thanh thông báo + nhãn tên miền: dải viên {s}, loa + chữ chạy, thư và nhãn tên miền nền {p} chữ trắng bên phải"
+  ],
+  "ct/mp-M1": [
+    "中部导航 账户卡+3圆入口：左侧{c}底圆角账户卡（头像、欢迎语、登录 / 注册按钮），右侧三个{p}立体圆形图标入口（利息宝 / VIP / 分享）",
+    "中部導航 帳戶卡+3圓入口：左側{c}底圓角帳戶卡（頭像、歡迎語、登入 / 註冊按鈕），右側三個{p}立體圓形圖示入口（利息寶 / VIP / 分享）",
+    "Middle nav, account card + 3 icons: {c} rounded account card on the left (avatar, greeting, sign in / sign up), three {p} 3D round icons on the right (savings / VIP / share)",
+    "Điều hướng giữa, thẻ tài khoản + 3 biểu tượng: thẻ {c} bo góc bên trái (ảnh đại diện, lời chào, đăng nhập / đăng ký), ba biểu tượng tròn 3D {p} bên phải (lãi / VIP / chia sẻ)"
+  ],
+  "ct/mp-M2": [
+    "中部导航 入口宫格（6列）：{c}底圆角卡片，一行 6 个{p}立体图标入口，图标下方{t}小字",
+    "中部導航 入口宮格（6列）：{c}底圓角卡片，一行 6 個{p}立體圖示入口，圖示下方{t}小字",
+    "Middle nav, shortcut grid (6): {c} rounded card, six {p} 3D icons in one row, small {t} labels below",
+    "Điều hướng giữa, lưới 6 lối tắt: thẻ {c} bo góc, một hàng 6 biểu tượng 3D {p}, chữ nhỏ {t} bên dưới"
+  ],
+  "ct/mp-M3": [
+    "中部导航 账户文字+入口行：{c}底圆角长条，左侧问候语+余额小字，右侧 5 个{p}小图标入口（充值 / 提现 / VIP 等）",
+    "中部導航 帳戶文字+入口行：{c}底圓角長條，左側問候語+餘額小字，右側 5 個{p}小圖示入口（儲值 / 提領 / VIP 等）",
+    "Middle nav, account text + shortcuts: {c} rounded strip, greeting + balance on the left, five small {p} icons on the right (deposit / withdraw / VIP…)",
+    "Điều hướng giữa, chữ tài khoản + lối tắt: dải {c} bo góc, lời chào + số dư bên trái, 5 biểu tượng {p} nhỏ bên phải (nạp / rút / VIP…)"
+  ],
+  "ct/game-menu-labels": [
+    "热门|棋牌|捕鱼|电子|区块链|真人",
+    "熱門|棋牌|捕魚|電子|區塊鏈|真人",
+    "Popular|Table Games|Fishing|Slots|Blockchain|Live Casino",
+    "Phổ biến|Game bài|Bắn cá|Slot|Blockchain|Casino trực tiếp"
+  ],
+  "ct/game-menu-order": [
+    "分类依次显示：{labels}。",
+    "分類依序顯示：{labels}。",
+    "Category labels in order: {labels}.",
+    "Tên danh mục theo thứ tự: {labels}."
+  ],
+  "ct/mp-G1": [
+    "游戏菜单 图片大页签：一行 5 个{c}底圆角页签，3D 彩色游戏图标+名称，选中项{p}底白字高亮",
+    "遊戲選單 圖片大頁籤：一行 5 個{c}底圓角頁籤，3D 彩色遊戲圖示+名稱，選中項{p}底白字高亮",
+    "Game menu, image tabs: five {c} rounded tabs in a row, colorful 3D game icons + names, selected tab solid {p} with white text",
+    "Menu trò chơi, tab hình lớn: 5 tab {c} bo góc một hàng, biểu tượng game 3D nhiều màu + tên, tab đang chọn nền {p} chữ trắng"
+  ],
+  "ct/mp-G2": [
+    "游戏菜单 胶囊页签：横向可滑动胶囊页签，小图标+分类名，选中项{p}底白字，其余{s}底",
+    "遊戲選單 膠囊頁籤：橫向可滑動膠囊頁籤，小圖示+分類名，選中項{p}底白字，其餘{s}底",
+    "Game menu, pill tabs: horizontally scrolling pills, small icon + category, selected pill solid {p}, others {s}",
+    "Menu trò chơi, tab viên: các viên trượt ngang, biểu tượng nhỏ + tên mục, mục chọn nền {p}, còn lại {s}"
+  ],
+  "ct/mp-G3": [
+    "游戏菜单 分类入口卡 5+3：上排 5 个图标分类卡，下排 3 张横向入口卡（图+标题+副标题），{c}底圆角，{p}点缀",
+    "遊戲選單 分類入口卡 5+3：上排 5 個圖示分類卡，下排 3 張橫向入口卡（圖+標題+副標題），{c}底圓角，{p}點綴",
+    "Game menu, category cards 5+3: five icon category cards on top, three wide entry cards below (image + title + subtitle), {c} rounded, {p} accents",
+    "Menu trò chơi, thẻ danh mục 5+3: hàng trên 5 thẻ biểu tượng, hàng dưới 3 thẻ ngang (ảnh + tiêu đề + phụ đề), nền {c} bo góc, điểm {p}"
+  ],
+  "ct/mp-G4": [
+    "游戏菜单 左侧竖向分类栏 · 94 宽：左侧竖排 6 个分类页签（图标+名称），选中项{p}底白字，右侧紧挨游戏分区",
+    "遊戲選單 左側直向分類欄 · 94 寬：左側直排 6 個分類頁籤（圖示+名稱），選中項{p}底白字，右側緊挨遊戲分區",
+    "Game menu, left vertical rail · 94 wide: six stacked category tabs on the left (icon + name), selected tab solid {p}, game sections sit right next to it",
+    "Menu trò chơi, thanh dọc trái · rộng 94: sáu tab danh mục xếp dọc (biểu tượng + tên), mục chọn nền {p}, khu trò chơi nằm sát bên phải"
+  ],
+  "ct/zone-heading-H1": [
+    "区头：图标、带下划线标题，右侧更多按钮",
+    "區頭：圖示、帶底線標題，右側更多按鈕",
+    "Header: icon, underlined title and More button on the right",
+    "Đầu mục: biểu tượng, tiêu đề gạch dưới và nút Thêm bên phải"
+  ],
+  "ct/zone-heading-H2": [
+    "区头：左侧竖条、标题和副标题",
+    "區頭：左側豎條、標題和副標題",
+    "Header: left accent bar, title and subtitle",
+    "Đầu mục: vạch dọc bên trái, tiêu đề và phụ đề"
+  ],
+  "ct/zone-heading-H3": [
+    "区头：左侧标题、右侧查看全部和两个方向按钮",
+    "區頭：左側標題、右側查看全部和兩個方向按鈕",
+    "Header: left title, View all and two arrow controls on the right",
+    "Đầu mục: tiêu đề bên trái, Xem tất cả và hai nút mũi tên bên phải"
+  ],
+  "ct/zone-heading-H4": [
+    "无区头，直接展示游戏卡片",
+    "無區頭，直接展示遊戲卡片",
+    "No section header; start with game cards",
+    "Không có đầu mục, hiển thị thẻ game ngay"
+  ],
+  "ct/mp-C1a": [
+    "游戏分区 宫格：游戏卡宫格，游戏图+游戏名",
+    "遊戲分區 宮格：遊戲卡宮格，遊戲圖+遊戲名",
+    "Game section, grid: grid of game cards below, game art + game name",
+    "Khu trò chơi, lưới: bên dưới lưới thẻ game, ảnh + tên game"
+  ],
+  "ct/mp-C1b": [
+    "游戏分区 宫格：游戏卡宫格，游戏图+名称，{c}底留白",
+    "遊戲分區 宮格：遊戲卡宮格，遊戲圖+名稱，{c}底留白",
+    "Game section, grid: grid of game cards below, game art + names, airy white space",
+    "Khu trò chơi, lưới: bên dưới lưới thẻ game, ảnh + tên, nền {c} thoáng"
+  ],
+  "ct/mp-C2": [
+    "游戏分区 单行横滑：单行横向滑动游戏卡，露出下一张提示可滑，游戏图+名称",
+    "遊戲分區 單行橫滑：單行橫向滑動遊戲卡，露出下一張提示可滑，遊戲圖+名稱",
+    "Game section, single-row scroll: one row of game cards scrolling sideways with the next card peeking, game art + names",
+    "Khu trò chơi, trượt ngang 1 hàng: một hàng thẻ game trượt ngang, lộ một phần thẻ kế tiếp, ảnh + tên"
+  ],
+  "ct/mp-C3": [
+    "游戏分区 1大2小：左侧一张大游戏海报，右侧上下两张小海报，图上白字标题",
+    "遊戲分區 1大2小：左側一張大遊戲海報，右側上下兩張小海報，圖上白字標題",
+    "Game section, 1 large + 2 small: one big game poster on the left, two small posters stacked on the right, white titles on the art",
+    "Khu trò chơi, 1 lớn + 2 nhỏ: một poster lớn bên trái, hai poster nhỏ xếp dọc bên phải, tiêu đề trắng trên ảnh"
+  ],
+  "ct/mp-C4": [
+    "游戏分区 通栏+1大2小：顶部一张通栏游戏横幅，下方左大右两小海报组合，图上白字标题+副标题",
+    "遊戲分區 通欄+1大2小：頂部一張通欄遊戲橫幅，下方左大右兩小海報組合，圖上白字標題+副標題",
+    "Game section, wide + 1 large 2 small: a full-width game banner on top, below it one large poster left and two small right, white title + subtitle on the art",
+    "Khu trò chơi, tràn + 1 lớn 2 nhỏ: một banner game tràn ở trên, bên dưới một poster lớn trái và hai nhỏ phải, tiêu đề + phụ đề trắng trên ảnh"
+  ],
+  "ct/mp-C5": [
+    "游戏分区 2列横卡：两列{c}底圆角横卡，左侧游戏图，右侧游戏名+简介+{p}「进入」小按钮",
+    "遊戲分區 2欄橫卡：兩欄{c}底圓角橫卡，左側遊戲圖，右側遊戲名+簡介+{p}「進入」小按鈕",
+    "Game section, 2-column cards: two columns of {c} rounded horizontal cards, game art left, name + short blurb + small {p} “Enter” button right",
+    "Khu trò chơi, thẻ 2 cột: hai cột thẻ ngang {c} bo góc, ảnh game bên trái, tên + mô tả ngắn + nút “Vào” {p} nhỏ bên phải"
+  ],
+  "ct/mp-C6": [
+    "游戏分区 单列横幅：单列大图游戏横幅，左侧白字标题+副标题+{p}底「立即游戏」按钮，圆角",
+    "遊戲分區 單列橫幅：單列大圖遊戲橫幅，左側白字標題+副標題+{p}底「立即遊戲」按鈕，圓角",
+    "Game section, single-column banners: stacked large game banners, white title + subtitle + solid {p} “Play now” button on the left, rounded corners",
+    "Khu trò chơi, banner 1 cột: các banner game lớn xếp dọc, tiêu đề + phụ đề trắng + nút “Chơi ngay” nền {p} bên trái, bo góc"
+  ],
+  "ct/mp-P1": [
+    "推广横幅 内嵌横幅 · 710 圆角：{p}渐变内嵌活动横幅，左侧大标题+副标题+{c}底{p}字「立即参与」按钮，右侧礼盒插画",
+    "推廣橫幅 內嵌橫幅 · 710 圓角：{p}漸層內嵌活動橫幅，左側大標題+副標題+{c}底{p}字「立即參與」按鈕，右側禮盒插畫",
+    "Promo banner, inline · 710 rounded: {p} gradient promo strip, big title + subtitle + {c} “Join now” button with {p} text on the left, gift-box illustration on the right",
+    "Banner quảng bá, nhúng · 710 bo góc: banner gradient {p}, tiêu đề lớn + phụ đề + nút “Tham gia ngay” nền {c} chữ {p} bên trái, minh họa hộp quà bên phải"
+  ],
+  "ct/mp-J1": [
+    "彩金池 横条：{c}底圆角横条，左侧金色彩金图标+「彩金池」标题，右侧{p}底白字数字翻牌滚动金额",
+    "彩金池 橫條：{c}底圓角橫條，左側金色彩金圖示+「彩金池」標題，右側{p}底白字數字翻牌滾動金額",
+    "Jackpot, strip: {c} rounded strip, gold jackpot icon + “Jackpot” title on the left, rolling amount in {p} flip-digit tiles on the right",
+    "Hũ thưởng, thanh ngang: dải {c} bo góc, biểu tượng hũ vàng + tiêu đề “Hũ thưởng” bên trái, số tiền chạy trên ô số lật nền {p} bên phải"
+  ],
+  "ct/mp-J2": [
+    "彩金池 插画大幅：满宽插画大图（金币、宝箱），中央大标题，下方{p}底白字数字翻牌大金额",
+    "彩金池 插畫大幅：滿寬插畫大圖（金幣、寶箱），中央大標題，下方{p}底白字數字翻牌大金額",
+    "Jackpot, large illustration: full-width artwork (coins, treasure chest), big centered title, large amount in {p} flip-digit tiles below",
+    "Hũ thưởng, minh họa lớn: ảnh minh họa tràn (tiền vàng, rương báu), tiêu đề lớn ở giữa, số tiền lớn trên ô số lật nền {p} bên dưới"
+  ],
+  "ct/mp-S1": [
+    "搜索栏 全宽输入框：{s}圆角输入框，左侧放大镜图标+灰色占位文字「搜索游戏」，右侧{p}搜索按钮",
+    "搜尋欄 全寬輸入框：{s}圓角輸入框，左側放大鏡圖示+灰色佔位文字「搜尋遊戲」，右側{p}搜尋按鈕",
+    "Search bar, full-width input: {s} rounded field, magnifier icon + grey “Search games” placeholder, {p} search button on the right",
+    "Thanh tìm kiếm, ô nhập toàn chiều rộng: ô {s} bo góc, kính lúp + chữ gợi ý “Tìm trò chơi”, nút tìm màu {p} bên phải"
+  ],
+  "ct/mp-R1": [
+    "排行榜 双榜 Top3：左右两张{c}底圆角榜单卡（中奖榜 / 充值榜），每榜前三名：名次徽章+头像+昵称+金额",
+    "排行榜 雙榜 Top3：左右兩張{c}底圓角榜單卡（中獎榜 / 儲值榜），每榜前三名：名次徽章+頭像+暱稱+金額",
+    "Leaderboard, two lists Top 3: two {c} rounded list cards side by side (winners / deposits), top three each: rank badge + avatar + nickname + amount",
+    "Bảng xếp hạng, hai bảng Top 3: hai thẻ {c} bo góc cạnh nhau (thắng lớn / nạp nhiều), mỗi bảng top 3: huy hiệu hạng + ảnh + tên + số tiền"
+  ],
+  "ct/mp-D1": [
+    "APP 下载 大图+双按钮：标题+手机样机大图，下方安卓、iOS 两个{p}底白字下载按钮",
+    "APP 下載 大圖+雙按鈕：標題+手機樣機大圖，下方 Android、iOS 兩個{p}底白字下載按鈕",
+    "App download, image + 2 buttons: title + large phone mockup, two solid {p} Android / iOS download buttons below",
+    "Tải ứng dụng, ảnh lớn + 2 nút: tiêu đề + ảnh điện thoại lớn, bên dưới hai nút tải Android / iOS nền {p}"
+  ],
+  "ct/mp-D2": [
+    "APP 下载 文案+商店按钮：{c}底圆角卡，标题+一句介绍，两个应用商店按钮，下方一排圆形合作图标",
+    "APP 下載 文案+商店按鈕：{c}底圓角卡，標題+一句介紹，兩個應用商店按鈕，下方一排圓形合作圖示",
+    "App download, copy + store buttons: {c} rounded card, title + one-line intro, two app-store buttons, a row of round partner icons below",
+    "Tải ứng dụng, chữ + nút cửa hàng: thẻ {c} bo góc, tiêu đề + một câu giới thiệu, hai nút cửa hàng, hàng biểu tượng đối tác tròn bên dưới"
+  ],
+  "ct/mp-F1": [
+    "页脚 关于我们+合作伙伴：「关于我们」标题+两三行灰色介绍文字，「合作伙伴」4 列{s}圆角 Logo 格",
+    "頁腳 關於我們+合作夥伴：「關於我們」標題+兩三行灰色介紹文字，「合作夥伴」4 欄{s}圓角 Logo 格",
+    "Footer, about + partners: “About us” title + two or three lines of grey text, “Partners” 4-column grid of {s} rounded logo tiles",
+    "Chân trang, giới thiệu + đối tác: tiêu đề “Về chúng tôi” + vài dòng chữ xám, lưới 4 cột ô logo “Đối tác” {s} bo góc"
+  ],
+  "ct/mp-F2": [
+    "页脚 三列链接：三列文字链接（标题+链接），下方牌照 / 安全认证图标、社交图标、灰色版权文字",
+    "頁腳 三欄連結：三欄文字連結（標題+連結），下方牌照 / 安全認證圖示、社群圖示、灰色版權文字",
+    "Footer, 3-column links: three columns of text links (heading + links), license / security badges, social icons and grey copyright below",
+    "Chân trang, liên kết 3 cột: ba cột liên kết (tiêu đề + link), bên dưới biểu tượng giấy phép / bảo mật, mạng xã hội và bản quyền màu xám"
+  ],
+  "ct/mp-F3": [
+    "页脚 手风琴：三个可展开的{c}底圆角折叠条，Logo 居中，灰色版权文字，两个认证徽章",
+    "頁腳 手風琴：三個可展開的{c}底圓角摺疊條，Logo 置中，灰色版權文字，兩個認證徽章",
+    "Footer, accordion: three {c} rounded expandable rows, centered logo, grey copyright text, two certification badges",
+    "Chân trang, thu gọn: ba dải {c} bo góc mở rộng được, logo ở giữa, chữ bản quyền xám, hai huy hiệu chứng nhận"
+  ],
+  "ct/mp-BN1": [
+    "底部导航 750 px 宽，已登录的A–D默认方案，五个入口从左到右为：首页、优惠、存款、提现、我的，覆盖模板旧入口；未登录及自定义布局按业主要求或对应原型排列。图标下方居中显示 24 px 标签。 中间入口使用凸起的 {p} 圆形按钮。 使用 {c} 栏底，首页选中态使用 {p}，其余图标沿用主题材质。",
+    "底部導航 750 px 寬，已登入的A–D預設方案，五個入口從左到右為：首頁、優惠、存款、提現、我的，覆蓋模板舊入口；未登入及自訂版面依業主要求或對應原型排列。圖示下方置中顯示 24 px 標籤。 中間入口使用凸起的 {p} 圓形按鈕。 使用 {c} 欄底，首頁選中態使用 {p}，其餘圖示沿用主題材質。",
+    "Bottom nav 750 px wide. For signed-in default A–D layouts, use Home, Promos, Deposit, Withdraw, Me from left to right, overriding old prototype entries. For signed-out or custom layouts, follow the owner requirements or corresponding prototype. Center a 24 px label beneath each icon. Use a raised round {p} center button. Use a {c} bar, emphasize Home with {p} and retain the theme materials on idle icons.",
+    "Điều hướng dưới Rộng 750 px. Với các mẫu A–D mặc định đã đăng nhập, dùng Trang chủ, Ưu đãi, Nạp tiền, Rút tiền, Của tôi từ trái sang phải, ưu tiên hơn các mục cũ trong mẫu. Với trạng thái chưa đăng nhập hoặc bố cục tùy chỉnh, theo yêu cầu của chủ sở hữu hoặc mẫu tương ứng. Căn giữa nhãn 24 px dưới mỗi biểu tượng. Nút tròn {p} ở giữa nhô lên. Dùng nền {c}, nhấn Trang chủ bằng {p} và giữ chất liệu chủ đề cho các mục chưa chọn."
+  ],
+  "ct/mp-BN2": [
+    "底部导航 750 px 宽，已登录的A–D默认方案，五个入口从左到右为：首页、优惠、存款、提现、我的，覆盖模板旧入口；未登录及自定义布局按业主要求或对应原型排列。图标下方居中显示 24 px 标签。 入口平铺，图标等比高 50 px，顶部使用 {s} 描边。 使用 {c} 栏底，首页选中态使用 {p}，其余图标沿用主题材质。",
+    "底部導航 750 px 寬，已登入的A–D預設方案，五個入口從左到右為：首頁、優惠、存款、提現、我的，覆蓋模板舊入口；未登入及自訂版面依業主要求或對應原型排列。圖示下方置中顯示 24 px 標籤。 入口平鋪，圖示等比高 50 px，頂部使用 {s} 描邊。 使用 {c} 欄底，首頁選中態使用 {p}，其餘圖示沿用主題材質。",
+    "Bottom nav 750 px wide. For signed-in default A–D layouts, use Home, Promos, Deposit, Withdraw, Me from left to right, overriding old prototype entries. For signed-out or custom layouts, follow the owner requirements or corresponding prototype. Center a 24 px label beneath each icon. Use a flat row with proportional 50 px tall icons and an {s} top border. Use a {c} bar, emphasize Home with {p} and retain the theme materials on idle icons.",
+    "Điều hướng dưới Rộng 750 px. Với các mẫu A–D mặc định đã đăng nhập, dùng Trang chủ, Ưu đãi, Nạp tiền, Rút tiền, Của tôi từ trái sang phải, ưu tiên hơn các mục cũ trong mẫu. Với trạng thái chưa đăng nhập hoặc bố cục tùy chỉnh, theo yêu cầu của chủ sở hữu hoặc mẫu tương ứng. Căn giữa nhãn 24 px dưới mỗi biểu tượng. Xếp trên một hàng phẳng, giữ tỷ lệ biểu tượng cao 50 px và dùng viền trên {s}. Dùng nền {c}, nhấn Trang chủ bằng {p} và giữ chất liệu chủ đề cho các mục chưa chọn."
+  ],
+  "ct/mp-X1": [
+    "悬浮层 置顶按钮：右下角{p}底白箭头圆形置顶按钮，轻投影",
+    "懸浮層 置頂按鈕：右下角{p}底白箭頭圓形置頂按鈕，輕投影",
+    "Floating, back-to-top: round {p} back-to-top button with a white arrow in the bottom-right corner, soft shadow",
+    "Lớp nổi, nút lên đầu: nút tròn {p} mũi tên trắng ở góc dưới phải, đổ bóng nhẹ"
+  ],
+  "ct/mp-X2": [
+    "悬浮层 游戏快选：右下角{p}「快选」胶囊（图标+文字）叠在圆形置顶按钮上方，轻投影",
+    "懸浮層 遊戲快選：右下角{p}「快選」膠囊（圖示+文字）疊在圓形置頂按鈕上方，輕投影",
+    "Floating, quick game pick: {p} “Quick pick” pill (icon + text) stacked above a round back-to-top button in the bottom-right corner, soft shadow",
+    "Lớp nổi, chọn nhanh trò chơi: viên “Chọn nhanh” màu {p} (biểu tượng + chữ) đặt trên nút tròn lên đầu ở góc dưới phải, đổ bóng nhẹ"
+  ],
+  "ct/mp-label": [
+    "默认提示词 · 可编辑",
+    "預設提示詞 · 可編輯",
+    "Default prompt · editable",
+    "Câu lệnh mặc định · sửa được"
+  ],
+  "ct/mp-edited": [
+    "已改",
+    "已改",
+    "Edited",
+    "Đã sửa"
+  ],
+  "ct/mp-reset": [
+    "恢复默认",
+    "恢復預設",
+    "Reset",
+    "Mặc định"
+  ],
+  "ct/mp-sec": [
+    "【模块提示词】",
+    "【模組提示詞】",
+    "[Module prompts]",
+    "[Câu lệnh mô-đun]"
+  ],
+  "ct/cw-custom": [
+    "主色|卡片色|浅底色|点缀色|正文色",
+    "主色|卡片色|淺底色|點綴色|正文色",
+    "primary-color|card-color|soft-fill|accent-color|text-color",
+    "màu chính|màu thẻ|màu nền nhạt|màu nhấn|màu chữ"
+  ],
+  "ct/cons-classic": [
+    "不要箭头装饰，不要英文，不要内容区大标题下面的小字。\n不要竞品标识、品牌专属图形、厂商角标、版权角色、真实名人和车标、现成图库素材、复杂水印、乱码、错误文字、白边、重复堆叠、过曝和发灰背景。\n整体保持白底蓝色、信息朴素易找，干净、有序、可读。",
+    "不要箭頭裝飾，不要英文，不要內容區大標題下面的小字。\n不要競品標識、品牌專屬圖形、廠商角標、版權角色、真實名人和車標、現成相簿素材、複雜水印、亂碼、錯誤文字、白邊、重複堆疊、過曝和發灰背景。\n整體保持白底藍色、資訊樸素易找，乾淨、有序、可讀。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-platinum": [
+    "不要箭头装饰，不要英文，不要内容区大标题下面的小字。\n不要竞品标识、品牌专属图形、版权角色、真实名人、现成图库素材、复杂水印、乱码、错误文字、白边、重复堆叠、过曝和脏黄背景。\n整体保持暖白奢华、金色只做点缀、卡片统一，干净、有序、可读。",
+    "不要箭頭裝飾，不要英文，不要內容區大標題下面的小字。\n不要競品標識、品牌專屬圖形、版權角色、真實名人、現成相簿素材、複雜水印、亂碼、錯誤文字、白邊、重複堆疊、過曝和髒黃背景。\n整體保持暖白奢華、金色只做點綴、卡片統一，乾淨、有序、可讀。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-brazil-green": [
+    "不要箭头装饰，不要英文，不要内容区大标题下面的小字。\n不要竞品标识、品牌专属图形、版权角色、真实名人、现成图库素材、复杂水印、乱码、错误文字、白边、重复堆叠、过曝和偏蓝的绿色。\n整体保持深绿富贵、金色点缀克制、有序、可读。",
+    "不要箭頭裝飾，不要英文，不要內容區大標題下面的小字。\n不要競品標識、品牌專屬圖形、版權角色、真實名人、現成相簿素材、複雜水印、亂碼、錯誤文字、白邊、重複堆疊、過曝和偏藍的綠色。\n整體保持深綠富貴、金色點綴剋制、有序、可讀。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-night-green": [
+    "不要箭头装饰，不要英文，不要内容区大标题下面的小字。\n不要竞品标识、品牌专属图形、版权角色、真实名人、现成图库素材、复杂水印、乱码、错误文字、白边、重复堆叠、过曝和偏蓝的绿色。\n整体保持黑底干净、荧光绿只点亮关键处、有序、可读。",
+    "不要箭頭裝飾，不要英文，不要內容區大標題下面的小字。\n不要競品標識、品牌專屬圖形、版權角色、真實名人、現成相簿素材、複雜水印、亂碼、錯誤文字、白邊、重複堆疊、過曝和偏藍的綠色。\n整體保持黑底乾淨、熒光綠只點亮關鍵處、有序、可讀。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-fresh-blue": [
+    "不要箭头装饰，不要英文，不要内容区大标题下面的小字。\n不要竞品标识、品牌专属图形、版权角色、真实名人和球星、球队队徽、现成图库素材、复杂水印、乱码、错误文字、白边、重复堆叠、过曝和发灰背景。\n整体保持冰蓝清爽、运动感强，干净、有序、可读。",
+    "不要箭頭裝飾，不要英文，不要內容區大標題下面的小字。\n不要競品標識、品牌專屬圖形、版權角色、真實名人和球星、球隊隊徽、現成相簿素材、複雜水印、亂碼、錯誤文字、白邊、重複堆疊、過曝和發灰背景。\n整體保持冰藍清爽、運動感強，乾淨、有序、可讀。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-custom": [
+    "不要竞品标识、版权角色、真实名人、乱码和错误文字；整体可读、有序，各模块风格一致。",
+    "不要競品標識、版權角色、真實名人、亂碼和錯誤文字；整體可讀、有序，各模組風格一致。",
+    "No competitor logos, copyrighted characters, real celebrities, garbled or wrong text, white edges or watermarks; every module keeps one consistent style, clean, orderly and readable.",
+    "Không logo đối thủ, nhân vật có bản quyền, người nổi tiếng, chữ lỗi, viền trắng hay hình mờ; mọi mô-đun cùng một phong cách, gọn gàng, rõ ràng, dễ đọc."
+  ],
+  "ct/cons-sec": [
+    "【全局约束与验收】",
+    "【全域約束與驗收】",
+    "[Constraints & acceptance]",
+    "[Ràng buộc & nghiệm thu]"
+  ],
+  "ct/copy-language": [
+    "画面文案统一使用简体中文，包括横幅标题、公告、游戏名称、按钮及导航。参考图里的外语文案译成简体中文，保留品牌专名。",
+    "畫面文案統一使用繁體中文，包括橫幅標題、公告、遊戲名稱、按鈕及導覽。參考圖裡的外語文案譯成繁體中文，保留品牌專名。",
+    "Use English throughout the page, including banners, notices, game names, buttons and navigation. Translate reference copy into English and retain brand names.",
+    "Dùng tiếng Việt cho toàn bộ nội dung, gồm banner, thông báo, tên trò chơi, nút và thanh điều hướng. Dịch nội dung ảnh tham khảo sang tiếng Việt và giữ tên thương hiệu."
+  ],
+  "ct/cons-mobile": [
+    "只出手机竖版平面稿：画面就是屏幕内容本身，铺满整张图；模块单列从上往下排，字号、按钮、图标按手机尺寸；不要手机边框、刘海、样机、桌面背景、透视角度、多屏并排，也不要浏览器窗口或电脑多栏。",
+    "只出手機豎版平面稿：畫面就是螢幕內容本身，鋪滿整張圖；模組單列從上往下排，字號、按鈕、圖示按手機尺寸；不要手機邊框、瀏海、樣機、桌面背景、透視角度、多屏並排，也不要瀏覽器視窗或電腦多欄。",
+    "Flat mobile portrait only: the image is the screen content itself, edge to edge; modules in one column top to bottom, text, buttons and icons at phone size; no phone frame, notch, mockup, desk background, perspective tilt, multiple screens, browser window or desktop multi-column layout.",
+    "Chỉ bản dọc di động dạng phẳng: ảnh chính là nội dung màn hình, phủ kín khung; mô-đun một cột từ trên xuống, chữ, nút, biểu tượng cỡ điện thoại; không khung điện thoại, tai thỏ, mockup, nền bàn, góc nghiêng, nhiều màn hình, cửa sổ trình duyệt hay bố cục nhiều cột máy tính."
+  ],
+  "ct/card-pre": [
+    "游戏卡片：",
+    "遊戲卡片：",
+    "Game cards: ",
+    "Thẻ trò chơi: "
+  ],
+  "ct/card-spec": [
+    "{pre}{shape}；宽:高 = {ar}，每张约 {w}×{h}px{rad}；{lay}；{fill}；不要画成{not}。",
+    "{pre}{shape}；寬:高 = {ar}，每張約 {w}×{h}px{rad}；{lay}；{fill}；不要畫成{not}。",
+    "{pre}{shape}; width:height = {ar}, about {w}×{h}px each{rad}; {lay}; {fill}; do not draw {not}.",
+    "{pre}{shape}; rộng:cao = {ar}, mỗi thẻ khoảng {w}×{h}px{rad}; {lay}; {fill}; không vẽ thành {not}."
+  ],
+  "ct/card-spec-c5": [
+    "{pre}横卡，卡片左侧游戏图宽:高 = {ar}，约 {w}×{h}px{rad}；{lay}；{fill}。",
+    "{pre}橫卡，卡片左側遊戲圖寬:高 = {ar}，約 {w}×{h}px{rad}；{lay}；{fill}。",
+    "{pre}horizontal cards, game art on the left at width:height = {ar}, about {w}×{h}px{rad}; {lay}; {fill}.",
+    "{pre}thẻ ngang, ảnh game bên trái tỉ lệ rộng:cao = {ar}, khoảng {w}×{h}px{rad}; {lay}; {fill}."
+  ],
+  "ct/cons-card": [
+    "游戏卡片的形状和宽高比严格按各游戏分区写的「游戏卡片」画：{shape}，不要画成{not}。",
+    "遊戲卡片的形狀和寬高比嚴格按各遊戲分區寫的「遊戲卡片」畫：{shape}，不要畫成{not}。",
+    "Draw game cards exactly as each game section’s “Game cards” line says: {shape}; do not draw {not}.",
+    "Vẽ thẻ trò chơi đúng như dòng “Thẻ trò chơi” của từng khu: {shape}; không vẽ thành {not}."
+  ],
+  "ct/cons-card-n": [
+    "游戏卡片的形状和宽高比严格按各游戏分区写的「游戏卡片」画，每个分区不一样，不要统一画成方形。",
+    "遊戲卡片的形狀和寬高比嚴格按各遊戲分區寫的「遊戲卡片」畫，每個分區不一樣，不要統一畫成方形。",
+    "Draw game cards exactly as each game section’s “Game cards” line says; sections differ, do not make them all square.",
+    "Vẽ thẻ trò chơi đúng như dòng “Thẻ trò chơi” của từng khu; mỗi khu khác nhau, không vẽ tất cả thành vuông."
+  ],
+  "ct/card-rad": [
+    "，圆角 {r}px",
+    "，圓角 {r}px",
+    ", {r}px corners",
+    ", bo góc {r}px"
+  ],
+  "ct/card-lay-grid": [
+    "{c} 列 × {r} 行，共 {n} 张",
+    "{c} 欄 × {r} 列，共 {n} 張",
+    "{c} columns × {r} rows, {n} cards",
+    "{c} cột × {r} hàng, {n} thẻ"
+  ],
+  "ct/card-lay-hs": [
+    "单行横滑，一屏显示 {c} 张，再露出下一张的一部分",
+    "單行橫滑，一屏顯示 {c} 張，再露出下一張的一部分",
+    "one sideways-scrolling row, {c} cards per screen with the next one peeking",
+    "một hàng trượt ngang, mỗi màn {c} thẻ, lộ một phần thẻ kế tiếp"
+  ],
+  "ct/card-lay-c5": [
+    "两列 × {r} 行，共 {n} 张",
+    "兩欄 × {r} 列，共 {n} 張",
+    "2 columns × {r} rows, {n} cards",
+    "2 cột × {r} hàng, {n} thẻ"
+  ],
+  "ct/card-fill": [
+    "游戏图铺满卡片，游戏名在卡片下方居中",
+    "遊戲圖鋪滿卡片，遊戲名在卡片下方置中",
+    "art fills the card, game name centred below",
+    "ảnh phủ kín thẻ, tên căn giữa bên dưới"
+  ],
+  "ct/card-fill-c5": [
+    "右侧放游戏名、简介和「进入」按钮",
+    "右側放遊戲名、簡介和「進入」按鈕",
+    "name, short blurb and “Enter” button on the right",
+    "bên phải là tên, mô tả ngắn và nút “Vào”"
+  ],
+  "ct/card-shape-classic": [
+    "经典方形图标卡，每张都是正方形圆角图标，宽高相等，名字在图标下方",
+    "經典方形圖示卡，每張都是正方形圓角圖示，寬高相等，名字在圖示下方",
+    "classic square icon cards, every card is a rounded square icon, width equals height, name below",
+    "thẻ biểu tượng vuông cổ điển, mỗi thẻ là biểu tượng vuông bo góc, rộng bằng cao, tên bên dưới"
+  ],
+  "ct/card-not-classic": [
+    "竖版、横版或圆形卡片",
+    "豎版、橫版或圓形卡片",
+    "portrait, landscape or round cards",
+    "thẻ dọc, ngang hay tròn"
+  ],
+  "ct/card-shape-western": [
+    "欧美海报卡，每张都是竖立的长方形电影海报，高度明显大于宽度（高约是宽的 1.33 倍），大圆角",
+    "歐美海報卡，每張都是豎立的長方形電影海報，高度明顯大於寬度（高約是寬的 1.33 倍），大圓角",
+    "Western poster cards, every card is an upright movie-poster rectangle, clearly taller than wide (height ≈ 1.33 × width), large corners",
+    "thẻ poster Âu Mỹ, mỗi thẻ là poster phim chữ nhật đứng, cao rõ rệt hơn rộng (cao ≈ 1,33 lần rộng), bo góc lớn"
+  ],
+  "ct/card-not-western": [
+    "横版或方形卡片",
+    "橫版或方形卡片",
+    "landscape or square cards",
+    "thẻ ngang hay vuông"
+  ],
+  "ct/card-shape-portrait": [
+    "竖版卡片，每张都是竖立的长方形，像竖放的扑克牌，高度明显大于宽度（高约是宽的 1.33 倍）",
+    "豎版卡片，每張都是豎立的長方形，像豎放的撲克牌，高度明顯大於寬度（高約是寬的 1.33 倍）",
+    "portrait cards, every card is an upright rectangle like a standing playing card, clearly taller than wide (height ≈ 1.33 × width)",
+    "thẻ dọc, mỗi thẻ là hình chữ nhật đứng như lá bài dựng, cao rõ rệt hơn rộng (cao ≈ 1,33 lần rộng)"
+  ],
+  "ct/card-not-portrait": [
+    "横版或方形卡片",
+    "橫版或方形卡片",
+    "landscape or square cards",
+    "thẻ ngang hay vuông"
+  ],
+  "ct/card-shape-square": [
+    "方形卡片，每张都是正方形，宽高相等",
+    "方形卡片，每張都是正方形，寬高相等",
+    "square cards, every card is a perfect square, width equals height",
+    "thẻ vuông, mỗi thẻ là hình vuông, rộng bằng cao"
+  ],
+  "ct/card-not-square": [
+    "竖版、横版或圆形卡片",
+    "豎版、橫版或圓形卡片",
+    "portrait, landscape or round cards",
+    "thẻ dọc, ngang hay tròn"
+  ],
+  "ct/card-shape-round": [
+    "圆形图标卡，每张都是正圆形图标，名字在圆形下方",
+    "圓形圖示卡，每張都是正圓形圖示，名字在圓形下方",
+    "round icon cards, every card is a perfect circle, name below",
+    "thẻ biểu tượng tròn, mỗi thẻ là hình tròn, tên bên dưới"
+  ],
+  "ct/card-not-round": [
+    "方形或长方形卡片",
+    "方形或長方形卡片",
+    "square or rectangular cards",
+    "thẻ vuông hay chữ nhật"
+  ],
+  "ct/card-shape-landscape": [
+    "横版卡片，每张都是横放的长方形，宽度明显大于高度（宽约是高的 1.6 倍）",
+    "橫版卡片，每張都是橫放的長方形，寬度明顯大於高度（寬約是高的 1.6 倍）",
+    "landscape cards, every card is a wide rectangle, clearly wider than tall (width ≈ 1.6 × height)",
+    "thẻ ngang, mỗi thẻ là hình chữ nhật nằm, rộng rõ rệt hơn cao (rộng ≈ 1,6 lần cao)"
+  ],
+  "ct/card-not-landscape": [
+    "竖版或方形卡片",
+    "豎版或方形卡片",
+    "portrait or square cards",
+    "thẻ dọc hay vuông"
+  ],
+  "ct/intro": [
+    "高端综合游戏应用首页界面设计，竖版移动端，按原型宽高比展示完整页面。\n成熟的商业产品设计，布局严谨，信息层级清晰，高清精致三维渲染。",
+    "高端綜合遊戲應用首頁介面設計，豎版移動端，按原型寬高比展示完整頁面。\n成熟的商業產品設計，佈局嚴謹，資訊層級清晰，高清精緻三維渲染。",
+    "Premium all-in-one gaming app home page UI design, portrait mobile, prototype aspect ratio, full page shown.\nMature commercial product design, rigorous layout, clear information hierarchy, crisp refined 3D rendering.",
+    "Thiết kế giao diện trang chủ ứng dụng game tổng hợp cao cấp, bản dọc di động, tỉ lệ của nguyên mẫu, hiển thị trọn trang.\nThiết kế sản phẩm thương mại chỉn chu, bố cục chặt chẽ, phân cấp thông tin rõ, dựng 3D sắc nét tinh tế."
+  ],
+  "ct/struct": [
+    "【页面结构】\n整页是一列竖向长图，下面 {n} 个模块严格按序号从上到下依次排列，每个模块占满整行宽度（左右各留 20px 边距），上下衔接；不要左右并排、不要分栏、不要打乱顺序：\n{list}",
+    "【頁面結構】\n整頁是一列豎向長圖，下面 {n} 個模組嚴格按序號從上到下依次排列，每個模組佔滿整行寬度（左右各留 20px 邊距），上下銜接；不要左右並排、不要分欄、不要打亂順序：\n{list}",
+    "[Page structure]\nThe page is one vertical column. The {n} modules below are stacked strictly top to bottom in numbered order, each spanning the full width (20px side margins); never place modules side by side, in columns or out of order:\n{list}",
+    "[Cấu trúc trang]\nCả trang là một cột dọc. {n} mô-đun bên dưới xếp chồng từ trên xuống đúng thứ tự số, mỗi mô-đun rộng hết hàng (lề hai bên 20px); không đặt cạnh nhau, không chia cột, không đảo thứ tự:\n{list}"
+  ],
+  "ct/struct-g4": [
+    "例外：「游戏菜单」是左侧竖向分类栏，它下面的游戏分区放在分类栏右侧与它并排，这是全页唯一的左右结构。",
+    "例外：「遊戲選單」是左側豎向分類欄，它下面的遊戲分區放在分類欄右側與它並排，這是全頁唯一的左右結構。",
+    "Exception: the game menu is a vertical category rail on the left; the game sections after it sit to its right — the only side-by-side part of the page.",
+    "Ngoại lệ: menu trò chơi là thanh danh mục dọc bên trái; các khu trò chơi sau nó nằm bên phải — phần cạnh nhau duy nhất của trang."
+  ],
+  "ct/struct-float": [
+    "「悬浮层」是悬浮按钮，浮在右下角、底部导航上方，不占排版位置。",
+    "「懸浮層」是懸浮按鈕，浮在右下角、底部導航上方，不佔排版位置。",
+    "The floating layer is a floating button at the bottom right above the bottom nav; it takes no layout space.",
+    "Lớp nổi là nút nổi ở góc dưới phải, trên thanh điều hướng dưới; không chiếm chỗ bố cục."
+  ]
+}
