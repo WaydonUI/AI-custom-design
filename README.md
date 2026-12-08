@@ -33,3 +33,18 @@ Codex 只是可选客户端：其默认技能位置为 `%USERPROFILE%/.codex/ski
 交付根目录为 AI定制生成-交付包。消息图标四枚独立归档，中部导航、底部导航、游戏类型、侧边栏按本次范围同级归档；13类游戏SVG必须设计交付，彩色PNG按需。两态页面与图标提示词按实际模块汇总，同模块一个文件。交付只保留一张图标总览，命名对照使用JSON，交付说明列出本版11个色值；图标等比展示、标签完整。置顶按钮默认只在页面显示，不自动交付切图；明确需要时独立放入置顶按钮文件夹。卡片提示词由所选原型的实际显示几何生成，区分卡面尺寸与上传规格。顶部存在菜单入口时，AI直接沿用参考图或选用适配侧栏并补齐两态展开稿。彩票全白几何mask转等效defs/clipPath，保留原路径和内部镂空。确认、单图修改和交付检查见[交付工作流](references/delivery-workflow.md)。完成后提醒业主：请将交付包发送到 TG 群，交给技术人员进行处理。
 
 页面与适用侧栏生成后先询问有无修改：有修改则更新提示词并沿用方式重出；无修改或业主直接要求生成时，按两态成品的可见入口并集制作。底部每项两态沿用页面画法，消息四枚和游戏13类SVG为配套必交。业主明确要求规范全量时再扩展。图标沿用原生成方式；无论网关、其他平台、提取或矢量制作，都同时交付可复制的分批提示词和每批PNG模板原图。按实际清单分批制作1:1模板，按「批次｜模板原图｜提示词」展示，见[图标提示词交付](references/icon-prompt-delivery.md)。
+
+## 上传到 Claude
+
+Claude 的技能上限为 200 个文件。运行 `python3 scripts/package_claude_skill.py` 生成 `ai-custom-design.skill`（素材打包为 `assets-bundle.tar.gz`，首次使用时由 `scripts/bootstrap_assets.py` 解压），再到 Claude 的「自定义 > 技能」上传。Codex 安装直接复制整个文件夹到 `~/.agents/skills/`。
+
+## 安装到所有 AI 工具
+
+这个技能不绑定任何模型。下载后在技能文件夹里运行一次：
+
+- macOS / Linux：`bash install.sh`
+- Windows：`powershell -ExecutionPolicy Bypass -File install.ps1`
+
+脚本把技能装到共享位置 `~/.agents/skills/ai-custom-design`（Codex 等读取），再给本机已安装的 Claude Code、旧版 Codex、GitHub Copilot、Gemini CLI、Cursor 建立链接。加 `--all`（Windows 用 `-All`）会为全部工具建立链接，包括还没安装的。更新时重新运行即可，所有工具同步更新。
+
+Claude 网页版和桌面应用不读取本机文件夹，需要另外上传 `ai-custom-design.skill`（见上一节）。
