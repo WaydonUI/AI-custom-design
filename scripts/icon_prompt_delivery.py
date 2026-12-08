@@ -128,7 +128,7 @@ def export_prompts(cfg, root, output, items, destinations):
         relative=reference.relative_to(output).as_posix(); files.append(relative)
         visual_refs=[page_refs[module]] if module in page_refs else []
         authority=('已生成页面中的图标局部是首要视觉依据，决定轮廓、配色、材质、线宽、镂空和状态。页面已出现的功能沿用其实际图标；页面未出现的功能按同组页面画风补齐自身语义。批次模板只决定功能清单和网格位置，不能覆盖页面画风。' if visual_refs else '本任务缺少已生成页面的图标局部；请补充对应页面或其图标局部作为首要视觉参考，当前模板只供功能和位置参考，不冒称页面取样。')
-        subject = (f'制作{count}枚{prompt_title(module)}。1:1正方形素材板，建议2048×2048px，平台受限时用1536×1536px。'
+        subject = (f'制作{count}枚{prompt_title(module)}，输出PNG图标素材板。1:1正方形素材板，建议2048×2048px，平台受限时用1536×1536px。'
                    f'按{cols}行×{cols}列隐形网格排列。每枚等比居中，控制在格子宽高的60%内。')
         if cols * cols > count:
             subject += f'最后{cols * cols - count}格留空。'
@@ -136,7 +136,7 @@ def export_prompts(cfg, root, output, items, destinations):
         # Color and its proportions come exclusively from the locked group preset.
         subject += '\n逐格核对数量、功能和状态，保留主体要求的字形或数字，素材彼此分离。'
         if module == 'game':
-            subject += '鱼形只用于捕鱼，彩色PNG另配套交付13类纯矢量SVG。'
+            subject += '鱼形只用于捕鱼。'
         prompt = raster_icon_prompt(cfg, module, subject,
                                     root=root, batch_constraints='整张素材板为1:1；数量、网格及空格按主体清单；每格一个完整图标，等比居中，素材彼此分离，不画网格线。')
         section=f'\n## 第{number:02d}批 · {count}枚 · 1:1\n\n[本批模板原图]({reference.resolve().as_posix()}) · 模板同时提供排布和画风参考；位置与状态按下表对应。\n\n| 位置 | 功能 | 状态 | 切图尺寸 | 文件名 |\n|---|---|---|---|---|\n'
@@ -156,27 +156,33 @@ def export_prompts(cfg, root, output, items, destinations):
         files.append(file.relative_to(output).as_posix())
     vectors = [item for item in items if item['module']=='game' and Path(item['path']).suffix.lower()=='.svg']
     if vectors:
-        vector_doc = promptdir/'游戏类型图标提示词.md'
+        vector_doc = output/'制作说明/游戏类型SVG制作说明.md'
+        vector_doc.parent.mkdir(parents=True, exist_ok=True)
         color = cfg.get('gameVectorColor') or '定稿中同类图标的单色'
         material = f'使用{color}填充。沿用原生矢量轮廓、镂空与蒙版。'
         rendering = '正视平面矢量，等比居中，每枚使用100×76px透明画布，交付可编辑SVG路径。'
         names = '、'.join(item['label'] for item in vectors)
         subject = f'逐类制作{len(vectors)}枚单色游戏图标：{names}。保留各自识别符号及路径比例。'
         negative = '位图嵌入，三维挤出，投影，非等比拉伸，镂空填死，蒙版失效，多余背景。'
-        instructions = '## 单色矢量制作\n\n' + format_icon_prompt(material, rendering, subject, negative) + '\n\n'
+        instructions = ('# 游戏类型SVG本地制作说明\n\n'
+                        '本文件供AI或技术人员使用本地矢量工具制作，不复制到第三方图片生成平台。'
+                        '第三方平台只生成PNG；本地制作的矢量文件另行交付。\n\n'
+                        '## 单色矢量制作\n\n') + format_icon_prompt(material, rendering, subject, negative) + '\n\n'
         instructions += ''.join(f'- {item["label"]} · `{destinations[item["key"]]}`\n' for item in vectors)
-        if 'game' in sections:
-            with vector_doc.open('a', encoding='utf-8') as doc:
-                doc.write('\n'+instructions)
-        else:
-            vector_doc.write_text('# 游戏类型图标\n\n'+instructions,encoding='utf-8')
-            files.append(vector_doc.relative_to(output).as_posix())
+        vector_doc.write_text(instructions, encoding='utf-8')
+        files.append(vector_doc.relative_to(output).as_posix())
+        if 'game' not in sections:
+            # Repackaging a monochrome delivery removes the old mixed-purpose prompt.
+            legacy_prompt = promptdir/'游戏类型图标提示词.md'
+            if legacy_prompt.is_file(): legacy_prompt.unlink()
     if plans:
         note=output/'图标生成说明.md'
-        note.write_text('# 图标模板与分批重生成\n\n共'+str(len(plans))+'批。每批同时交付真实PNG模板原图与提示词，模板确定网格排布与功能清单，已生成页面图标决定轮廓、颜色、材质和状态。提示词位于AI生图提示词，模板位于模板图/图标。每批仅含本次范围内的功能和状态，单色SVG仍沿用附带矢量文件。\n\n生成备注：选择1:1，上传对应批次模板与页面图标局部，复制该批「整合版」，平台设有负面提示词栏时单独粘贴「负面提示词」，单输入框平台将负面要求接在整合版后；建议2048×2048px，尺寸受限时使用1536×1536px。\n\n每批生成后检查数量与语义；漏图或错误仅补受影响单枚。分切后等比放入规定尺寸，不将整批图片缩成一枚。\n\n| 批次 | 模板原图 | 提示词 |\n|---|---|---|\n'+''.join(guide),encoding='utf-8')
+        note.write_text('# 图标模板与分批重生成\n\n共'+str(len(plans))+'批。每批同时交付真实PNG模板原图与提示词，模板确定网格排布与功能清单，已生成页面图标决定轮廓、颜色、材质和状态。提示词位于AI生图提示词，模板位于模板图/图标。每批仅含本次范围内的功能和状态，第三方平台只生成PNG。\n\n生成备注：选择1:1，上传对应批次模板与页面图标局部，复制该批「整合版」，平台设有负面提示词栏时单独粘贴「负面提示词」，单输入框平台将负面要求接在整合版后；建议2048×2048px，尺寸受限时使用1536×1536px。\n\n每批生成后检查数量与语义；漏图或错误仅补受影响单枚。分切后等比放入规定尺寸，不将整批图片缩成一枚。\n\n| 批次 | 模板原图 | 提示词 |\n|---|---|---|\n'+''.join(guide),encoding='utf-8')
         files.append(note.relative_to(output).as_posix())
         with note.open('a',encoding='utf-8') as guide_file:
             guide_file.write('\n页面图标是首要视觉参考，批次模板决定清单与位置。上传对应模板时，一并上传该批提示词中链接的页面图标局部，延续已生成页面的轮廓、配色、材质与状态。\n')
+            if vectors:
+                guide_file.write('\n本地矢量交付另见[游戏类型SVG制作说明]('+vector_doc.resolve().as_posix()+')，不复制到图片生成平台。\n')
         planfile=refdir/'批次清单.json'; planfile.write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
         files.append(planfile.relative_to(output).as_posix())
     return files

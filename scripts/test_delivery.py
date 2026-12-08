@@ -67,6 +67,8 @@ class DeliveryTests(unittest.TestCase):
                 self.assertIn(term, combined)
             self.assertIn('数字错误，框架断裂', negative)
             self.assertNotIn('渐变背景', combined)
+            self.assertNotIn('SVG', text)
+            self.assertIn('输出PNG图标素材板', combined)
 
     def test_gateway_uses_the_four_sections_and_observed_style_for_one_icon(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -351,6 +353,8 @@ class DeliveryTests(unittest.TestCase):
                                 if line.startswith('**')][:4]
                     self.assertEqual(headings, ['**材质提示词：**', '**渲染风格提示词：**', '**整合版：**', '**负面提示词：**'])
                 self.assertIn('1:1',text)
+                self.assertNotIn('SVG',text)
+            self.assertTrue((output/'制作说明/游戏类型SVG制作说明.md').is_file())
             self.assertTrue((output/'图标生成说明.md').is_file())
             pages=list((output/'AI首页设计图').glob('*.png'))
             self.assertEqual(len(pages),4)
@@ -374,13 +378,17 @@ class DeliveryTests(unittest.TestCase):
                 if style is None: cfg.pop('gameIconStyle')
                 self.assertTrue(d.audit(cfg,root)['ok'])
                 self.assertEqual(len(d.exported_items(cfg)),13)
+            legacy_prompt=root/'AI定制生成-交付包/AI生图提示词/游戏类型图标提示词.md'
+            legacy_prompt.parent.mkdir(parents=True)
+            legacy_prompt.write_text('# 游戏类型图标提示词\n交付SVG路径',encoding='utf-8')
             output=Path(d.package(cfg,root))
             self.assertEqual(len(list((output/'游戏类型').iterdir())),13)
             self.assertFalse(list((output/'游戏类型').glob('*.png')))
             self.assertFalse(list((output/'模板图/图标').glob('*.png')))
             self.assertEqual(len(d.load(output/'切图命名对照.json')),13)
             self.assertEqual(plan_batches(cfg['deliveryItems'],include_color=False),[])
-            vector_text = (output/'AI生图提示词/游戏类型图标提示词.md').read_text(encoding='utf-8')
+            self.assertFalse((output/'AI生图提示词/游戏类型图标提示词.md').exists())
+            vector_text = (output/'制作说明/游戏类型SVG制作说明.md').read_text(encoding='utf-8')
             combined = vector_text.split('**整合版：**')[1].split('**负面提示词：**')[0]
             for term in ('13枚', 'fishing', 'lottery', '100×76px', '可编辑SVG'):
                 self.assertIn(term, combined)

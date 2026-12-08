@@ -6,7 +6,7 @@ import time
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from prompt_guard import validate_document
+from prompt_guard import validate_document, validate_delivery
 from icon_prompt_delivery import format_icon_prompt
 from icon_provenance import check_origin, check_color_file
 from codex_delivery_hook import handle
@@ -36,6 +36,33 @@ class QualityGatesTests(unittest.TestCase):
             self.assertFalse(validate_document(file)['ok'])
             file.write_text(valid_prompt().replace('清单外文字或编号', '禁止文字'), encoding='utf-8')
             self.assertFalse(validate_document(file)['ok'])
+
+    def test_image_platform_prompts_reject_vector_output_requirements(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            file = Path(tmp)/'游戏类型图标提示词.md'
+            for requirement in ('另配套交付13类纯矢量SVG', '交付可编辑SVG路径',
+                                'output svg', 'viewBox为0 0 100 76', '输出可编辑矢量路径'):
+                file.write_text(valid_prompt().replace('一枚电竞VS图标，主体完整', requirement), encoding='utf-8')
+                report = validate_document(file)
+                self.assertFalse(report['ok'], requirement)
+                self.assertTrue(any('SVG或可编辑路径' in error for error in report['errors']))
+            file.write_text(valid_prompt(), encoding='utf-8')
+            self.assertTrue(validate_document(file)['ok'])
+
+    def test_vector_only_delivery_uses_separate_local_instructions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); game=root/'游戏类型'; game.mkdir()
+            (game/'icon_dtfl_rm_0.svg').write_text('<svg/>',encoding='utf-8')
+            self.assertFalse(validate_delivery(root)['ok'])
+            note=root/'制作说明/游戏类型SVG制作说明.md'; note.parent.mkdir()
+            note.write_text('# 游戏类型SVG本地制作说明\n\n' +
+                format_icon_prompt('实色填充', '正视，透明画布', '交付可编辑SVG路径', '路径变形'),encoding='utf-8')
+            report=validate_delivery(root)
+            self.assertTrue(report['ok'],report['errors'])
+            self.assertEqual(report['documents'],[])
+            self.assertEqual(len(report['vectorInstructions']),1)
+            (game/'icon_dtfl_rm_0.png').write_bytes(b'raster')
+            self.assertFalse(validate_delivery(root)['ok'])
 
     def test_stop_blocks_actual_file_then_accepts_repair(self):
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {'AI_CUSTOM_DESIGN_HOOK_STATE_DIR': tmp}):
@@ -88,6 +115,9 @@ class QualityGatesTests(unittest.TestCase):
             self.assertFalse(result['colorIconsGenerated'])
             self.assertTrue(validate_document(root / 'AI生图提示词/游戏类型图标提示词.md')['ok'])
             self.assertEqual(len(list((root / '参考资料/语义模板').glob('*.png'))), 13)
+            prompt=(root/'AI生图提示词/游戏类型图标提示词.md').read_text(encoding='utf-8')
+            self.assertNotIn('SVG',prompt)
+            self.assertIn('输出PNG图标素材板',prompt)
             self.assertFalse((root / '游戏类型').exists())
 
     def test_hook_install_is_idempotent_and_preserves_other_hooks(self):

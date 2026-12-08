@@ -36,6 +36,11 @@ def is_icon_prompt(path):
             or '图标' in title and 'icon_dtfl_' in text and ('网格' in text or 'SVG' in text))
 
 
+def is_vector_instructions(path):
+    path = Path(path)
+    return path.parent.name == '制作说明' and path.name == '游戏类型SVG制作说明.md'
+
+
 def validate_document(path):
     path = Path(path).resolve()
     result = {'ok': False, 'path': str(path), 'errors': [], 'files': {}, 'groups': 0}
@@ -54,6 +59,8 @@ def validate_document(path):
         body = re.split(r'^\s*(?:##\s|实际制作记录[：:]|\|)', body, maxsplit=1, flags=re.M)[0].strip('`\n\\ ').strip()
         if not body or re.fullmatch(r'待补|待填写|占位|TODO|TBD|\.\.\.|…', body, re.I):
             errors.append(match.group(1) + '正文为空或仍为占位文字')
+        if not is_vector_instructions(path) and re.search(r'svg|viewbox|可编辑(?:的)?矢量路径', body, re.I):
+            errors.append(match.group(1) + '含SVG或可编辑路径要求；图片平台提示词仅输出PNG，矢量要求移到本地制作说明')
         if match.group(1) == '负面提示词' and index:
             combined = matches[index - 1].group(2) + '\n' + text[matches[index - 1].end():match.start()]
             if re.search(r'VS|V\s*与\s*S', combined) and re.search(r'(?:不出现|不要|禁止|无)\s*(?:任何)?(?:文字|字母)', body):
@@ -74,14 +81,25 @@ def validate_document(path):
 def validate_delivery(output):
     output = Path(output).resolve()
     documents = sorted((output / 'AI生图提示词').glob('*图标*.md'))
-    report = {'ok': True, 'errors': [], 'documents': [], 'files': {}}
+    report = {'ok': True, 'errors': [], 'documents': [], 'vectorInstructions': [], 'files': {}}
     for document in documents:
         check = validate_document(document)
         report['documents'].append(check)
         report['errors'].extend(document.name + '：' + error for error in check['errors'])
         report['files'].update(check['files'])
     folders = ('消息图标', '中部导航', '底部导航', '游戏类型', '侧边栏')
-    if any((output / folder).is_dir() and any((output / folder).iterdir()) for folder in folders) and not documents:
+    icon_files = [file for folder in folders for file in (output / folder).rglob('*') if file.is_file()]
+    vector_doc = output / '制作说明/游戏类型SVG制作说明.md'
+    vector_files = list((output / '游戏类型').glob('*.svg'))
+    if vector_doc.is_file():
+        check = validate_document(vector_doc)
+        report['vectorInstructions'].append(check)
+        report['errors'].extend(vector_doc.name + '：' + error for error in check['errors'])
+        report['files'].update(check['files'])
+    elif vector_files:
+        report['errors'].append('游戏矢量交付缺少独立的本地SVG制作说明')
+    vector_only = bool(icon_files) and all(file.parent == output / '游戏类型' and file.suffix.lower() == '.svg' for file in icon_files)
+    if icon_files and not documents and not (vector_only and vector_doc.is_file()):
         report['errors'].append('已有图标交付，但缺少图标提示词文件')
     plan_file = output / '模板图/图标/批次清单.json'
     if plan_file.is_file():

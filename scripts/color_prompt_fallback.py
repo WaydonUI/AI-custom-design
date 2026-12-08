@@ -68,7 +68,7 @@ def prepare_game_prompts(cfg, root, reason):
     (output / '使用说明.md').write_text(
         '# 彩色图标待生成\n\n本次未提交彩色生图。已提供完整提示词、灰色语义模板和现有画风参考，'
         '尚未生成彩色成品。语义模板不代表彩色设计。\n\n'
-        '在第三方平台选择1:1，上传对应批次模板与画风参考，粘贴整合版及负面提示词。'
+        '在第三方平台选择1:1，上传对应批次模板与画风参考，粘贴整合版及负面提示词，输出PNG图片。'
         '生成后回传原图与平台名称，再切图、去背并验收。\n', encoding='utf-8')
     cfg['generationFallback'] = dict(status, root=str(output))
     return dict(status, directory=str(output))
