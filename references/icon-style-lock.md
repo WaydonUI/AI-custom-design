@@ -60,7 +60,10 @@
 ```powershell
 python scripts/icon_series.py prepare --input 任务输入.json --output 工作目录
 python scripts/icon_series.py generate --output 工作目录
+python scripts/icon_series.py prompt --output 工作目录 --name 宝箱   # 仅在用户要求时
 ```
+
+`prepare` 只写一份`系列提示词.md`：共用四段提示词（主体位置为占位）加主体清单，不再为每枚主体各写一份完整提示词。用户要求某一枚的完整提示词时，再用`prompt`子命令输出；每次生图实际提交的提示词仍记录在各主体的`attempt-*`目录。
 
 任务输入使用`reference/presetName/subjects`；`subjects`每项为`name/subject`，可带`negative_auto`。用户对占比的要求用`userStyleRequirements`记录，或由当前模型直接写进`analysisSupplement`。`prepare`只分析参考和组合提示词，不提交生图；`generate`自动查询用户账户图片模型并在每次生图前复查；锁定后使用文生图接口，风格由七项预设提供，参考图保留用于对照，不把参考物体作为编辑底图。
 

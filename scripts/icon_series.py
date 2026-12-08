@@ -32,9 +32,8 @@ def prepare(input_file, output):
         prior = json.loads(existing.read_text(encoding='utf-8-sig'))
         if prior['subjects'] != subjects: raise ValueError('系列主体输入已变化，使用新工作目录')
     preset = prepare_preset(dict(payload, subject=subjects[0]['subject']), output/'风格预设.json', input_file.parent)
-    for entry in subjects:
-        folder = output/entry['name']; folder.mkdir(parents=True, exist_ok=True)
-        (folder/'提示词.md').write_text('# ' + entry['name'] + '图标提示词\n\n' + compose_prompt(entry, preset) + '\n', encoding='utf-8')
+    # One shared prompt plus a subject list; full per-icon prompts are produced only on request.
+    (output/'系列提示词.md').write_text(series_prompt(subjects, preset), encoding='utf-8')
     status = {'status': 'awaiting-generation', 'preset': '风格预设.json', 'styleSha256': preset['styleSha256'],
         'subjects': subjects, 'model': payload.get('model'), 'input': str(input_file), 'maxRetries': 2}
     existing = output/'系列状态.json'
@@ -45,6 +44,30 @@ def prepare(input_file, output):
         return prior
     save(existing, status)
     return status
+
+
+PLACEHOLDER = '【替换为下方主体清单中的一项】'
+
+
+def series_prompt(subjects, preset):
+    shared = compose_prompt({'subject': PLACEHOLDER}, preset)
+    rows = []
+    for entry in subjects:
+        extra = negative_list(entry.get('negative_auto')) + negative_list(entry.get('negative'))
+        rows.append('- **' + entry['name'] + '**：' + entry['subject'] + ('（额外禁项：' + '；'.join(extra) + '）' if extra else ''))
+    return ('# 系列图标提示词\n\n复制「整合版」，把' + PLACEHOLDER + '换成要生成的主体；平台有负面提示词栏时单独粘贴「负面提示词」，'
+            '有额外禁项的主体把禁项接在负面要求后。需要某一枚的完整提示词时告诉AI即可。\n\n'
+            + shared + '\n\n## 主体清单\n\n' + '\n'.join(rows) + '\n')
+
+
+def single_prompt(output, name):
+    """Full four-section prompt for one subject, provided only when the user asks."""
+    output = Path(output)
+    status = json.loads((output/'系列状态.json').read_text(encoding='utf-8-sig'))
+    entry = next((item for item in status['subjects'] if item['name'] == name), None)
+    if entry is None: raise ValueError('系列中没有主体：' + name)
+    preset = load_preset(output/status['preset'])
+    return '# ' + name + '图标提示词\n\n' + compose_prompt(entry, preset) + '\n'
 
 
 def generate_one(entry, preset, folder, model, generate=None, review=None):
@@ -129,8 +152,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__); sub = parser.add_subparsers(dest='action', required=True)
     prep = sub.add_parser('prepare'); prep.add_argument('--input', required=True); prep.add_argument('--output', required=True)
     gen = sub.add_parser('generate'); gen.add_argument('--output', required=True)
+    one = sub.add_parser('prompt', help='用户要求时输出某一枚的完整四段提示词')
+    one.add_argument('--output', required=True); one.add_argument('--name', required=True)
     args = parser.parse_args()
     try:
+        if args.action == 'prompt':
+            print(single_prompt(args.output, args.name)); return
         result = prepare(args.input, args.output) if args.action == 'prepare' else generate_series(args.output)
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, FileExistsError) as error: parser.exit(1, str(error) + '\n')

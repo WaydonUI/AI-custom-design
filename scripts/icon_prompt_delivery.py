@@ -144,8 +144,8 @@ def export_prompts(cfg, root, output, items, destinations):
             section=section.replace(' · 模板同时提供排布和画风参考；位置与状态按下表对应。',' · 模板用于清单与位置；页面图标决定画风。\n\n页面图标参考：'+ '、'.join(f'[局部 {i+1}]({(output/path).resolve().as_posix()})' for i,path in enumerate(visual_refs)))
         section+=''.join(f'| {r["位置"]} | {r["功能"]} | {r["状态"]} | {r["尺寸"][0]}×{r["尺寸"][1]}px | {Path(r["交付路径"]).name} |\n' for r in rows)
         section+='\n[锁定风格预设]('+(output/'参考资料/风格预设'/(module+'.json')).resolve().as_posix()+')\n'
-        section+='\n'+prompt+'\n\n实际制作记录：\n\n'
-        section+=''.join(f'- {r["功能"]}（{r["状态"]}）：{r["制作方式"]}。\n' for r in rows)
+        # Production methods stay in 批次清单.json; the copyable file keeps only what a platform needs.
+        section+='\n'+prompt+'\n'
         sections.setdefault(module,[]).append(section)
         manifest.append({'批次':number,'模块':module,'数量':count,'比例':'1:1','模板原图':relative,'参考图':relative,'页面图标参考':visual_refs,'风格预设':'参考资料/风格预设/'+module+'.json','风格指纹':presets[module]['styleSha256'],'清单':rows})
         promptfile=promptdir/(prompt_title(module)+'提示词.md')
