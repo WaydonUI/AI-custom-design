@@ -10,7 +10,8 @@ from unittest.mock import patch
 from PIL import Image
 import workflow
 from page_layout_audit import audit_image
-from reference_cards import catalog, resolve
+from reference_cards import catalog, resolve, ratio_words
+from corrected_layout import correct_layout
 from test_page_layout import job, observed_fixture
 
 
@@ -165,3 +166,53 @@ class ReferenceCardTests(unittest.TestCase):
             '3. **暂时只保存提示词**。',
         ])
         self.assertNotIn('request_user_input', section)
+
+
+class CorrectedLayoutTests(unittest.TestCase):
+    def test_ratio_words_are_simple_for_models(self):
+        self.assertEqual(ratio_words(400,250), '8:5（横版卡，宽约为高的 1.6 倍）')
+        self.assertEqual(ratio_words(300,300), '1:1（正方形卡）')
+        self.assertEqual(ratio_words(300,400), '3:4（竖版卡，高约为宽的 1.3 倍）')
+        self.assertIn('宽约为高的 2.6 倍', ratio_words(520,203))
+        self.assertTrue(ratio_words(520,203).startswith('约 '))
+
+    def test_prompt_line_drops_raw_ratio_and_gives_page_share(self):
+        _, lines = resolve([reference('games',[390,245],displayWidth=345)])
+        self.assertIn('8:5', lines[0])
+        self.assertIn('约占页面宽度 46%', lines[0])
+        self.assertNotIn('宽高比', lines[0])
+
+    def test_reference_rows_are_redrawn_at_spec_ratio(self):
+        image = Image.new('RGBA', (750, 600), (20, 20, 40, 255))
+        marker = (255, 0, 0, 255)
+        image.paste(marker, (0, 500, 750, 510))
+        rects = [dict(x=20, y=100, width=345, height=300), dict(x=385, y=100, width=345, height=300)]
+        cards, _ = resolve([reference('games',[345,300],style='G6',referenceRects=rects)])
+        result, changes = correct_layout(image, cards)
+        new_height = round(345 * 250 / 400)
+        self.assertEqual(changes[0]['newHeight'], new_height)
+        self.assertEqual(result.height, 600 + new_height - 300)
+        self.assertEqual(result.getpixel((5, 500 + new_height - 300)), marker)
+        self.assertEqual(result.getpixel((100, new_height // 2 + 100))[:3], (217, 217, 217))
+
+    def test_matching_ratio_keeps_original_layout(self):
+        image = Image.new('RGBA', (750, 400), (0, 0, 0, 255))
+        rects = [dict(x=20, y=50, width=400, height=250)]
+        cards, _ = resolve([reference('games',[400,250],style='G6',referenceRects=rects)])
+        result, changes = correct_layout(image, cards)
+        self.assertEqual(changes, [])
+        self.assertEqual(result.size, (750, 400))
+
+    def test_workflow_uploads_and_saves_corrected_reference(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = job(root)
+            proto = Image.open(root/cfg['prototype'])
+            rects = [dict(x=20, y=100, width=345, height=300)]
+            cfg['layoutSpec'] = {'cards':[reference('games',[345,300],style='G6',referenceRects=rects)]}
+            workflow.page(cfg,root,root/'out',False)
+            saved = Image.open(root/'out/page/corrected-layout-reference.png')
+            self.assertEqual(saved.height, proto.height + round(345*250/400) - 300)
+            self.assertEqual(cfg['correctedLayoutReference']['changes'][0]['cards'], ['games'])
+            prompt = (root/'out/page/planned-prompt.txt').read_text(encoding='utf-8')
+            self.assertIn('修正版参考图', prompt)

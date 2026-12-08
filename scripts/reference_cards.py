@@ -80,21 +80,40 @@ def fit(card, standards):
                 aspectRatio=[ratio.numerator, ratio.denominator])
 
 
+def ratio_words(width, height):
+    """Ratio wording an image model can follow: a simple ratio plus a shape description."""
+    value = width / height
+    simple = min(((n, d) for d in range(1, 6) for n in range(1, 31)),
+                 key=lambda nd: (abs(nd[0] / nd[1] / value - 1), nd[1]))
+    ratio = f'{simple[0]}:{simple[1]}' if abs(simple[0] / simple[1] / value - 1) <= 0.03 else f'{value:.2f}:1'
+    prefix = '' if Fraction(width, height) == Fraction(*simple) else '约 '
+    if 0.95 <= value <= 1.05:
+        shape = '正方形卡'
+    elif value > 1:
+        shape = f'横版卡，宽约为高的 {value:.1f} 倍' if value >= 1.3 else '略宽的横版卡'
+    else:
+        shape = f'竖版卡，高约为宽的 {1 / value:.1f} 倍' if value <= 1 / 1.3 else '略高的竖版卡'
+    return f'{prefix}{ratio}（{shape}）'
+
+
 def prompt_line(card, standards):
     kind = card['kind']
     group = '游戏卡' if kind == 'games' else '平台卡'
     keys = card['matchedStyles']
     style = standards[kind][keys[0]][0] if len(keys) == 1 else '沿用参考图构图'
-    size = '×'.join(map(str, card['assetSize']))
-    ratio = ':'.join(map(str, card['aspectRatio']))
+    sw, sh = card['assetSize']
+    size = f'{sw}×{sh}'
     display = '×'.join(map(str, card['faceSize']))
+    share = round(card['faceSize'][0] / 750 * 100)
     source = '业主指定' if 'ownerAssetSize' in card else '规范'
     layout = '保留参考布局的行列、间距及图文位置。'
     if card.get('rows') and card.get('columns'):
         layout = f"按{card['columns']}列×{card['rows']}行排版，保留卡面间距及图文位置。"
     title = {'inside':'标题在图内。', 'outside-below':'标题在卡面下方独立排版。'}
-    return (f"{card['id']}（{group}，{style}）：{source}卡面素材 {size}px，宽高比 {ratio}；"
-            f"在750px首页按列宽等比显示约 {display}px。{layout}" + title.get(card.get('titlePlacement'), ''))
+    return (f"{card['id']}（{group}，{style}）：卡面比例 {ratio_words(sw, sh)}，"
+            f"每张卡宽约占页面宽度 {share}%（750px基准约 {display}px）；"
+            f"同组卡片同尺寸、同比例，不沿用原布局卡形，不随内容变形。{layout}"
+            + title.get(card.get('titlePlacement'), '') + f"{source}卡面素材 {size}px。")
 
 
 def resolve(cards):
