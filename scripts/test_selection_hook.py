@@ -92,6 +92,26 @@ class SelectionHookTests(unittest.TestCase):
                 cfg['generationMethod']['sourceUtterance'] = ''
                 with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
 
+    def test_team_default_skips_question_only_when_enabled(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cfg = self.direct(references=['reference.png'])
+            cfg['referenceLayout'] = 'h5'
+            self.ready_prompts(cfg, root)
+            cfg['generationMethod'] = {'mode': 'assistant', 'source': 'team-default'}
+            with patch.object(hook, 'SETTINGS', root / 'missing.json'):
+                with self.assertRaisesRegex(ValueError, '团队未开启'):
+                    hook.require_direct_generation(cfg, root)
+                (root / 'team-settings.json').write_text('{"defaultGenerationMethod": null}', encoding='utf-8')
+                with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
+                (root / 'team-settings.json').write_text('{"defaultGenerationMethod": "assistant"}', encoding='utf-8')
+                hook.require_direct_generation(cfg, root)
+                cfg['generationMethod'] = {'mode': 'owner-platform', 'source': 'team-default'}
+                with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
+
+    def test_shipped_team_settings_keep_asking_by_default(self):
+        self.assertIsNone(hook.team_settings().get('defaultGenerationMethod'))
+
     def test_direct_page_does_not_generate_before_method_choice(self):
         cfg = self.direct(paletteDescription='黑金')
         with patch.object(workflow, 'load_image') as load, patch.object(workflow, 'paid') as paid:
