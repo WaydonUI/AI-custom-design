@@ -11,8 +11,10 @@
 | 实际操作 | 随包脚本所需依赖 |
 |---|---|
 | 本地拼接原型、处理 PNG、制作图标预览 | Python 3.10+、Pillow |
-| 预览脚本需要将 SVG 渲染为 PNG | Python、resvg-py；仅查看或交付原始 SVG 不因此安装 |
-| 运行 .mjs 请求脚本或 workflow.py 的网关调用 | Node.js 18+；workflow.py 本身还需要 Python 与 Pillow |
+| 拼接原型、页脚或彩金池选项图（画中文标注） | 系统中文字体：Windows 微软雅黑、macOS 苹方、Linux Noto Sans CJK，自动查找；都没有时可用环境变量 `AI_CUSTOM_DESIGN_FONT` 指定字体文件 |
+| 本地去背（生成结果不是透明背景时） | rembg 及 u2net 模型，业主通常没有；优先重新生成透明背景图片，缺少时脚本会说明 |
+| 预览脚本需要将 SVG 渲染为 PNG | 随包SVG（含导出的单色游戏矢量）已预渲染在 `assets/svg-cache/`，无需额外安装；只有业主自带的新SVG才需要 resvg-py。缺少时脚本会提示安装命令 |
+| 运行 .mjs 请求脚本，或用 workflow.py 组合页面提示词、调用网关 | Node.js 18+；workflow.py 本身还需要 Python 与 Pillow。缺少或版本过低时脚本会提示安装 |
 | 用助手现成生图工具、读参考图或提取提示词 | 不因这些操作安装上述依赖 |
 
 需要本地执行时，在业主设备检查已有 Python/Node.js 及当前环境内的依赖。缺运行时才按实际操作系统使用可用包管理器或官方安装程序安装，并遵守设备权限；缺库才为任务建立虚拟环境并安装所需库。不要在维护者设备安装后声称已为业主安装，也不要把云端运行环境安装说成业主设备安装。已有适用环境直接复用。
@@ -30,4 +32,7 @@ Windows 使用 `.venv/Scripts/python.exe`，macOS/Linux 使用 `.venv/bin/python
 <虚拟环境中的python> -m pip install resvg-py
 ```
 
-上述尖括号需替换为实际解释器路径。安装后用该解释器验证 `from PIL import Image`，需要 SVG 渲染时验证 `from resvg_py import svg_to_bytes`；Node.js 需要时验证 `node --version`。随后运行本次操作并核对输出，而不是仅确认软件装好。安装失败时说明实际原因，继续完成不依赖该软件的工作。
+上述尖括号需替换为实际解释器路径。安装后用该解释器验证 `from PIL import Image`，渲染业主自带的SVG时验证 `from resvg_py import svg_to_bytes`；Node.js 需要时验证 `node --version`。随后运行本次操作并核对输出，而不是仅确认软件装好。安装失败时说明实际原因，继续完成不依赖该软件的工作。
+
+
+维护者新增或修改随包SVG后，运行 `python scripts/build_svg_cache.py` 重建预渲染缓存（需要 resvg-py 或 rsvg-convert）；`test_svg_cache.py` 会检查缓存是否齐全。

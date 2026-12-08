@@ -27,8 +27,10 @@ from icon_style import ensure_module_preset, load_preset, validate_review
 from icon_series import generate_one
 from card_geometry import manifest_card_geometry, card_prompt_lines
 from reference_cards import native_references, resolve as resolve_reference_cards
+from corrected_layout import correct_layout
 from selection_hook import require_selection, is_direct_design, require_direct_generation
 from page_layout import resolve_canvases, layout_prompt, state_base
+from runtime_check import require_node
 
 BRIDGE = Path(__file__).with_name("bridge.mjs")
 PRESETS = Path(__file__).resolve().parents[1] / "assets" / "layouts"
@@ -53,6 +55,7 @@ def write(path, data):
     temp.replace(path)
 
 def bridge(action, data=None):
+    require_node()
     r = subprocess.run(["node", str(BRIDGE), action], input=json.dumps(data).encode(),
                        stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     if r.returncode:
@@ -213,6 +216,7 @@ def page(cfg, root, out, run):
     generation_height = canvases['generationCanvas'][1]
     card_geometry = []
     card_constraints = ""
+    corrected_reference = None
     normalized_cards = False
     layout_spec = cfg.get('layoutSpec', {})
     current_layout = layout_prompt(layout_spec)
@@ -241,6 +245,17 @@ def page(cfg, root, out, run):
                 current_layout = layout_prompt(cfg['layoutSpec'])
                 card_constraints = '【卡面素材与首页显示目标】\n' + '\n'.join(lines)
                 normalized_cards = bool(lines)
+                # The uploaded layout must show the specification ratio; text alone loses to the picture.
+                wire, layout_changes = correct_layout(wire, targets)
+                if layout_changes:
+                    height = wire.height
+                    canvases = resolve_canvases(cfg, height)
+                    generation_height = canvases['generationCanvas'][1]
+                    corrected_reference = wire
+                    cfg['correctedLayoutReference'] = {'file': 'page/corrected-layout-reference.png',
+                                                       'changes': layout_changes}
+                    card_constraints += ('\n上传的布局参考图已把卡面改画为规范比例的灰色占位框；'
+                                         '卡面比例以修正版参考图和上述条款为准，不沿用原始布局图的卡形。')
             if unresolved:
                 card_constraints += '\n' + '\n'.join(f"{g['source']} 待补参考卡面实测。" for g in unresolved)
         elif card_geometry:
@@ -330,6 +345,8 @@ def page(cfg, root, out, run):
     out.mkdir(parents=True, exist_ok=True)
     dest = out / "page"
     dest.mkdir(exist_ok=True)
+    if corrected_reference is not None:
+        corrected_reference.save(dest / "corrected-layout-reference.png")
     prompt += ("\nKeep the complete reference logo at its original aspect ratio, without stretching or cropping." if reference_branch or direct_design else "\nFor the header logo, fit the complete 600 x 100 px (6:1) artwork proportionally inside its reserved slot, without stretching or cropping.")
     prompt += "\nTreat avatars, glyphs and their plates as separate elements. Avatars must remain circular, glyphs uniformly scaled; never stretch an entire account block to resize its drawer."
     if customization_level:
@@ -461,18 +478,21 @@ def fit(board, im, box):
     im = ImageOps.contain(im, (w,h), Image.Resampling.LANCZOS).convert("RGBA")
     board.paste(im, (x+(w-im.width)//2, y+(h-im.height)//2), im)
 
+CUTOUT_HELP = ("本机没有本地去背工具，无法把这张图去背：{raw}。"
+               "请重新生成透明背景的图片（网关路线会自动请求透明背景），"
+               "或在任务虚拟环境安装 rembg 并下载 u2net 模型后重试。")
 _cutout_lock = threading.Lock()
 _cutout_session = None
 
 def local_subject(im,raw):
     global _cutout_session
     if not (Path(os.environ.get("U2NET_HOME",Path.home()/".u2net"))/"u2net.onnx").is_file():
-        raise ValueError(f"需要在原图上继续去背：{raw}")
+        raise ValueError(CUTOUT_HELP.format(raw=raw))
     with _cutout_lock:
         try:
             from rembg import new_session,remove
         except ImportError:
-            raise ValueError(f"需要在原图上继续去背：{raw}") from None
+            raise ValueError(CUTOUT_HELP.format(raw=raw)) from None
         if _cutout_session is None:
             os.environ.setdefault("OMP_NUM_THREADS","2")
             _cutout_session=new_session("u2net",providers=["CPUExecutionProvider"])

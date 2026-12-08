@@ -28,6 +28,18 @@ def prompt_starters(cfg):
     return ('custom',) if layout == 'h5' else ('A', 'B', 'C', 'D')
 
 
+SETTINGS = Path(__file__).resolve().parents[1] / 'team-settings.json'
+
+
+def team_settings(root=None):
+    """Team-wide defaults; a task folder copy overrides the skill copy."""
+    for path in ((Path(root) / 'team-settings.json') if root else None, SETTINGS):
+        if path and path.is_file():
+            data = json.loads(path.read_text(encoding='utf-8-sig'))
+            return data if isinstance(data, dict) else {}
+    return {}
+
+
 def require_direct_generation(cfg, root):
     """Generate only after the layout prompts are presented and a method is chosen."""
     expected = prompt_starters(cfg)
@@ -45,7 +57,11 @@ def require_direct_generation(cfg, root):
     method = cfg.get('generationMethod', {})
     if not isinstance(method, dict) or method.get('mode') != 'assistant':
         raise ValueError('请在提示词展示后询问业主生成方式；只有选择由AI生成才提交生图')
-    if not isinstance(method.get('sourceUtterance'), str) or not method['sourceUtterance'].strip():
+    if method.get('source') == 'team-default':
+        # The team lead turned on default AI generation; no per-task question is needed.
+        if team_settings(root).get('defaultGenerationMethod') != 'assistant':
+            raise ValueError('团队未开启默认由AI生成（team-settings.json），请询问业主生成方式')
+    elif not isinstance(method.get('sourceUtterance'), str) or not method['sourceUtterance'].strip():
         raise ValueError('请记录业主选择生成方式的实际回复')
     if cfg.get('promptVariant') not in expected:
         raise ValueError('当前生图需指定对应的promptVariant，逐套生成，不拼成四方案对照图')

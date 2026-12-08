@@ -180,7 +180,11 @@ class IconStyleTests(unittest.TestCase):
             'material':'银色金属', 'rendering':'高光3D', 'negative':'无多余物体'}),encoding='utf-8')
         with patch('icon_style.analyze_reference',side_effect=analysis_fixture): result=prepare(file,self.root/'legacy')
         self.assertEqual(result['subjects'][0]['subject'],'长方体宝箱')
-        self.assertTrue((self.root/'legacy/单枚图标/提示词.md').exists())
+        self.assertTrue((self.root/'legacy/系列提示词.md').exists())
+        self.assertFalse((self.root/'legacy/单枚图标/提示词.md').exists())
+        from icon_series import single_prompt
+        self.assertIn('长方体宝箱', single_prompt(self.root/'legacy', '单枚图标'))
+        with self.assertRaisesRegex(ValueError, '没有主体'): single_prompt(self.root/'legacy', '不存在')
 
     def test_opaque_checkerboard_cannot_pass_a_transparent_preset(self):
         analysis=analysis_fixture();analysis['style']['background']='透明PNG，无实体背景'

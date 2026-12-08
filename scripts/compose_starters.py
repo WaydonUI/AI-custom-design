@@ -5,7 +5,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from compose_template import BG, CACHE, FONT, overlay_back_to_top, read_module, save_json
+from fonts import cjk_font
+from compose_template import BG, CACHE, overlay_back_to_top, read_module, save_json
 from card_geometry import manifest_card_geometry
 from selection_hook import require_selection
 
@@ -205,7 +206,7 @@ def compose_starters(job_path, choice=None):
     for i,(stem,im) in enumerate(pages):
         x=10+i*395
         title={'loggedOut':'未登录','loggedIn':'已登录'}.get(stem,stem)
-        draw.text((x,8),title,font=ImageFont.truetype(FONT,29),fill='#eeeeef')
+        draw.text((x,8),title,font=cjk_font(29),fill='#eeeeef')
         board.paste(im,(x,54))
     board.save(out/'comparison.png')
     return out

@@ -62,10 +62,11 @@ def _json(path):
 
 
 def _font(size):
-    for file in [Path('C:/Windows/Fonts/msyh.ttc'), Path('/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc')]:
-        if file.exists():
-            return ImageFont.truetype(str(file), size)
-    return ImageFont.load_default(size=size)
+    from fonts import cjk_font
+    try:
+        return cjk_font(size)
+    except RuntimeError:
+        return ImageFont.load_default(size=size)
 
 
 def _label_lookup(directory):
