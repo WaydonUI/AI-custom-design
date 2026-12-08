@@ -12,7 +12,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from icon_preview import render_svg
+from icon_preview import bundled_render, remember_render, render_svg
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets" / "game-icon-spec"
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -172,9 +172,28 @@ def export_game_vectors(output_dir, color="#FFFFFF") -> dict[str, str]:
         _recolor(group, color.upper())
         destination = output / (slot["stem"] + ".svg")
         ET.ElementTree(vector).write(destination, encoding="utf-8", xml_declaration=False)
+        _remember_recolored(source, destination, color.upper())
         result[type_id] = str(destination)
     validate_game_vectors(output)
     return result
+
+
+def _remember_recolored(source, destination, color):
+    """Without resvg-py: derive the exported raster from the bundled render.
+
+    Export only applies a uniform fit and paints every visible fill/stroke one color,
+    so the result equals the source alpha, scaled into 100x76, filled with that color.
+    """
+    image = bundled_render(source.read_text(encoding="utf-8-sig"))
+    if image is None:
+        return
+    canvas = (SIZE[0] * 3, SIZE[1] * 3)
+    fitted = ImageOps.contain(image, canvas, Image.Resampling.LANCZOS)
+    alpha = Image.new("L", canvas, 0)
+    alpha.paste(fitted.getchannel("A"), ((canvas[0] - fitted.width) // 2, (canvas[1] - fitted.height) // 2))
+    raster = Image.new("RGBA", canvas, color)
+    raster.putalpha(alpha)
+    remember_render(destination.read_text(encoding="utf-8-sig"), raster)
 
 
 def _path_geometry(root):

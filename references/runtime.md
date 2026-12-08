@@ -11,7 +11,7 @@
 | 实际操作 | 随包脚本所需依赖 |
 |---|---|
 | 本地拼接原型、处理 PNG、制作图标预览 | Python 3.10+、Pillow |
-| 预览脚本需要将 SVG 渲染为 PNG | Python、resvg-py；仅查看或交付原始 SVG 不因此安装 |
+| 预览脚本需要将 SVG 渲染为 PNG | 随包SVG（含导出的单色游戏矢量）已预渲染在 `assets/svg-cache/`，无需额外安装；只有业主自带的新SVG才需要 resvg-py。缺少时脚本会提示安装命令 |
 | 运行 .mjs 请求脚本或 workflow.py 的网关调用 | Node.js 18+；workflow.py 本身还需要 Python 与 Pillow |
 | 用助手现成生图工具、读参考图或提取提示词 | 不因这些操作安装上述依赖 |
 
@@ -30,4 +30,7 @@ Windows 使用 `.venv/Scripts/python.exe`，macOS/Linux 使用 `.venv/bin/python
 <虚拟环境中的python> -m pip install resvg-py
 ```
 
-上述尖括号需替换为实际解释器路径。安装后用该解释器验证 `from PIL import Image`，需要 SVG 渲染时验证 `from resvg_py import svg_to_bytes`；Node.js 需要时验证 `node --version`。随后运行本次操作并核对输出，而不是仅确认软件装好。安装失败时说明实际原因，继续完成不依赖该软件的工作。
+上述尖括号需替换为实际解释器路径。安装后用该解释器验证 `from PIL import Image`，渲染业主自带的SVG时验证 `from resvg_py import svg_to_bytes`；Node.js 需要时验证 `node --version`。随后运行本次操作并核对输出，而不是仅确认软件装好。安装失败时说明实际原因，继续完成不依赖该软件的工作。
+
+
+维护者新增或修改随包SVG后，运行 `python scripts/build_svg_cache.py` 重建预渲染缓存（需要 resvg-py 或 rsvg-convert）；`test_svg_cache.py` 会检查缓存是否齐全。
