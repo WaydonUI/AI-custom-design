@@ -12,6 +12,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from fonts import cjk_font
 from icon_preview import bundled_render, remember_render, render_svg
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets" / "game-icon-spec"
@@ -258,12 +259,10 @@ def validate_game_vectors(game_dir):
 
 
 def _font(size):
-    candidates = [Path("C:/Windows/Fonts/msyh.ttc"),
-                  Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")]
-    for file in candidates:
-        if file.exists():
-            return ImageFont.truetype(str(file), size)
-    return ImageFont.load_default(size=size)
+    try:
+        return cjk_font(size)
+    except RuntimeError:
+        return ImageFont.load_default(size=size)
 
 
 def build_game_preview(game_dir, output_path, include_color=True):

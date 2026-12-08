@@ -6,6 +6,7 @@ portrait grid and 636px overflow; reconstruct those declared cells only.
 from pathlib import Path
 import json
 from PIL import Image, ImageDraw, ImageFont
+from fonts import cjk_font
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/jackpot-layouts"
@@ -47,8 +48,8 @@ def insert_jackpot(base, code):
     im.paste(base.crop((0, 0, 750, at)), (0, 0))
     im.paste(base.crop((0, at, 750, base.height)), (0, at + shift))
     d = ImageDraw.Draw(im)
-    font = ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", 28)
-    caption = ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", 24)
+    font = cjk_font(28)
+    caption = cjk_font(24)
     if code == "J1":
         d.rounded_rectangle((20, at, 730, at + 90), radius=12, fill="#3C3C44")
         d.text((42, at + 25), "彩金池", font=font, fill="#DDDEE3")
@@ -67,8 +68,8 @@ def insert_jackpot(base, code):
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     base = complete_b2_3(Image.open(ROOT / "assets/auth-templates/B2-3/loggedOut-prototype.png").convert("RGB"))
-    font = ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", 28)
-    caption = ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", 24)
+    font = cjk_font(28)
+    caption = cjk_font(24)
     for code, height in [("J1", 90), ("J2", 444), ("none", 0)]:
         im = insert_jackpot(base, code)
         im.save(OUT / f"{code}.png")

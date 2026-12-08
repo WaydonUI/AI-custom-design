@@ -8,6 +8,7 @@ import math
 import subprocess
 from pathlib import Path
 from PIL import Image, ImageOps
+from runtime_check import require_node
 
 STYLE_FIELDS = ('rendering', 'material', 'lighting', 'color', 'outline', 'composition', 'background')
 STYLE_LABELS = dict(zip(STYLE_FIELDS, ('渲染方式', '材质质感', '光影', '配色', '描边与轮廓', '视角与构图', '背景')))
@@ -108,6 +109,10 @@ class GatewayCallError(ValueError):
 
 
 def gateway_call(action, payload):
+    try:
+        require_node()
+    except RuntimeError as error:
+        raise GatewayCallError(str(error), 'not-submitted') from None
     result = subprocess.run(['node', str(Path(__file__).with_name('bridge.mjs')), action],
         input=json.dumps(payload, ensure_ascii=False).encode(), stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     if result.returncode:

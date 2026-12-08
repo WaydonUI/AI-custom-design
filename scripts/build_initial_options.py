@@ -24,8 +24,8 @@ def build():
     header, gap, bottom = 82, 24, 24
     board = Image.new('RGB', (width, header + banner.height + gap + cards.height + bottom), '#EDF2F6')
     draw = ImageDraw.Draw(board)
-    font_path = Path('C:/Windows/Fonts/msyhbd.ttc')
-    title = ImageFont.truetype(str(font_path), 40)
+    from fonts import cjk_font
+    title = cjk_font(40, bold=True)
     draw.text((32, 15), '请选择Banner和游戏卡片样式', font=title, fill='#192E46')
     board.paste(banner, (0, header))
     board.paste(cards, (0, header + banner.height + gap))

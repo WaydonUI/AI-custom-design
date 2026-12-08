@@ -10,6 +10,7 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageChops
+from fonts import cjk_font
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets/footer-layouts"
@@ -20,7 +21,7 @@ BG, PLATE, INK, MUTED = "#212124", "#38383F", "#DDDEE3", "#A5A5AE"
 
 
 def font(size):
-    return ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", size)
+    return cjk_font(size)
 
 
 def label(draw, xy, text, size=22, fill=INK):

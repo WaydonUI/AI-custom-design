@@ -10,15 +10,8 @@ HEADER_H = 90
 
 
 def font(size, bold=False):
-    candidates = [
-        Path("C:/Windows/Fonts") / ("msyhbd.ttc" if bold else "msyh.ttc"),
-        Path("/System/Library/Fonts/PingFang.ttc"),
-        Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"),
-    ]
-    for path in candidates:
-        if path.exists():
-            return ImageFont.truetype(str(path), size)
-    raise RuntimeError("Rebuilding these Chinese wireframes requires a local CJK font")
+    from fonts import cjk_font
+    return cjk_font(size, bold)
 
 
 def text(d, xy, value, size=24, color="#DDDEE3", bold=False):

@@ -8,7 +8,7 @@ from selection_hook import require_selection
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
 CACHE = ASSETS / 'template-modules'
-FONT = 'C:/Windows/Fonts/msyh.ttc'
+from fonts import cjk_font
 BG = '#1C1C1E'
 
 def save_json(path, data):
@@ -150,7 +150,7 @@ def cache_platform(sheet_path, manifest_path):
     draw = ImageDraw.Draw(output)
     for i,module in enumerate(metadata['modules']):
         x=20+(i%2)*750; y=20+(i//2)*340
-        draw.text((x,y),module['key'],font=ImageFont.truetype(FONT,26),fill='#C2C2CA')
+        draw.text((x,y),module['key'],font=cjk_font(26),fill='#C2C2CA')
         image=read_module('platform-'+module['key'])
         image.thumbnail((710,295),Image.Resampling.LANCZOS)
         output.paste(image.convert('RGB'),(x,y+42))
@@ -230,7 +230,7 @@ def compose(job_path):
     draw=ImageDraw.Draw(board)
     for index,(state,image) in enumerate(pages):
         x=index*790
-        draw.text((x+20,12),'未登录' if state=='loggedOut' else '已登录',font=ImageFont.truetype(FONT,30),fill='#C2C2CA')
+        draw.text((x+20,12),'未登录' if state=='loggedOut' else '已登录',font=cjk_font(30),fill='#C2C2CA')
         board.paste(image.convert('RGB'),(x,70))
     board.save(output/'comparison.png')
     print(f'Composed locally: {output / "comparison.png"}')

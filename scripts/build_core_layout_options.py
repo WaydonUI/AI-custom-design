@@ -43,7 +43,8 @@ MENU_ICONS = ["star-fill", "diamonds-four-fill", "fish-fill", "game-controller-f
 
 
 def font(size):
-    return ImageFont.truetype("C:/Windows/Fonts/msyh.ttc", size)
+    from fonts import cjk_font
+    return cjk_font(size)
 
 
 def icon(canvas, key, rect):
