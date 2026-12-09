@@ -322,5 +322,27 @@
   "exportWidth": 750,
   "exportHeight": 1749,
   "pngFile": "A.png",
-  "sha256": "e4fc289b223d222f9b6bd3266d07115a4cda9e06bcda302369637c72d95cb718"
+  "sha256": "5ee61d11be4a9a4f5a3b23d752ee3cf657033323af835743ee904416e64b20ef",
+  "layoutOverrides": {
+    "topbarCurrency": {
+      "source": "owner-request",
+      "sourceUtterance": "A模板的顶部栏 币种菜单移到右边",
+      "sourceRect": [
+        256,
+        23,
+        150,
+        44
+      ],
+      "rect": [
+        580,
+        23,
+        150,
+        44
+      ],
+      "rightInset": 20,
+      "alignment": "right",
+      "method": "move-original-currency-pixels",
+      "originalExportSha256": "e4fc289b223d222f9b6bd3266d07115a4cda9e06bcda302369637c72d95cb718"
+    }
+  }
 }

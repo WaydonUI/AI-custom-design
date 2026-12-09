@@ -103,6 +103,9 @@ def export_prompts(cfg, root, output, items, destinations):
         title=TITLES[module]; count=len(batch); cols=math.ceil(math.sqrt(count))
         canvas=Image.new('RGBA',(1536,1536)); cell=1536/cols
         rows=[]; descriptions=[]
+        sizes={tuple(i.get('size',[100,76] if module=='game' else [70,70] if module=='bottom' else [80,70])) for i in batch}
+        same_size=len(sizes)==1
+        same_state=len({i['state'] for i in batch})==1
         for index,item in enumerate(batch):
             file=root/item['path']
             if file.suffix.lower()=='.svg':
@@ -121,29 +124,34 @@ def export_prompts(cfg, root, output, items, destinations):
             elif name=='share': meaning='分享赚钱，多人群像，不用立即分享箭头'
             elif name=='share-now': meaning='立即分享，向外分享箭头，不用多人群像'
             size=item.get('size',[100,76] if module=='game' else [70,70] if module=='bottom' else [80,70])
-            descriptions.append(f'{pos}：{item["label"]}，{state}。{meaning}。切图{size[0]}×{size[1]}px。')
+            detail=f'{pos}：{item["label"]}。{meaning}。'
+            if not same_state: detail+=f'{state}。'
+            if not same_size: detail+=f'切图{size[0]}×{size[1]}px。'
+            descriptions.append(detail)
             rows.append({'key':item['key'],'位置':pos,'功能':item['label'],'状态':state,
                          '尺寸':size,'交付路径':destinations[item['key']],'制作方式':item['method']})
         reference=refdir/f'{number:02d}-{title}.png'; canvas.save(reference)
         relative=reference.relative_to(output).as_posix(); files.append(relative)
         visual_refs=[page_refs[module]] if module in page_refs else []
-        authority=('已生成页面中的图标局部是首要视觉依据，决定轮廓、配色、材质、线宽、镂空和状态。页面已出现的功能沿用其实际图标；页面未出现的功能按同组页面画风补齐自身语义。批次模板只决定功能清单和网格位置，不能覆盖页面画风。' if visual_refs else '本任务缺少已生成页面的图标局部；请补充对应页面或其图标局部作为首要视觉参考，当前模板只供功能和位置参考，不冒称页面取样。')
-        subject = (f'制作{count}枚{prompt_title(module)}，输出PNG图标素材板。1:1正方形素材板，建议2048×2048px，平台受限时用1536×1536px。'
-                   f'按{cols}行×{cols}列隐形网格排列。每枚等比居中，控制在格子宽高的60%内。')
+        subject = (f'制作{count}枚{prompt_title(module)}，输出PNG图标素材板，2048×2048px、1:1。'
+                   f'按{cols}×{cols}隐形网格排列，每格一个完整图标，等比居中，宽高不超过格子60%。')
+        if same_state and batch[0]['state'] in ('idle','active'):
+            subject+=f"全组{'未选中' if batch[0]['state']=='idle' else '选中'}。"
+        if same_size:
+            sw,sh=next(iter(sizes));subject+=f'每枚切图{sw}×{sh}px。'
         if cols * cols > count:
             subject += f'最后{cols * cols - count}格留空。'
-        subject += '\n' + authority + '\n' + '\n'.join(descriptions)
+        subject += '\n沿用画风参考的轮廓、配色、材质和状态。\n' + '\n'.join(descriptions)
         # Color and its proportions come exclusively from the locked group preset.
-        subject += '\n逐格核对数量、功能和状态，保留主体要求的字形或数字，素材彼此分离。'
+        subject += '\n保留功能字形，图标彼此分离。'
         if module == 'game':
             subject += '鱼形只用于捕鱼。'
         prompt = raster_icon_prompt(cfg, module, subject,
                                     root=root, batch_constraints='整张素材板为1:1；数量、网格及空格按主体清单；每格一个完整图标，等比居中，素材彼此分离，不画网格线。')
-        section=f'\n## 第{number:02d}批 · {count}枚 · 1:1\n\n[本批模板原图]({reference.resolve().as_posix()}) · 模板同时提供排布和画风参考；位置与状态按下表对应。\n\n| 位置 | 功能 | 状态 | 切图尺寸 | 文件名 |\n|---|---|---|---|---|\n'
+        section=f'\n## 第{number:02d}批 · {count}枚 · 1:1\n\n[本批模板原图]({reference.resolve().as_posix()})'
         if visual_refs:
-            section=section.replace(' · 模板同时提供排布和画风参考；位置与状态按下表对应。',' · 模板用于清单与位置；页面图标决定画风。\n\n页面图标参考：'+ '、'.join(f'[局部 {i+1}]({(output/path).resolve().as_posix()})' for i,path in enumerate(visual_refs)))
-        section+=''.join(f'| {r["位置"]} | {r["功能"]} | {r["状态"]} | {r["尺寸"][0]}×{r["尺寸"][1]}px | {Path(r["交付路径"]).name} |\n' for r in rows)
-        section+='\n[锁定风格预设]('+(output/'参考资料/风格预设'/(module+'.json')).resolve().as_posix()+')\n'
+            section+=' · '+'、'.join(f'[画风参考 {i+1}]({(output/path).resolve().as_posix()})' for i,path in enumerate(visual_refs))+'（首要视觉依据，模板只定位置）'
+        section+='\n'
         # Production methods stay in 批次清单.json; the copyable file keeps only what a platform needs.
         section+='\n'+prompt+'\n'
         sections.setdefault(module,[]).append(section)
@@ -152,7 +160,7 @@ def export_prompts(cfg, root, output, items, destinations):
         guide.append(f'| {number:02d} · {title} · {count}枚 | [模板原图]({reference.resolve().as_posix()}) | [提示词]({promptfile.resolve().as_posix()}) |\n')
     for module,body in sections.items():
         file=promptdir/(prompt_title(module)+'提示词.md')
-        file.write_text('# '+prompt_title(module)+'分批提示词\n\n所有制作路线均提供本文件。每次复制一批，上传已生成页面图标局部和对应批次模板。以下为可复用重生成提示词，不代表每枚曾调用过网关。\n'+''.join(body),encoding='utf-8')
+        file.write_text('# '+prompt_title(module)+'分批提示词\n\n上传本批模板及画风参考。正向栏复制「整合版」，负面栏复制「负面提示词」；单输入框合并一次。\n'+''.join(body),encoding='utf-8')
         files.append(file.relative_to(output).as_posix())
     vectors = [item for item in items if item['module']=='game' and Path(item['path']).suffix.lower()=='.svg']
     if vectors:

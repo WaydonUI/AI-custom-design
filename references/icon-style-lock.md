@@ -53,7 +53,7 @@
 
 标题及顺序保持：**材质提示词：**、**渲染风格提示词：**、**整合版：**、**负面提示词：**。
 
-材质段展示材质、配色及占比、描边；渲染段展示画法、光影、构图与背景。整合版按“主体 → 七项锁定风格 → 单个居中与1:1 → 固定负面+自动负面”组合，负面要求也写入整合版，使单输入框可直接复制。分批路线保持原网格、数量与文件映射，使用“每格单个居中、整板1:1”，不与单枚约束冲突；模板链接及说明在正文之外。
+四段正文只包含图片生成指令，不复制预设字段、统计依据、误差容限或校验过程。材质段展示材质、具体色调及目标占比、描边；渲染段展示画法、光影、构图与背景。整合版按“主体 → 七项风格的简短生图指令 → 单个居中与1:1”组合，只写正向内容。固定与自动负面合并去重后只在第四段展示，不重复追加到整合版。有独立负面栏时两段分开粘贴；单输入框平台将负面段接到整合版后一次。网关执行用`icon_style.submission_prompt()`组合请求，保留全部禁项且不重复；旧请求和回执不改写。分批路线保持原网格、数量与文件映射，使用“每格单个居中、整板1:1”，不与单枚约束冲突；模板链接及说明在正文之外。
 
 旧`subject/material/rendering/negative`四字段仍作为迁移输入接受。缺少的风格和占比由模型读取真实参考图后补齐，不能填通用默认值。当前模型可以将完整分析填入`analysisSupplement`；授权网关路线可使用网关视觉模型自动分析。第三方或仅保存提示词路线不擅自调用网关；缺分析则要求当前模型补齐。纯矢量规范制作继续使用原低层四段格式器，独立保存为本地制作说明；图片平台生图提示词只输出PNG。
 
@@ -61,13 +61,13 @@
 
 ```powershell
 python scripts/icon_series.py prepare --input 任务输入.json --output 工作目录
-python scripts/icon_series.py generate --output 工作目录
+python scripts/icon_series.py generate --output 工作目录  # 本轮强制提问并记录真实回答后
 python scripts/icon_series.py prompt --output 工作目录 --name 宝箱   # 仅在用户要求时
 ```
 
 `prepare` 只写一份`系列提示词.md`：共用四段提示词（主体位置为占位）加主体清单，不再为每枚主体各写一份完整提示词。用户要求某一枚的完整提示词时，再用`prompt`子命令输出；每次生图实际提交的提示词仍记录在各主体的`attempt-*`目录。
 
-任务输入使用`reference/presetName/subjects`；`subjects`每项为`name/subject`，可带`negative_auto`。用户对占比的要求用`userStyleRequirements`记录，或由当前模型直接写进`analysisSupplement`。`prepare`只分析参考和组合提示词，不提交生图；`generate`自动查询用户账户图片模型并在每次生图前复查；锁定后使用文生图接口，风格由七项预设提供，参考图保留用于对照，不把参考物体作为编辑底图。
+任务输入使用`reference/presetName/subjects`；`subjects`每项为`name/subject`，可带`negative_auto`。用户对占比的要求用`userStyleRequirements`记录，或由当前模型直接写进`analysisSupplement`。`prepare`只分析参考和组合提示词，不提交生图，并在`系列状态.json`建立新的`generationQuestion`；已有系列再次prepare也重建提问。展示提示词、模板及固定问题和三项选项后记录`presented=true`，本轮真实回复写入`generationMethod`，其`questionId`匹配当前问题。`generate`先检查本轮回答为assistant，再查询用户账户图片模型并在每次生图前复查；未回答时不会查询或生成。锁定后使用文生图接口，风格由七项预设提供，参考图保留用于对照，不把参考物体作为编辑底图。
 
 透明预设使用GPT图片接口时明确传background=transparent、output_format=png，并核对实际Alpha通道；不透明棋盘格不能通过透明验收。
 

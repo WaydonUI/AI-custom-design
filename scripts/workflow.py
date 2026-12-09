@@ -28,7 +28,7 @@ from icon_series import generate_one
 from card_geometry import manifest_card_geometry, card_prompt_lines
 from reference_cards import native_references, resolve as resolve_reference_cards
 from corrected_layout import correct_layout
-from selection_hook import require_selection, is_direct_design, require_direct_generation
+from selection_hook import require_selection, is_direct_design, require_direct_generation, require_generation_choice
 from page_layout import resolve_canvases, layout_prompt, state_base
 from runtime_check import require_node
 
@@ -128,6 +128,8 @@ def validate_page_size(model, size):
 
 
 def page(cfg, root, out, run):
+    if run:
+        require_generation_choice(cfg, assistant_only=True)
     require_selection(cfg, 'page')
     direct_design = is_direct_design(cfg)
     if run and direct_design:
@@ -562,6 +564,8 @@ def publish_layout_icons(directory, files, *, monochrome=False):
     return directory
 
 def icons(cfg,root,out,stage,run,scope=None):
+    if run:
+        require_generation_choice(cfg, assistant_only=True)
     override = scope
     scope = resolve_scope(cfg, override)
     if run and override is not None:
@@ -894,11 +898,15 @@ def main():
     color_requested = cfg.get('gameIconStyle') == 'color' or bool(cfg.get('colorIconModules')) or any(
         re.search(r'三维|3D|树脂|水晶|宝石|CG渲染', ' '.join(str(reference.get(key, '')) for key in ('material', 'rendering', 'analysis')), re.I)
         for reference in cfg.get('iconStyleReferences', {}).values())
+    if args.action in ('page', 'icons') and (args.run or cfg.get('generationMethod')):
+        require_generation_choice(cfg)
     if args.action == 'icons' and color_requested and cfg.get('generationMethod', {}).get('mode') in ('owner-platform', 'prompt-only'):
         from color_prompt_fallback import prepare_game_prompts
         result = prepare_game_prompts(cfg, root, '沿用用户已选择的第三方平台或仅保存提示词路线')
         write(args.manifest, cfg)
         return result
+    if args.action in ('page', 'icons') and args.run:
+        require_generation_choice(cfg, assistant_only=True)
     if args.action in ('page', 'icons') and (args.run or cfg.get('generationMethod', {}).get('mode') == 'assistant'):
         try:
             discovered = bridge('gateway-status')

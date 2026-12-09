@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import re
+import uuid
 from pathlib import Path
 
 TARGET = 'h5-client'
@@ -29,6 +30,30 @@ def prompt_starters(cfg):
 
 
 SETTINGS = Path(__file__).resolve().parents[1] / 'team-settings.json'
+GENERATION_QUESTION = '你希望怎样生成？'
+
+
+def new_generation_question():
+    """A new generation scope requires a fresh question, never an inherited answer."""
+    return {'id': uuid.uuid4().hex, 'text': GENERATION_QUESTION, 'presented': False}
+
+
+def require_generation_choice(cfg, *, assistant_only=False):
+    """Require a real reply to this scope's displayed question before execution."""
+    question = cfg.get('generationQuestion', {})
+    method = cfg.get('generationMethod', {})
+    if (not isinstance(question, dict) or question.get('presented') is not True
+            or question.get('text') != GENERATION_QUESTION
+            or not isinstance(question.get('id'), str) or not question['id'].strip()):
+        raise ValueError('必须先在对话中强制提问“你希望怎样生成？”并展示三个选项，再等待业主回复')
+    if (not isinstance(method, dict) or method.get('source') == 'team-default'
+            or method.get('questionId') != question['id']
+            or not isinstance(method.get('sourceUtterance'), str) or not method['sourceUtterance'].strip()
+            or method.get('mode') not in ('assistant', 'owner-platform', 'prompt-only')):
+        raise ValueError('请记录本轮生成方式提问后的真实回复；团队默认、历史路线和原始“生成”请求不能代替回答')
+    if assistant_only and method['mode'] != 'assistant':
+        raise ValueError('只有本轮选择由AI生成才提交生图；其他选项按所选路线交付')
+    return method
 
 
 def team_settings(root=None):
@@ -54,15 +79,7 @@ def require_direct_generation(cfg, root):
             raise ValueError(starter+'提示词文件不存在或为空')
     if cfg.get('promptsPresented') is not True:
         raise ValueError('先向业主展示已生成提示词，再询问生成方式')
-    method = cfg.get('generationMethod', {})
-    if not isinstance(method, dict) or method.get('mode') != 'assistant':
-        raise ValueError('请在提示词展示后询问业主生成方式；只有选择由AI生成才提交生图')
-    if method.get('source') == 'team-default':
-        # The team lead turned on default AI generation; no per-task question is needed.
-        if team_settings(root).get('defaultGenerationMethod') != 'assistant':
-            raise ValueError('团队未开启默认由AI生成（team-settings.json），请询问业主生成方式')
-    elif not isinstance(method.get('sourceUtterance'), str) or not method['sourceUtterance'].strip():
-        raise ValueError('请记录业主选择生成方式的实际回复')
+    require_generation_choice(cfg, assistant_only=True)
     if cfg.get('promptVariant') not in expected:
         raise ValueError('当前生图需指定对应的promptVariant，逐套生成，不拼成四方案对照图')
 

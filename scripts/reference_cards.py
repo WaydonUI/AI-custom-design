@@ -37,15 +37,10 @@ def fit(card, standards):
     kind = card.get('kind')
     if kind not in standards:
         raise ValueError('参考卡片 kind 需为 games 或 platforms')
-    w, h = pair(card['referenceFaceSize'], 'referenceFaceSize')
+    visible_w, visible_h = pair(card['referenceFaceSize'], 'referenceFaceSize')
     page_width = card.get('referencePageWidth', 750)
     if not positive(page_width):
         raise ValueError('referencePageWidth 需为参考页面内容的实测宽度')
-    w, h = w * 750 / page_width, h * 750 / page_width
-    display_width = card.get('displayWidth', w)
-    if not positive(display_width):
-        raise ValueError('displayWidth 需为750px页面中可见卡面的正数宽度')
-
     options = standards[kind]
     style = card.get('style')
     if style and style not in options:
@@ -60,6 +55,45 @@ def fit(card, standards):
         candidates = [k for k in candidates if k == {'left':'T2', 'right':'T3'}[side]]
     if not candidates:
         raise ValueError(f"{card['id']} 的款式、卡形与图文方向冲突，请核对读图记录")
+
+    clipped = card.get('referenceClipped', False)
+    if not isinstance(clipped, bool):
+        raise ValueError('referenceClipped 需为布尔值')
+    w, h = visible_w, visible_h
+    completion_basis = card.get('referenceCompletionBasis')
+    if clipped:
+        if 'referenceCompleteFaceSize' in card:
+            w, h = pair(card['referenceCompleteFaceSize'], 'referenceCompleteFaceSize')
+            if not isinstance(completion_basis, str) or not completion_basis.strip():
+                raise ValueError('截断卡面完整尺寸须记录推断依据，由模型结合完整同款卡或规范判断')
+        else:
+            # A cropped ratio must never decide the specification. The model first
+            # identifies the style from full neighbours, composition or the prototype.
+            dimensions = {options[k][1:] for k in candidates}
+            if 'ownerAssetSize' in card:
+                sw, sh = pair(card['ownerAssetSize'], 'ownerAssetSize')
+            elif len(dimensions) == 1:
+                sw, sh = next(iter(dimensions))
+            else:
+                raise ValueError('参考卡片被截断，不能用可见部分匹配比例；请模型自行补齐完整尺寸或确定规范style，不向业主追加尺寸选型')
+            edges = card.get('clippedEdges', [])
+            if not isinstance(edges, list) or not edges or any(e not in ('top','bottom','left','right') for e in edges):
+                raise ValueError('截断卡面须记录clippedEdges，或由模型提供有依据的referenceCompleteFaceSize')
+            if not any(e in ('left','right') for e in edges):
+                h = w * sh / sw
+            elif not any(e in ('top','bottom') for e in edges):
+                w = h * sw / sh
+            elif 'displayWidth' in card and positive(card['displayWidth']):
+                w = card['displayWidth'] * page_width / 750
+                h = w * sh / sw
+            else:
+                raise ValueError('两个方向均被截断，请模型依据同款完整卡或列槽补齐完整尺寸，不能冒称原图实测')
+            completion_basis = completion_basis or 'matched-specification-with-unclipped-axis'
+    complete_reference_size = [w, h]
+    w, h = w * 750 / page_width, h * 750 / page_width
+    display_width = card.get('displayWidth', w)
+    if not positive(display_width):
+        raise ValueError('displayWidth 需为750px页面中完整卡面的正数宽度')
 
     def score(key):
         _, sw, sh = options[key]
@@ -76,8 +110,13 @@ def fit(card, standards):
             raise ValueError('ownerAssetSize 需为整数像素')
     ratio = Fraction(sw, sh)
     size = [max(1, int(prompt_px(n))) for n in (display_width, display_width * sh / sw)]
-    return dict(card, matchedStyles=keys, assetSize=[sw, sh], faceSize=size,
-                aspectRatio=[ratio.numerator, ratio.denominator])
+    result = dict(card, matchedStyles=keys, assetSize=[sw, sh], faceSize=size,
+                  aspectRatio=[ratio.numerator, ratio.denominator])
+    if clipped:
+        result.update(referenceVisibleFaceSize=[visible_w,visible_h],
+                      referenceCompleteFaceSize=complete_reference_size,
+                      referenceCompletionBasis=completion_basis)
+    return result
 
 
 def ratio_words(width, height):
@@ -110,10 +149,12 @@ def prompt_line(card, standards):
     if card.get('rows') and card.get('columns'):
         layout = f"按{card['columns']}列×{card['rows']}行排版，保留卡面间距及图文位置。"
     title = {'inside':'标题在图内。', 'outside-below':'标题在卡面下方独立排版。'}
+    complete = ('参考中本组卡面有截断，按所选规范比例生成完整卡面，四边与主体完整可见；'
+                '不把露出部分当作完整卡面，不复现截短、遮挡或半张卡。' if card.get('referenceClipped') else '')
     return (f"{card['id']}（{group}，{style}）：卡面比例 {ratio_words(sw, sh)}，"
             f"每张卡宽约占页面宽度 {share}%（750px基准约 {display}px）；"
             f"同组卡片同尺寸、同比例，不沿用原布局卡形，不随内容变形。{layout}"
-            + title.get(card.get('titlePlacement'), '') + f"{source}卡面素材 {size}px。")
+            + title.get(card.get('titlePlacement'), '') + complete + f"{source}卡面素材 {size}px。")
 
 
 def resolve(cards):

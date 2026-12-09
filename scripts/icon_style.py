@@ -12,10 +12,9 @@ from runtime_check import require_node
 
 STYLE_FIELDS = ('rendering', 'material', 'lighting', 'color', 'outline', 'composition', 'background')
 STYLE_LABELS = dict(zip(STYLE_FIELDS, ('渲染方式', '材质质感', '光影', '配色', '描边与轮廓', '视角与构图', '背景')))
-NEGATIVE_FIXED = ('不添加文字、字母或数字标签（主体明确要求的功能字形作为主体结构保留）；'
-                  '无水印、商标或签名；无多余物体、装饰或重复主体；无裁切、遮挡、变形或结构断裂；'
-                  '无模糊、锯齿或过曝；不绘制网格线和透明棋盘格。')
-CONSTRAINTS = '只生成一个完整图标，主体等比居中，使用1:1正方形画布，主体占比与留白遵守锁定预设。'
+NEGATIVE_FIXED = ('禁止水印、商标、签名、无关文字、额外物体或装饰、重复、裁切、遮挡、变形、断裂、'
+                  '模糊、锯齿、过曝、网格线和棋盘格；保留主体要求的功能字形。')
+CONSTRAINTS = '单个完整图标，等比居中，1:1正方形画布。'
 OBJECT_LEAK = re.compile(r'球形主体|核心球体|环绕球体|彩票球|印刷数字|立体数字|spherical (?:body|shape)|lottery ball|printed numbers', re.I)
 
 
@@ -61,6 +60,28 @@ def style_text(key, value):
     validate_color(value)
     parts = '、'.join(row['color'] + f"{row['percent']:g}%" for row in value['proportions'])
     return value['description'] + '；颜色占比（按主体可见面积计，不含背景）：' + parts + f"；允许误差±{value['tolerance']:g}个百分点。"
+
+
+def prompt_style_text(key, value):
+    """Render instructions only; keep analysis and QA metadata in the preset."""
+    if key != 'color':
+        return value.replace('真实Alpha透明PNG', '透明PNG').replace('，与原参考透明背景一致；', '；')
+    validate_color(value)
+    visual=[]
+    for clause in re.split(r'[。；\n]', value['description']):
+        clause=re.sub(r'^未选中态为AI设计建议[：:]', '', clause.strip())
+        clause=re.sub(r'(?:均)?计入蓝色.*$', '', clause).strip(' ，；')
+        if clause and not re.search(r'估算|统计|测量|像素|误差|指纹|回执|依据|来源|业主|参考|计入|归入|单列|记录',clause):
+            visual.append(clause)
+    direction='；'.join(visual)
+    ratios='、'.join(row['color'] + f"{row['percent']:g}%" for row in value['proportions'])
+    return (direction+'；' if direction else '') + ratios + '（主体面积，不含背景）。'
+
+
+def prompt_uses_style(prompt, style):
+    """Accept concise instructions and unchanged historical execution records."""
+    return all(prompt_style_text(key, value) in prompt or style_text(key, value) in prompt
+               for key, value in style.items())
 
 
 def validate_analysis(analysis):
@@ -201,14 +222,32 @@ def compose_prompt(payload, preset, *, batch_constraints=None):
     negatives = [row['negative'] for row in preset['transferability']['removed']]
     negatives += negative_list(payload.get('negative_auto')) + negative_list(payload.get('negative'))
     style = preset['style']
-    material = '\n'.join(STYLE_LABELS[key] + '：' + style_text(key, style[key]) for key in ('material', 'color', 'outline'))
-    rendering = '\n'.join(STYLE_LABELS[key] + '：' + style_text(key, style[key]) for key in ('rendering', 'lighting', 'composition', 'background'))
-    negative = NEGATIVE_FIXED + ('\n以下禁项针对参考物体的移植；主体明确要求的自身结构或字形仍按主体描述保留：' + '；'.join(dict.fromkeys(negatives)) + '。' if negatives else '')
+    material = '\n'.join(STYLE_LABELS[key] + '：' + prompt_style_text(key, style[key]) for key in ('material', 'color', 'outline'))
+    rendering = '\n'.join(STYLE_LABELS[key] + '：' + prompt_style_text(key, style[key]) for key in ('rendering', 'lighting', 'composition', 'background'))
+    negative = NEGATIVE_FIXED + ('\n' + '；'.join(dict.fromkeys(negatives)) + '。' if negatives else '')
     constraints = batch_constraints or CONSTRAINTS
-    positive = '主体：' + subject + '\n\n' + '\n'.join(STYLE_LABELS[key] + '：' + style_text(key, style[key]) for key in STYLE_FIELDS) + '\n\n统一约束：' + constraints
-    combined = positive + '\n\n负面要求：' + negative
-    sections = (('材质提示词', material), ('渲染风格提示词', rendering), ('整合版', combined), ('负面提示词', negative))
+    positive = '主体：' + subject + '\n\n' + '\n'.join(STYLE_LABELS[key] + '：' + prompt_style_text(key, style[key]) for key in STYLE_FIELDS) + '\n\n输出：' + constraints
+    # The delivered four-section document contains the negative block only once.
+    # Single-input image APIs join it at submission time, not in the document.
+    sections = (('材质提示词', material), ('渲染风格提示词', rendering), ('整合版', positive), ('负面提示词', negative))
     return '\n\n'.join('**' + title + '：**  \n' + body for title, body in sections)
+
+
+def submission_prompt(document):
+    """Join one batch's positive and negative sections once for a single-input API."""
+    headings = ('**整合版：**', '**负面提示词：**')
+    if any(document.count(heading) != 1 for heading in headings):
+        raise ValueError('每次提交需要一批完整提示词，不能合并多个批次')
+    _, _, content = document.partition(headings[0])
+    positive, _, negative = content.partition(headings[1])
+    positive, negative = positive.strip(), negative.strip()
+    if not positive or not negative:
+        raise ValueError('整合版与负面提示词正文不能为空')
+    # Read older saved documents without duplicating their inline negative block.
+    legacy_suffix = '\n\n负面要求：' + negative
+    if positive.endswith(legacy_suffix):
+        positive = positive[:-len(legacy_suffix)].rstrip()
+    return positive + '\n\n负面要求：' + negative
 
 
 def ensure_module_preset(cfg, module, root, subject):

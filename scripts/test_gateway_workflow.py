@@ -11,12 +11,28 @@ from test_icon_style import analysis_fixture
 from PIL import Image
 
 
+def answered(mode='assistant'):
+    return {'generationQuestion':{'id':'fixture-question','text':'你希望怎样生成？','presented':True},
+            'generationMethod':{'mode':mode,'sourceUtterance':'本轮选择 '+mode,'questionId':'fixture-question'}}
+
+
 class GatewayWorkflowTests(unittest.TestCase):
+    def test_run_flag_and_old_assistant_choice_cannot_skip_the_question(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            file=Path(tmp)/'job.json'
+            file.write_text(json.dumps({'generationMethod':{'mode':'assistant','sourceUtterance':'直接生成'}}),encoding='utf-8')
+            for action in ('page','icons'):
+                for flag in ([],['--run']):
+                    with patch.object(sys,'argv',['workflow.py',action,str(file),*flag]), \
+                         patch.object(workflow,'bridge') as gateway,patch.object(workflow,'icons') as icons:
+                        with self.assertRaisesRegex(ValueError,'强制提问'): workflow.main()
+                        gateway.assert_not_called();icons.assert_not_called()
+
     def test_gateway_discovery_runs_without_waiting_for_run_flag(self):
         with tempfile.TemporaryDirectory() as tmp:
             Image.new('RGB', (32,32), '#CCE0FA').save(Path(tmp)/'reference.png')
             file = Path(tmp) / 'job.json'
-            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', 'generationMethod': {'mode': 'assistant'}}), encoding='utf-8')
+            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', **answered()}), encoding='utf-8')
             with patch.object(sys, 'argv', ['workflow.py', 'icons', str(file)]), \
                  patch.object(workflow, 'bridge', return_value={'imageModels': ['gpt-image-2.5-flare']}) as gateway, \
                  patch.object(workflow, 'icons', return_value={'planned': True}) as icons:
@@ -28,7 +44,7 @@ class GatewayWorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Image.new('RGB', (32,32), '#CCE0FA').save(Path(tmp)/'reference.png')
             file = Path(tmp) / 'job.json'
-            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', 'generationMethod': {'mode': 'assistant'}}), encoding='utf-8')
+            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', **answered()}), encoding='utf-8')
             with patch.object(sys, 'argv', ['workflow.py', 'icons', str(file), '--run']), \
                  patch.object(workflow, 'bridge', return_value={'imageModels': []}) as gateway, \
                  patch.object(workflow, 'icons', side_effect=AssertionError('Must not draw color icons')):
@@ -41,7 +57,7 @@ class GatewayWorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Image.new('RGB', (32,32), '#CCE0FA').save(Path(tmp)/'reference.png')
             file = Path(tmp) / 'job.json'
-            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', 'generationMethod': {'mode': 'owner-platform'}}), encoding='utf-8')
+            file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'game':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'color', **answered('owner-platform')}), encoding='utf-8')
             with patch.object(sys, 'argv', ['workflow.py', 'icons', str(file), '--run']), \
                  patch.object(workflow, 'bridge', side_effect=AssertionError('Must retain owner platform')):
                 self.assertFalse(workflow.main()['colorIconsGenerated'])
@@ -64,7 +80,7 @@ class GatewayWorkflowTests(unittest.TestCase):
             file = Path(tmp) / 'job.json'
             file.write_text(json.dumps({'reference':'reference.png', 'iconStyleReferences':{'bottom':{'image':'reference.png', 'analysisSupplement':analysis_fixture()}}, 'gameIconStyle': 'monochrome', 'colorIconModules': ['bottom'],
                 'requestedModules': ['bottom'], 'icons': {'bottom': {'ids': ['home']}},
-                'generationMethod': {'mode': 'assistant'}}), encoding='utf-8')
+                **answered()}), encoding='utf-8')
             with patch.object(sys, 'argv', ['workflow.py', 'icons', str(file), '--run']), \
                  patch.object(workflow, 'bridge', return_value={'imageModels': []}):
                 result = workflow.main()

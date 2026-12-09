@@ -3,8 +3,9 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-from icon_style import (prepare_preset, load_preset, compose_prompt, gateway_call, image_data,
-    validate_review, retry_payload, require_text, negative_list, NEGATIVE_FIXED, CONSTRAINTS, style_text, GatewayCallError)
+from icon_style import (prepare_preset, load_preset, compose_prompt, submission_prompt, gateway_call, image_data,
+    validate_review, retry_payload, require_text, negative_list, NEGATIVE_FIXED, CONSTRAINTS, prompt_uses_style, GatewayCallError)
+from selection_hook import new_generation_question, require_generation_choice
 
 
 def save(path, data):
@@ -35,12 +36,15 @@ def prepare(input_file, output):
     # One shared prompt plus a subject list; full per-icon prompts are produced only on request.
     (output/'系列提示词.md').write_text(series_prompt(subjects, preset), encoding='utf-8')
     status = {'status': 'awaiting-generation', 'preset': '风格预设.json', 'styleSha256': preset['styleSha256'],
-        'subjects': subjects, 'model': payload.get('model'), 'input': str(input_file), 'maxRetries': 2}
+        'subjects': subjects, 'model': payload.get('model'), 'input': str(input_file), 'maxRetries': 2,
+        'generationQuestion': new_generation_question()}
     existing = output/'系列状态.json'
     if existing.is_file():
         prior = json.loads(existing.read_text(encoding='utf-8-sig'))
         if prior['subjects'] != subjects or prior['styleSha256'] != preset['styleSha256']:
             raise ValueError('系列输入已变化，使用新工作目录，不能覆盖原生图记录')
+        prior['generationQuestion'] = new_generation_question()
+        save(existing, prior)
         return prior
     save(existing, status)
     return status
@@ -55,7 +59,7 @@ def series_prompt(subjects, preset):
     for entry in subjects:
         extra = negative_list(entry.get('negative_auto')) + negative_list(entry.get('negative'))
         rows.append('- **' + entry['name'] + '**：' + entry['subject'] + ('（额外禁项：' + '；'.join(extra) + '）' if extra else ''))
-    return ('# 系列图标提示词\n\n复制「整合版」，把' + PLACEHOLDER + '换成要生成的主体；平台有负面提示词栏时单独粘贴「负面提示词」，'
+    return ('# 系列图标提示词\n\n复制「整合版」，把' + PLACEHOLDER + '换成要生成的主体；平台有负面提示词栏时单独粘贴「负面提示词」，单输入框平台将该段接在整合版后一次，'
             '有额外禁项的主体把禁项接在负面要求后。需要某一枚的完整提示词时告诉AI即可。\n\n'
             + shared + '\n\n## 主体清单\n\n' + '\n'.join(rows) + '\n')
 
@@ -82,7 +86,7 @@ def generate_one(entry, preset, folder, model, generate=None, review=None):
         prompt = compose_prompt(payload, preset)
         stage = folder/f'attempt-{attempt}'; stage.mkdir(parents=True, exist_ok=True)
         original = stage/'original.png'; receipt = stage/'receipt.json'
-        request = {'prompt': prompt.split('**整合版：**')[1].split('**负面提示词：**')[0].strip(),
+        request = {'prompt': submission_prompt(prompt),
             'width': 1024, 'height': 1024, 'requiresExactSize': True, 'imageModel': model, 'dest': str(original.resolve())}
         if '透明' in preset['style']['background'] and model.startswith('gpt-image-'):
             request.update(background='transparent', outputFormat='png')
@@ -101,7 +105,7 @@ def generate_one(entry, preset, folder, model, generate=None, review=None):
             save(receipt, result)
         result = json.loads(receipt.read_text(encoding='utf-8-sig'))
         stored_request = json.loads((stage/'submitted.json').read_text(encoding='utf-8-sig'))
-        if any(style_text(key, value) not in stored_request['prompt'] for key, value in preset['style'].items()):
+        if not prompt_uses_style(stored_request['prompt'], preset['style']):
             raise ValueError('原请求未使用本次锁定风格，不能复用回执')
         if stored_request.get('reference') != request.get('reference') or stored_request['imageModel'] != model:
             raise ValueError('原请求参考图或模型已变化，不能复用回执')
@@ -134,6 +138,7 @@ def generate_one(entry, preset, folder, model, generate=None, review=None):
 
 def generate_series(output):
     output = Path(output).resolve(); status = json.loads((output/'系列状态.json').read_text(encoding='utf-8-sig'))
+    require_generation_choice(status, assistant_only=True)
     preset = load_preset(output/'风格预设.json')
     gateway = gateway_call('gateway-status', {})
     candidates = [status.get('model')] if status.get('model') else ['gpt-image-2.5-sunburst', 'gpt-image-2.5-flare', 'gpt-image-2']

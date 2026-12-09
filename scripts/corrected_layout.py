@@ -31,6 +31,8 @@ def needs_correction(card):
     """True when the reference face ratio differs from the matched asset ratio."""
     if not card.get('referenceRects') or 'assetSize' not in card:
         return False
+    if card.get('referenceClipped'):
+        return True
     rw, rh = card['referenceFaceSize']
     sw, sh = card['assetSize']
     return abs((rw / rh) / (sw / sh) - 1) > RATIO_TOLERANCE
@@ -44,6 +46,10 @@ def _rows(cards, width, height):
         sw, sh = card['assetSize']
         for r in _rects(card, width, height):
             x, y, w, h = (round(r[k]) for k in ('x', 'y', 'width', 'height'))
+            if card.get('referenceClipped') and any(e in ('left','right') for e in card.get('clippedEdges', [])):
+                w = card['faceSize'][0]
+                if x + w > width:
+                    raise ValueError('完整卡面超出布局宽度，请模型按完整列槽重排修正版参考图，不能保留半张卡')
             face = dict(id=card.get('id'), x=x, width=w, height=max(1, round(w * sh / sw)), ratio=card.get('aspectRatio'))
             row = next((row for row in rows if abs(row['y'] - y) <= ROW_TOLERANCE
                         and abs(row['height'] - h) <= ROW_TOLERANCE), None)
@@ -52,6 +58,10 @@ def _rows(cards, width, height):
             else:
                 row['faces'].append(face)
     rows.sort(key=lambda row: row['y'])
+    for row in rows:
+        faces = sorted(row['faces'], key=lambda face: face['x'])
+        if any(left['x'] + left['width'] > right['x'] for left, right in zip(faces, faces[1:])):
+            raise ValueError('补齐后的完整卡面发生重叠，请模型按完整列槽重排修正版参考图')
     for upper, lower in zip(rows, rows[1:]):
         if upper['y'] + upper['height'] > lower['y']:
             raise ValueError('卡面行在纵向重叠，请核对 referenceRects')

@@ -21,6 +21,25 @@ def valid_prompt():
 
 
 class QualityGatesTests(unittest.TestCase):
+    def test_user_prompt_rejects_internal_audit_metadata(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            file=Path(tmp)/'图标.md'
+            for internal in ('styleSha256=abc','蓝色像素检查28.53%','允许误差±6个百分点','网关回执和文件指纹'):
+                file.write_text(valid_prompt().replace('宝石蓝与银白材质','宝石蓝与银白材质；'+internal),encoding='utf-8')
+                self.assertFalse(validate_document(file)['ok'])
+
+    def test_duplicate_negative_block_is_rejected_and_separate_block_is_accepted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            file=Path(tmp)/'图标.md'
+            text=valid_prompt()
+            negative=text.split('**负面提示词：**')[1].strip()
+            for duplicate in ('负面要求：'+negative,negative):
+                file.write_text(text.replace('**负面提示词：**',duplicate+'\n\n**负面提示词：**'),encoding='utf-8')
+                report=validate_document(file)
+                self.assertTrue(any('负面内容重复' in error for error in report['errors']))
+            file.write_text(text,encoding='utf-8')
+            self.assertTrue(validate_document(file)['ok'])
+
     def test_missing_empty_and_reordered_sections_fail(self):
         with tempfile.TemporaryDirectory() as tmp:
             file = Path(tmp) / '图标.md'

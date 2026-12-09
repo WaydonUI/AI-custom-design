@@ -1,6 +1,6 @@
 {
   "fileKey": "rXSM0ZWfi1HNssfYeEaeE4",
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "maxAspectRatio": "9:21",
   "width": 750,
   "variants": {
@@ -10,7 +10,8 @@
       "nodeId": "65827:133784",
       "width": 750,
       "height": 1749,
-      "sha256": "e4fc289b223d222f9b6bd3266d07115a4cda9e06bcda302369637c72d95cb718"
+      "sha256": "5ee61d11be4a9a4f5a3b23d752ee3cf657033323af835743ee904416e64b20ef",
+      "localLayoutOverride": "topbarCurrency:right:20px"
     },
     "B": {
       "png": "B.png",

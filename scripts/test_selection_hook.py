@@ -63,7 +63,8 @@ class SelectionHookTests(unittest.TestCase):
             (root / filename).write_text('完整首页提示词，未登录与已登录分节', encoding='utf-8')
             cfg['promptVariants'][starter] = filename
         cfg['promptsPresented'] = True
-        cfg['generationMethod'] = {'mode': 'assistant', 'sourceUtterance': '由当前助手生成'}
+        cfg['generationQuestion'] = {'id':'fixture-question','text':hook.GENERATION_QUESTION,'presented':True}
+        cfg['generationMethod'] = {'mode': 'assistant', 'sourceUtterance': '由当前助手生成','questionId':'fixture-question'}
         cfg['promptVariant'] = hook.prompt_starters(cfg)[0]
 
     def test_layout_routes_to_one_custom_or_all_four_default_prompts(self):
@@ -92,7 +93,7 @@ class SelectionHookTests(unittest.TestCase):
                 cfg['generationMethod']['sourceUtterance'] = ''
                 with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
 
-    def test_team_default_skips_question_only_when_enabled(self):
+    def test_team_default_never_skips_question_even_when_enabled(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             cfg = self.direct(references=['reference.png'])
@@ -100,17 +101,35 @@ class SelectionHookTests(unittest.TestCase):
             self.ready_prompts(cfg, root)
             cfg['generationMethod'] = {'mode': 'assistant', 'source': 'team-default'}
             with patch.object(hook, 'SETTINGS', root / 'missing.json'):
-                with self.assertRaisesRegex(ValueError, '团队未开启'):
+                with self.assertRaisesRegex(ValueError, '本轮'):
                     hook.require_direct_generation(cfg, root)
                 (root / 'team-settings.json').write_text('{"defaultGenerationMethod": null}', encoding='utf-8')
                 with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
                 (root / 'team-settings.json').write_text('{"defaultGenerationMethod": "assistant"}', encoding='utf-8')
-                hook.require_direct_generation(cfg, root)
+                with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
                 cfg['generationMethod'] = {'mode': 'owner-platform', 'source': 'team-default'}
                 with self.assertRaises(ValueError): hook.require_direct_generation(cfg, root)
 
     def test_shipped_team_settings_keep_asking_by_default(self):
         self.assertIsNone(hook.team_settings().get('defaultGenerationMethod'))
+
+    def test_old_reply_explicit_generation_and_missing_display_cannot_replace_question(self):
+        for method in ({'mode':'assistant','sourceUtterance':'直接由AI生成'},
+                       {'mode':'assistant','sourceUtterance':'1','questionId':'old-question'}):
+            cfg={'generationQuestion':{'id':'new-question','text':hook.GENERATION_QUESTION,'presented':True},'generationMethod':method}
+            with self.assertRaises(ValueError): hook.require_generation_choice(cfg)
+        cfg={'generationQuestion':{'id':'new-question','text':hook.GENERATION_QUESTION,'presented':False},
+             'generationMethod':{'mode':'assistant','sourceUtterance':'1','questionId':'new-question'}}
+        with self.assertRaises(ValueError): hook.require_generation_choice(cfg)
+        cfg['generationQuestion']['presented']=True
+        self.assertEqual(hook.require_generation_choice(cfg)['mode'],'assistant')
+
+    def test_direct_legacy_page_and_icon_entrypoints_stop_before_work_when_unanswered(self):
+        for entry in (lambda cfg:workflow.page(cfg,Path('.'),Path('.'),True),
+                      lambda cfg:workflow.icons(cfg,Path('.'),Path('.'),'remaining',True)):
+            with patch.object(workflow,'load_image') as load,patch.object(workflow,'paid') as paid:
+                with self.assertRaisesRegex(ValueError,'强制提问'): entry({'generationMethod':{'mode':'assistant','sourceUtterance':'生成'}})
+                load.assert_not_called();paid.assert_not_called()
 
     def test_direct_page_does_not_generate_before_method_choice(self):
         cfg = self.direct(paletteDescription='黑金')

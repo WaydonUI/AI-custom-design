@@ -23,6 +23,10 @@ class DeliveryTests(unittest.TestCase):
         # Offline tests supply vision responses; never call a real gateway.
         analyze = patch('icon_style.analyze_reference', side_effect=analysis_fixture)
         analyze.start(); self.addCleanup(analyze.stop)
+        # These delivery fixtures start after the required dialogue. The actual
+        # preflight is exercised separately in test_selection_hook/gateway_workflow.
+        choice=patch.object(w,'require_generation_choice',return_value={'mode':'assistant'})
+        choice.start();self.addCleanup(choice.stop)
 
     def test_prompt_export_includes_measured_completed_page_crop(self):
         from icon_prompt_delivery import export_prompts

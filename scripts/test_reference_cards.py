@@ -20,6 +20,36 @@ def reference(kind, size, **details):
 
 
 class ReferenceCardTests(unittest.TestCase):
+    def test_cropped_reference_uses_full_same_group_card_instead_of_visible_ratio(self):
+        card=reference('games',[84,54],referencePageWidth=388,referenceClipped=True,
+                       clippedEdges=['top'],referenceCompleteFaceSize=[84,84],
+                       referenceCompletionBasis='同组下一排完整方卡',shape='rectangle',titlePlacement='outside-below')
+        cards,lines=resolve([card]);result=cards[0]
+        self.assertEqual(result['matchedStyles'],['G2'])
+        self.assertEqual(result['assetSize'],[180,180])
+        self.assertEqual(result['faceSize'],[162,162])
+        self.assertEqual(result['referenceFaceSize'],[84,54])
+        self.assertEqual(result['referenceVisibleFaceSize'],[84,54])
+        self.assertEqual(result['referenceCompleteFaceSize'],[84,84])
+        self.assertIn('生成完整卡面',lines[0])
+        self.assertEqual(resolve([result])[0][0],result)
+
+    def test_clipped_faces_use_identified_spec_and_the_uncropped_axis(self):
+        cases=[('games',[100,40],{'style':'G3','clippedEdges':['bottom']},[100,133],[300,400]),
+               ('games',[40,100],{'style':'G2','clippedEdges':['right']},[100,100],[180,180]),
+               ('platforms',[260,40],{'imageSide':'right','clippedEdges':['top']},[260,102],[520,203])]
+        for kind,size,evidence,display,asset in cases:
+            with self.subTest(kind=kind,evidence=evidence):
+                cards,_=resolve([reference(kind,size,referenceClipped=True,**evidence)])
+                self.assertEqual(cards[0]['faceSize'],display)
+                self.assertEqual(cards[0]['assetSize'],asset)
+
+    def test_cropped_visible_ratio_cannot_silently_choose_a_horizontal_spec(self):
+        with self.assertRaisesRegex(ValueError,'不能用可见部分'):
+            resolve([reference('games',[100,40],referenceClipped=True,clippedEdges=['top'],shape='rectangle')])
+        with self.assertRaisesRegex(ValueError,'推断依据'):
+            resolve([reference('games',[100,40],referenceClipped=True,referenceCompleteFaceSize=[100,100])])
+
     def test_twelve_specs_match_the_supplied_table(self):
         expected = {'games':[(300,400),(180,180),(300,400),(300,300),(300,300),(400,250)],
                     'platforms':[(300,400),(520,203),(520,203),(400,400),(300,300),(495,246)]}
@@ -169,6 +199,24 @@ class ReferenceCardTests(unittest.TestCase):
 
 
 class CorrectedLayoutTests(unittest.TestCase):
+    def test_truncated_row_expands_to_full_cards_and_moves_lower_content(self):
+        image=Image.new('RGBA',(750,300),(20,20,40,255));image.paste((255,0,0,255),(0,180,750,190))
+        rects=[dict(x=x,y=50,width=160,height=90) for x in (20,200,380)]
+        cards,_=resolve([reference('games',[160,90],style='G2',referenceClipped=True,
+                                  clippedEdges=['top'],referenceRects=rects)])
+        result,changes=correct_layout(image,cards)
+        self.assertEqual(changes[0]['newHeight'],160)
+        self.assertEqual(result.height,370)
+        self.assertEqual(result.getpixel((5,250)),(255,0,0,255))
+
+    def test_horizontal_completion_cannot_overlap_or_extend_outside_the_layout(self):
+        image=Image.new('RGBA',(750,300),(20,20,40,255))
+        for rects in ([dict(x=710,y=50,width=40,height=100)],
+                      [dict(x=x,y=50,width=40,height=100) for x in (20,80)]):
+            cards,_=resolve([reference('games',[40,100],style='G2',referenceClipped=True,
+                                      clippedEdges=['right'],referenceRects=rects)])
+            with self.assertRaises(ValueError): correct_layout(image,cards)
+
     def test_ratio_words_are_simple_for_models(self):
         self.assertEqual(ratio_words(400,250), '8:5（横版卡，宽约为高的 1.6 倍）')
         self.assertEqual(ratio_words(300,300), '1:1（正方形卡）')
@@ -207,12 +255,13 @@ class CorrectedLayoutTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             cfg = job(root)
-            proto = Image.open(root/cfg['prototype'])
+            with Image.open(root/cfg['prototype']) as proto:
+                prototype_height=proto.height
             rects = [dict(x=20, y=100, width=345, height=300)]
             cfg['layoutSpec'] = {'cards':[reference('games',[345,300],style='G6',referenceRects=rects)]}
             workflow.page(cfg,root,root/'out',False)
-            saved = Image.open(root/'out/page/corrected-layout-reference.png')
-            self.assertEqual(saved.height, proto.height + round(345*250/400) - 300)
+            with Image.open(root/'out/page/corrected-layout-reference.png') as saved:
+                self.assertEqual(saved.height, prototype_height + round(345*250/400) - 300)
             self.assertEqual(cfg['correctedLayoutReference']['changes'][0]['cards'], ['games'])
             prompt = (root/'out/page/planned-prompt.txt').read_text(encoding='utf-8')
             self.assertIn('修正版参考图', prompt)

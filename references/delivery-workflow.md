@@ -10,9 +10,9 @@
 
 默认使用reference-direct。保存designInput原始输入与真实请求，AI补齐项记录decisionSources，不伪造initialSelection、starterSelection或referencePrompt确认。
 
-有H5手机端布局时直接沿用，保存promptVariants.custom；没有H5布局时分别结合A–D四套，保存四个promptVariants文件。每个方案包含完整布局、风格、11角色色与两态分节，几何来自对应原型。提示词保存后，同轮交付对应模板预览、每套独立原图链接和画风参考图，并备注“请使用9:21竖版比例生成，并上传对应模板图和画风参考图”。提示词与模板均展示后才记录promptsPresented=true及templateDelivery对应关系，然后按 [SKILL.md](../SKILL.md#提示词完成后询问生成方式) 在对话中列出三项编号选项，接收业主的文字回复，已有明确回复直接沿用。
+有H5手机端布局时直接沿用，保存promptVariants.custom；没有H5布局时分别结合A–D四套，保存四个promptVariants文件。每个方案包含完整布局、风格、11角色色与两态分节，几何来自对应原型。提示词保存后，同轮交付对应模板预览、每套独立原图链接和画风参考图，并备注“请使用9:21竖版比例生成，并上传对应模板图和画风参考图”。提示词与模板均展示后才记录promptsPresented=true及templateDelivery对应关系，然后按 [SKILL.md](../SKILL.md#提示词完成后询问生成方式) 强制提问「你希望怎样生成？」并列出三项编号选项，等待本轮真实回复。历史方式、明确生成指令、团队默认和已授权路线都不能跳过此步；独立图标、续作、局部修改及重生成也适用。
 
-记录generationMethod.mode、platform及真实sourceUtterance。助手生成时填写promptVariant与对应原型/提示词；业主平台生成时提供适配操作步骤，等待回传后验收；仅保存时停在待生成。reference-direct的workflow.py page --run检查提示词已准备/展示且方式为assistant，不要求分析稿或示例账户提案确认。
+每轮新建generationQuestion.id，展示固定问题和三个选项后记录text及presented=true；将本轮真实回复记录到generationMethod.sourceUtterance，并用questionId绑定本轮问题。记录mode、platform及本轮明确范围。助手生成时填写promptVariant与对应原型/提示词；业主平台生成时提供适配操作步骤，等待回传后验收；仅保存时停在待生成。执行入口先检查本轮提问与回答，旧questionId不通过；reference-direct页面另检查完整提示词已准备/展示，不要求分析稿或示例账户提案确认。
 
 业主布局调整直接按其意思改提示词，记录原始要求和版本，网关任务用layoutOverridePrompt标明最新调整优先于初始原型。不重新选A–D或强制更新原型，不自动重发已完成请求。只改受影响方案，其余继续有效。确实确认成品或样张时才用confirm记录实际回复与文件哈希。
 
